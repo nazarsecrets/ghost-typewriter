@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T16:45:10.825Z",
+  "generatedAt": "2026-11-29T06:51:49.902Z",
   "summary": {
     "topics": 39,
     "flagged": 21,
@@ -310,49 +310,6 @@
       ]
     },
     {
-      "id": "41fad1127f18",
-      "theme": "The work around the artifact",
-      "provocation": "What keeps getting lost between a design decision and its implementation?",
-      "tag": "Process",
-      "source": "uxcollective",
-      "sourceTitle": "How I cut the code Claude writes by up to 16× and 97% per coded section",
-      "sourceUrl": "https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f?source=rss----138adf9c44c---4",
-      "match": {
-        "theme": "The work around the artifact",
-        "score": 1,
-        "hits": [
-          {
-            "keyword": "process",
-            "where": "description"
-          }
-        ],
-        "runnerUp": null,
-        "forced": false
-      },
-      "flags": [
-        "thin-match"
-      ]
-    },
-    {
-      "id": "13c2f6682267",
-      "theme": "How the work gets made",
-      "provocation": "Which assumption about how this work gets done deserves to be questioned?",
-      "tag": "Process",
-      "source": "uxcollective",
-      "sourceTitle": "The day after a holiday Japan doesn’t have",
-      "sourceUrl": "https://uxdesign.cc/the-day-after-a-holiday-japan-doesnt-have-2060c9e6b093?source=rss----138adf9c44c---4",
-      "match": {
-        "theme": null,
-        "score": 0,
-        "hits": [],
-        "runnerUp": null,
-        "forced": false
-      },
-      "flags": [
-        "fallback-frame"
-      ]
-    },
-    {
       "id": "a11cc8b3066f",
       "theme": "Designing with uncertain systems",
       "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
@@ -462,6 +419,49 @@
       },
       "flags": [
         "ambiguous"
+      ]
+    },
+    {
+      "id": "41fad1127f18",
+      "theme": "The work around the artifact",
+      "provocation": "What keeps getting lost between a design decision and its implementation?",
+      "tag": "Process",
+      "source": "uxcollective",
+      "sourceTitle": "How I cut the code Claude writes by up to 16× and 97% per coded section",
+      "sourceUrl": "https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f?source=rss----138adf9c44c---4",
+      "match": {
+        "theme": "The work around the artifact",
+        "score": 1,
+        "hits": [
+          {
+            "keyword": "process",
+            "where": "description"
+          }
+        ],
+        "runnerUp": null,
+        "forced": false
+      },
+      "flags": [
+        "thin-match"
+      ]
+    },
+    {
+      "id": "13c2f6682267",
+      "theme": "How the work gets made",
+      "provocation": "Which assumption about how this work gets done deserves to be questioned?",
+      "tag": "Process",
+      "source": "uxcollective",
+      "sourceTitle": "The day after a holiday Japan doesn’t have",
+      "sourceUrl": "https://uxdesign.cc/the-day-after-a-holiday-japan-doesnt-have-2060c9e6b093?source=rss----138adf9c44c---4",
+      "match": {
+        "theme": null,
+        "score": 0,
+        "hits": [],
+        "runnerUp": null,
+        "forced": false
+      },
+      "flags": [
+        "fallback-frame"
       ]
     },
     {
