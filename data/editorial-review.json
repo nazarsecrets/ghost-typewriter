@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T06:51:49.902Z",
+  "generatedAt": "2026-11-29T16:51:18.575Z",
   "summary": {
     "topics": 39,
     "flagged": 21,
@@ -809,7 +809,7 @@
       "id": "25670fc3f48a",
       "theme": "Designing with uncertain systems",
       "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
-      "tag": "Process",
+      "tag": "Leadership",
       "source": "uxcollective",
       "sourceTitle": "Future-proofing is dead and AI killed it",
       "sourceUrl": "https://uxdesign.cc/future-proofing-is-dead-and-ai-killed-it-23368ce3cc02?source=rss----138adf9c44c---4",
@@ -831,7 +831,7 @@
           }
         ],
         "runnerUp": {
-          "theme": "The work around the artifact",
+          "theme": "Leadership through uncertainty",
           "score": 3
         },
         "forced": false
