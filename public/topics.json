@@ -1,33 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-11-30T07:36:50.722Z",
-  "windowStart": "2026-10-31T07:36:50.722Z",
-  "windowEnd": "2026-11-30T07:36:50.722Z",
+  "generatedAt": "2026-11-30T21:04:00.558Z",
+  "windowStart": "2026-10-31T21:04:00.558Z",
+  "windowEnd": "2026-11-30T21:04:00.558Z",
   "topics": [
     {
-      "id": "be5c9d7fc363",
-      "title": "Designing with uncertain systems",
-      "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
-      "whyNow": "A recent source is raising questions about designing with uncertain systems across product and design work.",
-      "lens": "Technology",
-      "tag": "AI",
-      "origin": "source-backed",
-      "category": "Latest",
-      "publishedAt": "2026-11-27T02:51:10.000Z",
-      "since": "3 days ago",
-      "relevanceScore": 0.857,
-      "categoryReason": "Published 3 days ago",
-      "sources": [
-        {
-          "name": "arxiv-hci",
-          "title": "Scout: A Game-Based Framework for Teaching Token, Energy, and Water Awareness in AI-Assisted Programming",
-          "url": "https://arxiv.org/abs/2611.36822v1",
-          "publishedAt": "2026-11-27T02:51:10.000Z"
-        }
-      ]
-    },
-    {
-      "id": "679cad795361",
+      "id": "4f5083c222db",
       "title": "How the work gets made",
       "provocation": "Which assumption about how this work gets done deserves to be questioned?",
       "whyNow": "A recent source is raising questions about how the work gets made across product and design work.",
@@ -35,16 +13,38 @@
       "tag": "Process",
       "origin": "source-backed",
       "category": "Trending",
-      "publishedAt": "2026-11-23T17:04:59.000Z",
-      "since": "1 week ago",
+      "publishedAt": "2026-11-30T17:45:27.000Z",
+      "since": "today",
       "relevanceScore": 0.429,
-      "categoryReason": "Ranked in a design community feed within 7 days",
+      "categoryReason": "Ranked in a design community feed within 0 days",
       "sources": [
         {
           "name": "devto-ux",
-          "title": "P2P Fraud Is a UX Problem: How One \"Payment Confirmed\" Button Empties Wallets",
-          "url": "https://dev.to/unctech/p2p-fraud-is-a-ux-problem-how-one-payment-confirmed-button-empties-wallets-21ge",
-          "publishedAt": "2026-11-23T17:04:59.000Z"
+          "title": "Placeholder não é instrução: uma lição de UX no meu MVP",
+          "url": "https://dev.to/he4rt/placeholder-nao-e-instrucao-uma-licao-de-ux-no-meu-mvp-2203",
+          "publishedAt": "2026-11-30T17:45:27.000Z"
+        }
+      ]
+    },
+    {
+      "id": "42b478fd0700",
+      "title": "Designing with uncertain systems",
+      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
+      "whyNow": "A recent source is raising questions about designing with uncertain systems across product and design work.",
+      "lens": "Technology",
+      "tag": "Leadership",
+      "origin": "source-backed",
+      "category": "Latest",
+      "publishedAt": "2026-11-30T13:57:47.000Z",
+      "since": "today",
+      "relevanceScore": 1,
+      "categoryReason": "Published 0 days ago",
+      "sources": [
+        {
+          "name": "uxcollective",
+          "title": "What AI is doing to us, How to write skills, Are we building better things",
+          "url": "https://uxdesign.cc/what-ai-is-doing-to-us-how-to-write-skills-are-we-building-better-things-4b1cafb424e8?source=rss----138adf9c44c---4",
+          "publishedAt": "2026-11-30T13:57:47.000Z"
         }
       ]
     },
@@ -146,9 +146,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-11-25T22:34:12.000Z",
-      "since": "4 days ago",
+      "since": "5 days ago",
       "relevanceScore": 1,
-      "categoryReason": "Published 4 days ago",
+      "categoryReason": "Published 5 days ago",
       "sources": [
         {
           "name": "uxcollective",
@@ -159,68 +159,46 @@
       ]
     },
     {
-      "id": "157a89b5500f",
-      "title": "The work around the artifact",
-      "provocation": "What keeps getting lost between a design decision and its implementation?",
-      "whyNow": "A recent source is raising questions about the work around the artifact across product and design work.",
-      "lens": "Ways of Working",
+      "id": "be5c9d7fc363",
+      "title": "Designing with uncertain systems",
+      "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
+      "whyNow": "A recent source is raising questions about designing with uncertain systems across product and design work.",
+      "lens": "Technology",
       "tag": "AI",
       "origin": "source-backed",
       "category": "Latest",
-      "publishedAt": "2026-11-24T22:16:19.000Z",
-      "since": "5 days ago",
-      "relevanceScore": 1,
-      "categoryReason": "Published 5 days ago",
-      "sources": [
-        {
-          "name": "uxcollective",
-          "title": "Futures thinking as an everyday design practice",
-          "url": "https://uxdesign.cc/futures-thinking-as-an-everyday-design-practice-465146ee6db8?source=rss----138adf9c44c---4",
-          "publishedAt": "2026-11-24T22:16:19.000Z"
-        }
-      ]
-    },
-    {
-      "id": "c6d0ba222d22",
-      "title": "Leadership through uncertainty",
-      "provocation": "When should a leader protect the team's judgment instead of accelerating its output?",
-      "whyNow": "A recent source is raising questions about leadership through uncertainty across product and design work.",
-      "lens": "Self",
-      "tag": "Leadership",
-      "origin": "source-backed",
-      "category": "Latest",
-      "publishedAt": "2026-11-24T22:15:00.000Z",
-      "since": "5 days ago",
-      "relevanceScore": 1,
-      "categoryReason": "Published 5 days ago",
-      "sources": [
-        {
-          "name": "uxcollective",
-          "title": "Four hidden dimensions of effective teams",
-          "url": "https://uxdesign.cc/four-hidden-dimensions-of-effective-teams-be268c61cf44?source=rss----138adf9c44c---4",
-          "publishedAt": "2026-11-24T22:15:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "54b8c126fd89",
-      "title": "Designing with uncertain systems",
-      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
-      "whyNow": "A recent source is raising questions about designing with uncertain systems across product and design work.",
-      "lens": "Technology",
-      "tag": "Research",
-      "origin": "source-backed",
-      "category": "Latest",
-      "publishedAt": "2026-11-27T14:01:53.000Z",
-      "since": "3 days ago",
-      "relevanceScore": 0.571,
-      "categoryReason": "Published 3 days ago",
+      "publishedAt": "2026-11-27T02:51:10.000Z",
+      "since": "4 days ago",
+      "relevanceScore": 0.857,
+      "categoryReason": "Published 4 days ago",
       "sources": [
         {
           "name": "arxiv-hci",
-          "title": "Comparing Dialogue Management Strategies with a Modular Platform for Conversational Agent Voting Advice Applications",
-          "url": "https://arxiv.org/abs/2611.37484v1",
-          "publishedAt": "2026-11-27T14:01:53.000Z"
+          "title": "Scout: A Game-Based Framework for Teaching Token, Energy, and Water Awareness in AI-Assisted Programming",
+          "url": "https://arxiv.org/abs/2611.36822v1",
+          "publishedAt": "2026-11-27T02:51:10.000Z"
+        }
+      ]
+    },
+    {
+      "id": "7b26aeb48f2b",
+      "title": "Designing with uncertain systems",
+      "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
+      "whyNow": "A recent source is raising questions about designing with uncertain systems across product and design work.",
+      "lens": "Technology",
+      "tag": "AI",
+      "origin": "source-backed",
+      "category": "Latest",
+      "publishedAt": "2026-11-30T11:06:53.000Z",
+      "since": "today",
+      "relevanceScore": 0.429,
+      "categoryReason": "Published 0 days ago",
+      "sources": [
+        {
+          "name": "uxcollective",
+          "title": "Shut up and drive",
+          "url": "https://uxdesign.cc/shut-up-and-drive-fa07c4318051?source=rss----138adf9c44c---4",
+          "publishedAt": "2026-11-30T11:06:53.000Z"
         }
       ]
     },
@@ -247,28 +225,6 @@
       ]
     },
     {
-      "id": "f00a42fd1683",
-      "title": "Research that changes work",
-      "provocation": "Which part of research work most often disappears between learning and deciding?",
-      "whyNow": "A recent source is raising questions about research that changes work across product and design work.",
-      "lens": "Design",
-      "tag": "Research",
-      "origin": "source-backed",
-      "category": "Latest",
-      "publishedAt": "2026-11-26T06:46:00.000Z",
-      "since": "4 days ago",
-      "relevanceScore": 0.571,
-      "categoryReason": "Published 4 days ago",
-      "sources": [
-        {
-          "name": "arxiv-hci",
-          "title": "Augmented Algorithm: Generating Interactive Algorithm Visualizations from Static Textbook Pseudocode",
-          "url": "https://arxiv.org/abs/2611.35634v1",
-          "publishedAt": "2026-11-26T06:46:00.000Z"
-        }
-      ]
-    },
-    {
       "id": "577be07924fc",
       "title": "Designing with uncertain systems",
       "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
@@ -287,6 +243,28 @@
           "title": "Meet AI 2027 Conference (Dec 1)",
           "url": "https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/",
           "publishedAt": "2026-11-17T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "54b8c126fd89",
+      "title": "Designing with uncertain systems",
+      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
+      "whyNow": "A recent source is raising questions about designing with uncertain systems across product and design work.",
+      "lens": "Technology",
+      "tag": "Research",
+      "origin": "source-backed",
+      "category": "Latest",
+      "publishedAt": "2026-11-27T14:01:53.000Z",
+      "since": "3 days ago",
+      "relevanceScore": 0.571,
+      "categoryReason": "Published 3 days ago",
+      "sources": [
+        {
+          "name": "arxiv-hci",
+          "title": "Comparing Dialogue Management Strategies with a Modular Platform for Conversational Agent Voting Advice Applications",
+          "url": "https://arxiv.org/abs/2611.37484v1",
+          "publishedAt": "2026-11-27T14:01:53.000Z"
         }
       ]
     },
@@ -313,6 +291,28 @@
       ]
     },
     {
+      "id": "f00a42fd1683",
+      "title": "Research that changes work",
+      "provocation": "Which part of research work most often disappears between learning and deciding?",
+      "whyNow": "A recent source is raising questions about research that changes work across product and design work.",
+      "lens": "Design",
+      "tag": "Research",
+      "origin": "source-backed",
+      "category": "Latest",
+      "publishedAt": "2026-11-26T06:46:00.000Z",
+      "since": "5 days ago",
+      "relevanceScore": 0.571,
+      "categoryReason": "Published 5 days ago",
+      "sources": [
+        {
+          "name": "arxiv-hci",
+          "title": "Augmented Algorithm: Generating Interactive Algorithm Visualizations from Static Textbook Pseudocode",
+          "url": "https://arxiv.org/abs/2611.35634v1",
+          "publishedAt": "2026-11-26T06:46:00.000Z"
+        }
+      ]
+    },
+    {
       "id": "75f07e84289d",
       "title": "Design systems and judgment",
       "provocation": "When does consistency stop helping a team think clearly?",
@@ -331,34 +331,6 @@
           "title": "Can a Skill Replace a Design System?",
           "url": "https://openteams.com/engineering-blog/can-a-skill-replace-a-design-system/",
           "publishedAt": "2026-11-24T16:33:37.000Z"
-        }
-      ]
-    },
-    {
-      "id": "9cca55adbbbe",
-      "title": "Design systems and judgment",
-      "provocation": "What judgment should a design system preserve rather than automate?",
-      "whyNow": "Several recent sources are raising questions about design systems and judgment across product and design work.",
-      "lens": "Design",
-      "tag": "Systems",
-      "origin": "source-backed",
-      "category": "Under the Radar",
-      "publishedAt": "2026-11-08T23:27:30.000Z",
-      "since": "3 weeks ago",
-      "relevanceScore": 0.429,
-      "categoryReason": "High relevance (0.43) with limited coverage over 21 days",
-      "sources": [
-        {
-          "name": "hn-designsystem",
-          "title": "An open source design system that's customizable and agent ready",
-          "url": "https://github.com/meta/astryx",
-          "publishedAt": "2026-11-10T22:00:08.000Z"
-        },
-        {
-          "name": "hn-designsystem",
-          "title": "Astryx: An open source design system that's customizable and agent ready",
-          "url": "https://github.com/meta/astryx",
-          "publishedAt": "2026-11-08T23:27:30.000Z"
         }
       ]
     },
@@ -429,28 +401,6 @@
       ]
     },
     {
-      "id": "d0f9ed5224dd",
-      "title": "Design systems and judgment",
-      "provocation": "Who gets to decide when the system should be broken?",
-      "whyNow": "A recent source is raising questions about design systems and judgment across product and design work.",
-      "lens": "Design",
-      "tag": "Systems",
-      "origin": "source-backed",
-      "category": "Under the Radar",
-      "publishedAt": "2026-11-13T03:17:26.000Z",
-      "since": "2 weeks ago",
-      "relevanceScore": 0.429,
-      "categoryReason": "High relevance (0.43) with limited coverage over 17 days",
-      "sources": [
-        {
-          "name": "hn-designsystem",
-          "title": "Brandrail – make Claude Code and Cursor follow your design system",
-          "url": "https://github.com/brandrail-app/brandrail",
-          "publishedAt": "2026-11-13T03:17:26.000Z"
-        }
-      ]
-    },
-    {
       "id": "33fc25564d98",
       "title": "How the work gets made",
       "provocation": "Which assumption about how this work gets done deserves to be questioned?",
@@ -460,9 +410,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-11-25T22:34:52.000Z",
-      "since": "4 days ago",
+      "since": "5 days ago",
       "relevanceScore": 0.429,
-      "categoryReason": "Published 4 days ago",
+      "categoryReason": "Published 5 days ago",
       "sources": [
         {
           "name": "uxcollective",
@@ -473,24 +423,24 @@
       ]
     },
     {
-      "id": "feb9016c6972",
-      "title": "How the work gets made",
-      "provocation": "Which assumption about how this work gets done deserves to be questioned?",
-      "whyNow": "A recent source is raising questions about how the work gets made across product and design work.",
-      "lens": "Ways of Working",
-      "tag": "Process",
+      "id": "9b61d04877b9",
+      "title": "Designing with uncertain systems",
+      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
+      "whyNow": "A recent source is raising questions about designing with uncertain systems across product and design work.",
+      "lens": "Technology",
+      "tag": "AI",
       "origin": "source-backed",
-      "category": "Under the Radar",
-      "publishedAt": "2026-11-06T10:35:22.000Z",
+      "category": "Trending",
+      "publishedAt": "2026-11-11T10:17:16.000Z",
       "since": "3 weeks ago",
       "relevanceScore": 0.429,
-      "categoryReason": "High relevance (0.43) with limited coverage over 24 days",
+      "categoryReason": "Ranked in a design community feed within 19 days",
       "sources": [
         {
           "name": "devto-ux",
-          "title": "Designing Games for One Shared Phone: 7 UX Patterns From 30+ Pass-and-Play Games",
-          "url": "https://dev.to/dhaval109/designing-games-for-one-shared-phone-7-ux-patterns-from-30-pass-and-play-games-34hp",
-          "publishedAt": "2026-11-06T10:35:22.000Z"
+          "title": "Haiku com kit de UX: regras abertas e um código mínimo fazem um modelo pequeno acertar como um maior?",
+          "url": "https://dev.to/melolabs_melo_0f8fdb509b9/haiku-com-kit-de-ux-regras-abertas-e-um-codigo-minimo-fazem-um-modelo-pequeno-acertar-como-um-26do",
+          "publishedAt": "2026-11-11T10:17:16.000Z"
         }
       ]
     },
@@ -506,7 +456,7 @@
       "publishedAt": "2026-11-17T08:00:00.000Z",
       "since": "2 weeks ago",
       "relevanceScore": 0.571,
-      "categoryReason": "High relevance (0.57) with limited coverage over 13 days",
+      "categoryReason": "High relevance (0.57) with limited coverage over 14 days",
       "sources": [
         {
           "name": "smashing",
@@ -517,24 +467,30 @@
       ]
     },
     {
-      "id": "11984c643c5c",
-      "title": "Designing with uncertain systems",
-      "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
-      "whyNow": "A recent source is raising questions about designing with uncertain systems across product and design work.",
-      "lens": "Technology",
-      "tag": "AI",
+      "id": "9cca55adbbbe",
+      "title": "Design systems and judgment",
+      "provocation": "What judgment should a design system preserve rather than automate?",
+      "whyNow": "Several recent sources are raising questions about design systems and judgment across product and design work.",
+      "lens": "Design",
+      "tag": "Systems",
       "origin": "source-backed",
       "category": "Under the Radar",
-      "publishedAt": "2026-11-05T17:30:09.000Z",
-      "since": "4 weeks ago",
+      "publishedAt": "2026-11-08T23:27:30.000Z",
+      "since": "3 weeks ago",
       "relevanceScore": 0.429,
-      "categoryReason": "High relevance (0.43) with limited coverage over 25 days",
+      "categoryReason": "High relevance (0.43) with limited coverage over 22 days",
       "sources": [
         {
-          "name": "hn-ux",
-          "title": "Show HN: Flawless UI/UX – A design skill and inspection CLI for coding agents",
-          "url": "https://github.com/smokeeaasd/flawless-ui-ux",
-          "publishedAt": "2026-11-05T17:30:09.000Z"
+          "name": "hn-designsystem",
+          "title": "An open source design system that's customizable and agent ready",
+          "url": "https://github.com/meta/astryx",
+          "publishedAt": "2026-11-10T22:00:08.000Z"
+        },
+        {
+          "name": "hn-designsystem",
+          "title": "Astryx: An open source design system that's customizable and agent ready",
+          "url": "https://github.com/meta/astryx",
+          "publishedAt": "2026-11-08T23:27:30.000Z"
         }
       ]
     },
@@ -561,6 +517,28 @@
       ]
     },
     {
+      "id": "d0f9ed5224dd",
+      "title": "Design systems and judgment",
+      "provocation": "Who gets to decide when the system should be broken?",
+      "whyNow": "A recent source is raising questions about design systems and judgment across product and design work.",
+      "lens": "Design",
+      "tag": "Systems",
+      "origin": "source-backed",
+      "category": "Under the Radar",
+      "publishedAt": "2026-11-13T03:17:26.000Z",
+      "since": "3 weeks ago",
+      "relevanceScore": 0.429,
+      "categoryReason": "High relevance (0.43) with limited coverage over 18 days",
+      "sources": [
+        {
+          "name": "hn-designsystem",
+          "title": "Brandrail – make Claude Code and Cursor follow your design system",
+          "url": "https://github.com/brandrail-app/brandrail",
+          "publishedAt": "2026-11-13T03:17:26.000Z"
+        }
+      ]
+    },
+    {
       "id": "88c5db26f9b5",
       "title": "Research that changes work",
       "provocation": "Which part of research work most often disappears between learning and deciding?",
@@ -583,6 +561,50 @@
       ]
     },
     {
+      "id": "feb9016c6972",
+      "title": "How the work gets made",
+      "provocation": "Which assumption about how this work gets done deserves to be questioned?",
+      "whyNow": "A recent source is raising questions about how the work gets made across product and design work.",
+      "lens": "Ways of Working",
+      "tag": "Process",
+      "origin": "source-backed",
+      "category": "Under the Radar",
+      "publishedAt": "2026-11-06T10:35:22.000Z",
+      "since": "3 weeks ago",
+      "relevanceScore": 0.429,
+      "categoryReason": "High relevance (0.43) with limited coverage over 24 days",
+      "sources": [
+        {
+          "name": "devto-ux",
+          "title": "Designing Games for One Shared Phone: 7 UX Patterns From 30+ Pass-and-Play Games",
+          "url": "https://dev.to/dhaval109/designing-games-for-one-shared-phone-7-ux-patterns-from-30-pass-and-play-games-34hp",
+          "publishedAt": "2026-11-06T10:35:22.000Z"
+        }
+      ]
+    },
+    {
+      "id": "11984c643c5c",
+      "title": "Designing with uncertain systems",
+      "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
+      "whyNow": "A recent source is raising questions about designing with uncertain systems across product and design work.",
+      "lens": "Technology",
+      "tag": "AI",
+      "origin": "source-backed",
+      "category": "Under the Radar",
+      "publishedAt": "2026-11-05T17:30:09.000Z",
+      "since": "4 weeks ago",
+      "relevanceScore": 0.429,
+      "categoryReason": "High relevance (0.43) with limited coverage over 25 days",
+      "sources": [
+        {
+          "name": "hn-ux",
+          "title": "Show HN: Flawless UI/UX – A design skill and inspection CLI for coding agents",
+          "url": "https://github.com/smokeeaasd/flawless-ui-ux",
+          "publishedAt": "2026-11-05T17:30:09.000Z"
+        }
+      ]
+    },
+    {
       "id": "ed62f35a97f4",
       "title": "Interfaces and attention",
       "provocation": "Which interface choice quietly determines how a person understands the whole product?",
@@ -601,6 +623,28 @@
           "title": "Offline UX Testing: Disconnect During the Task in Your Public SaaS Demo",
           "url": "https://dev.to/urielbitton/offline-ux-testing-disconnect-during-the-task-in-your-public-saas-demo-21pb",
           "publishedAt": "2026-11-08T17:16:09.000Z"
+        }
+      ]
+    },
+    {
+      "id": "5329969f46ab",
+      "title": "Research that changes work",
+      "provocation": "When does research create understanding, and when does it merely create evidence?",
+      "whyNow": "A recent source is raising questions about research that changes work across product and design work.",
+      "lens": "Design",
+      "tag": "Research",
+      "origin": "source-backed",
+      "category": "Under the Radar",
+      "publishedAt": "2026-11-13T18:00:00.000Z",
+      "since": "2 weeks ago",
+      "relevanceScore": 0.429,
+      "categoryReason": "High relevance (0.43) with limited coverage over 17 days",
+      "sources": [
+        {
+          "name": "nngroup",
+          "title": "Research-In-The-Loop: How UXR Adapts to Development at AI Speed",
+          "url": "https://www.nngroup.com/articles/research-in-the-loop/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "publishedAt": "2026-11-13T18:00:00.000Z"
         }
       ]
     },
@@ -638,35 +682,13 @@
       "publishedAt": "2026-10-31T23:12:50.000Z",
       "since": "4 weeks ago",
       "relevanceScore": 0.429,
-      "categoryReason": "High relevance (0.43) with limited coverage over 29 days",
+      "categoryReason": "High relevance (0.43) with limited coverage over 30 days",
       "sources": [
         {
           "name": "devto-ux",
           "title": "Session Timeout UX: Show What Survives Sign-In in Your Public Demo",
           "url": "https://dev.to/urielbitton/session-timeout-ux-show-what-survives-sign-in-in-your-public-demo-2l81",
           "publishedAt": "2026-10-31T23:12:50.000Z"
-        }
-      ]
-    },
-    {
-      "id": "5329969f46ab",
-      "title": "Research that changes work",
-      "provocation": "When does research create understanding, and when does it merely create evidence?",
-      "whyNow": "A recent source is raising questions about research that changes work across product and design work.",
-      "lens": "Design",
-      "tag": "Research",
-      "origin": "source-backed",
-      "category": "Under the Radar",
-      "publishedAt": "2026-11-13T18:00:00.000Z",
-      "since": "2 weeks ago",
-      "relevanceScore": 0.429,
-      "categoryReason": "High relevance (0.43) with limited coverage over 17 days",
-      "sources": [
-        {
-          "name": "nngroup",
-          "title": "Research-In-The-Loop: How UXR Adapts to Development at AI Speed",
-          "url": "https://www.nngroup.com/articles/research-in-the-loop/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "publishedAt": "2026-11-13T18:00:00.000Z"
         }
       ]
     },
@@ -702,9 +724,9 @@
       "origin": "source-backed",
       "category": "Under the Radar",
       "publishedAt": "2026-11-06T08:00:00.000Z",
-      "since": "3 weeks ago",
+      "since": "4 weeks ago",
       "relevanceScore": 0.429,
-      "categoryReason": "High relevance (0.43) with limited coverage over 24 days",
+      "categoryReason": "High relevance (0.43) with limited coverage over 25 days",
       "sources": [
         {
           "name": "smashing",
@@ -720,73 +742,73 @@
       "source": "smashing",
       "ok": true,
       "items": 40,
-      "fetchedAt": "2026-11-30T07:36:50.723Z"
+      "fetchedAt": "2026-11-30T21:04:00.558Z"
     },
     {
       "source": "nngroup",
       "ok": true,
       "items": 20,
-      "fetchedAt": "2026-11-30T07:36:50.783Z"
+      "fetchedAt": "2026-11-30T21:04:00.608Z"
     },
     {
       "source": "uxcollective",
       "ok": true,
       "items": 10,
-      "fetchedAt": "2026-11-30T07:36:50.785Z"
+      "fetchedAt": "2026-11-30T21:04:00.610Z"
     },
     {
       "source": "alistapart",
       "ok": true,
       "items": 20,
-      "fetchedAt": "2026-11-30T07:36:50.786Z"
+      "fetchedAt": "2026-11-30T21:04:00.611Z"
     },
     {
       "source": "uxmatters",
       "ok": true,
       "items": 10,
-      "fetchedAt": "2026-11-30T07:36:50.787Z"
+      "fetchedAt": "2026-11-30T21:04:00.612Z"
     },
     {
       "source": "devto-ux",
       "ok": true,
       "items": 30,
-      "fetchedAt": "2026-11-30T07:36:50.788Z"
+      "fetchedAt": "2026-11-30T21:04:00.613Z"
     },
     {
       "source": "devto-design",
       "ok": true,
       "items": 30,
-      "fetchedAt": "2026-11-30T07:36:50.789Z"
+      "fetchedAt": "2026-11-30T21:04:00.614Z"
     },
     {
       "source": "hn-ux",
       "ok": true,
       "items": 4,
-      "fetchedAt": "2026-11-30T07:36:50.790Z"
+      "fetchedAt": "2026-11-30T21:04:00.615Z"
     },
     {
       "source": "hn-designsystem",
       "ok": true,
-      "items": 33,
-      "fetchedAt": "2026-11-30T07:36:50.791Z"
+      "items": 32,
+      "fetchedAt": "2026-11-30T21:04:00.616Z"
     },
     {
       "source": "arxiv-hci",
       "ok": true,
       "items": 30,
-      "fetchedAt": "2026-11-30T07:36:50.792Z"
+      "fetchedAt": "2026-11-30T21:04:00.617Z"
     },
     {
       "source": "gh-radix",
       "ok": true,
       "items": 0,
-      "fetchedAt": "2026-11-30T07:36:50.793Z"
+      "fetchedAt": "2026-11-30T21:04:00.618Z"
     },
     {
       "source": "gh-storybook",
       "ok": true,
-      "items": 3,
-      "fetchedAt": "2026-11-30T07:36:50.794Z"
+      "items": 2,
+      "fetchedAt": "2026-11-30T21:04:00.619Z"
     }
   ]
 }
