@@ -1,26 +1,16 @@
 {
-  "generatedAt": "2026-11-29T16:51:18.575Z",
+  "generatedAt": "2026-11-30T07:36:50.722Z",
   "summary": {
-    "topics": 39,
-    "flagged": 21,
+    "topics": 32,
+    "flagged": 19,
     "byFlag": {
-      "fallback-frame": 4,
-      "thin-match": 8,
-      "ambiguous": 9
+      "fallback-frame": 5,
+      "thin-match": 7,
+      "ambiguous": 7
     },
     "weakKeywords": [
       {
-        "keyword": "ai",
-        "theme": "Designing with uncertain systems",
-        "flagged": 5
-      },
-      {
         "keyword": "agent",
-        "theme": "Designing with uncertain systems",
-        "flagged": 3
-      },
-      {
-        "keyword": "generative",
         "theme": "Designing with uncertain systems",
         "flagged": 3
       },
@@ -30,7 +20,17 @@
         "flagged": 2
       },
       {
-        "keyword": "model",
+        "keyword": "interview",
+        "theme": "Research that changes work",
+        "flagged": 2
+      },
+      {
+        "keyword": "usability",
+        "theme": "Research that changes work",
+        "flagged": 2
+      },
+      {
+        "keyword": "ai",
         "theme": "Designing with uncertain systems",
         "flagged": 2
       },
@@ -43,16 +43,6 @@
         "keyword": "developer",
         "theme": "The work around the artifact",
         "flagged": 2
-      },
-      {
-        "keyword": "organization",
-        "theme": "Leadership through uncertainty",
-        "flagged": 2
-      },
-      {
-        "keyword": "interview",
-        "theme": "Research that changes work",
-        "flagged": 1
       },
       {
         "keyword": "insight",
@@ -70,8 +60,13 @@
         "flagged": 1
       },
       {
-        "keyword": "usability",
-        "theme": "Research that changes work",
+        "keyword": "model",
+        "theme": "Designing with uncertain systems",
+        "flagged": 1
+      },
+      {
+        "keyword": "generative",
+        "theme": "Designing with uncertain systems",
         "flagged": 1
       },
       {
@@ -95,6 +90,11 @@
         "flagged": 1
       },
       {
+        "keyword": "llm",
+        "theme": "Designing with uncertain systems",
+        "flagged": 1
+      },
+      {
         "keyword": "figma",
         "theme": "Design systems and judgment",
         "flagged": 1
@@ -113,23 +113,28 @@
         "keyword": "team",
         "theme": "Leadership through uncertainty",
         "flagged": 1
+      },
+      {
+        "keyword": "organization",
+        "theme": "Leadership through uncertainty",
+        "flagged": 1
       }
     ],
     "overusedFrames": [
       {
-        "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
-        "theme": "Designing with uncertain systems",
-        "topics": 6
+        "provocation": "Which assumption about how this work gets done deserves to be questioned?",
+        "theme": "How the work gets made",
+        "topics": 5
+      },
+      {
+        "provocation": "Which part of research work most often disappears between learning and deciding?",
+        "theme": "Research that changes work",
+        "topics": 3
       },
       {
         "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
         "theme": "Designing with uncertain systems",
-        "topics": 5
-      },
-      {
-        "provocation": "Which assumption about how this work gets done deserves to be questioned?",
-        "theme": "How the work gets made",
-        "topics": 4
+        "topics": 3
       },
       {
         "provocation": "What keeps getting lost between a design decision and its implementation?",
@@ -149,6 +154,25 @@
     }
   },
   "entries": [
+    {
+      "id": "679cad795361",
+      "theme": "How the work gets made",
+      "provocation": "Which assumption about how this work gets done deserves to be questioned?",
+      "tag": "Process",
+      "source": "devto-ux",
+      "sourceTitle": "P2P Fraud Is a UX Problem: How One \"Payment Confirmed\" Button Empties Wallets",
+      "sourceUrl": "https://dev.to/unctech/p2p-fraud-is-a-ux-problem-how-one-payment-confirmed-button-empties-wallets-21ge",
+      "match": {
+        "theme": null,
+        "score": 0,
+        "hits": [],
+        "runnerUp": null,
+        "forced": false
+      },
+      "flags": [
+        "fallback-frame"
+      ]
+    },
     {
       "id": "81c4f20298d0",
       "theme": "Research that changes work",
@@ -283,6 +307,68 @@
       ]
     },
     {
+      "id": "54b8c126fd89",
+      "theme": "Designing with uncertain systems",
+      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
+      "tag": "Research",
+      "source": "arxiv-hci",
+      "sourceTitle": "Comparing Dialogue Management Strategies with a Modular Platform for Conversational Agent Voting Advice Applications",
+      "sourceUrl": "https://arxiv.org/abs/2611.37484v1",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 3,
+        "hits": [
+          {
+            "keyword": "agent",
+            "where": "headline"
+          },
+          {
+            "keyword": "llm",
+            "where": "description"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Research that changes work",
+          "score": 3
+        },
+        "forced": false
+      },
+      "flags": [
+        "ambiguous"
+      ]
+    },
+    {
+      "id": "f00a42fd1683",
+      "theme": "Research that changes work",
+      "provocation": "Which part of research work most often disappears between learning and deciding?",
+      "tag": "Research",
+      "source": "arxiv-hci",
+      "sourceTitle": "Augmented Algorithm: Generating Interactive Algorithm Visualizations from Static Textbook Pseudocode",
+      "sourceUrl": "https://arxiv.org/abs/2611.35634v1",
+      "match": {
+        "theme": "Research that changes work",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "interview",
+            "where": "description"
+          },
+          {
+            "keyword": "usability",
+            "where": "description"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Designing with uncertain systems",
+          "score": 1
+        },
+        "forced": false
+      },
+      "flags": [
+        "thin-match"
+      ]
+    },
+    {
       "id": "577be07924fc",
       "theme": "Designing with uncertain systems",
       "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
@@ -301,64 +387,6 @@
         ],
         "runnerUp": {
           "theme": "Design systems and judgment",
-          "score": 2
-        },
-        "forced": false
-      },
-      "flags": [
-        "ambiguous"
-      ]
-    },
-    {
-      "id": "a11cc8b3066f",
-      "theme": "Designing with uncertain systems",
-      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
-      "tag": "Research",
-      "source": "arxiv-hci",
-      "sourceTitle": "Supporting Without Taking Over: AI Support in Gratitude Writing",
-      "sourceUrl": "https://arxiv.org/abs/2611.34673v1",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 3,
-        "hits": [
-          {
-            "keyword": "ai",
-            "where": "headline"
-          },
-          {
-            "keyword": "generative",
-            "where": "description"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Research that changes work",
-          "score": 3
-        },
-        "forced": false
-      },
-      "flags": [
-        "ambiguous"
-      ]
-    },
-    {
-      "id": "3a732bdbb628",
-      "theme": "Leadership through uncertainty",
-      "provocation": "What kind of clarity can a design leader provide without pretending to have certainty?",
-      "tag": "Research",
-      "source": "arxiv-hci",
-      "sourceTitle": "RecField: Embedding Recommendations into Spatial Movie Organization as Affordances for Serendipitous Encounters",
-      "sourceUrl": "https://arxiv.org/abs/2611.34330v1",
-      "match": {
-        "theme": "Leadership through uncertainty",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "organization",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Research that changes work",
           "score": 2
         },
         "forced": false
@@ -484,64 +512,6 @@
       ]
     },
     {
-      "id": "bd6ef0a921f1",
-      "theme": "Designing with uncertain systems",
-      "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
-      "tag": "AI",
-      "source": "arxiv-hci",
-      "sourceTitle": "Somatic Alignment: Scaffolding Non-Visible Inner Body Sensations in and beyond Vocal Pedagogy",
-      "sourceUrl": "https://arxiv.org/abs/2611.34133v1",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "model",
-            "where": "description"
-          },
-          {
-            "keyword": "generative",
-            "where": "description"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Research that changes work",
-          "score": 1
-        },
-        "forced": false
-      },
-      "flags": [
-        "thin-match"
-      ]
-    },
-    {
-      "id": "28ac98f347b3",
-      "theme": "Designing with uncertain systems",
-      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
-      "tag": "Research",
-      "source": "arxiv-hci",
-      "sourceTitle": "Beyond Average Gains: Probing the Equity--Vulnerability Tension in Structured Visual AI for Learning",
-      "sourceUrl": "https://arxiv.org/abs/2611.31899v1",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "ai",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Interfaces and attention",
-          "score": 2
-        },
-        "forced": false
-      },
-      "flags": [
-        "ambiguous"
-      ]
-    },
-    {
       "id": "feb9016c6972",
       "theme": "How the work gets made",
       "provocation": "Which assumption about how this work gets done deserves to be questioned?",
@@ -585,34 +555,6 @@
       },
       "flags": [
         "ambiguous"
-      ]
-    },
-    {
-      "id": "6281ea8c10de",
-      "theme": "Designing with uncertain systems",
-      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
-      "tag": "AI",
-      "source": "nngroup",
-      "sourceTitle": "Experience Design: Dropping the “User” from “User Experience”",
-      "sourceUrl": "https://www.nngroup.com/articles/ux-vs-experience-design/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "ai",
-            "where": "description"
-          },
-          {
-            "keyword": "agent",
-            "where": "description"
-          }
-        ],
-        "runnerUp": null,
-        "forced": false
-      },
-      "flags": [
-        "thin-match"
       ]
     },
     {
@@ -742,6 +684,35 @@
       "flags": [
         "thin-match"
       ]
+    },
+    {
+      "id": "be5c9d7fc363",
+      "theme": "Designing with uncertain systems",
+      "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
+      "tag": "AI",
+      "source": "arxiv-hci",
+      "sourceTitle": "Scout: A Game-Based Framework for Teaching Token, Energy, and Water Awareness in AI-Assisted Programming",
+      "sourceUrl": "https://arxiv.org/abs/2611.36822v1",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 3,
+        "hits": [
+          {
+            "keyword": "ai",
+            "where": "headline"
+          },
+          {
+            "keyword": "model",
+            "where": "description"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Design systems and judgment",
+          "score": 2
+        },
+        "forced": false
+      },
+      "flags": []
     },
     {
       "id": "625500c7aa59",
@@ -898,39 +869,6 @@
       "flags": []
     },
     {
-      "id": "29052dc27fde",
-      "theme": "Designing with uncertain systems",
-      "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
-      "tag": "AI",
-      "source": "arxiv-hci",
-      "sourceTitle": "Calm Agent: Reframing Agent Interaction around Intermittent Human Attention",
-      "sourceUrl": "https://arxiv.org/abs/2611.32009v1",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 4,
-        "hits": [
-          {
-            "keyword": "ai",
-            "where": "description"
-          },
-          {
-            "keyword": "agent",
-            "where": "headline"
-          },
-          {
-            "keyword": "generative",
-            "where": "description"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Interfaces and attention",
-          "score": 3
-        },
-        "forced": false
-      },
-      "flags": []
-    },
-    {
       "id": "75f07e84289d",
       "theme": "Design systems and judgment",
       "provocation": "When does consistency stop helping a team think clearly?",
@@ -948,93 +886,6 @@
           }
         ],
         "runnerUp": null,
-        "forced": false
-      },
-      "flags": []
-    },
-    {
-      "id": "9670474001ee",
-      "theme": "Interfaces and attention",
-      "provocation": "When does making an interaction easier also make its consequences harder to see?",
-      "tag": "Research",
-      "source": "arxiv-hci",
-      "sourceTitle": "Evaluating Strategies for Multimodal Bidirectional Interactions between Pedestrians and AVs",
-      "sourceUrl": "https://arxiv.org/abs/2611.33581v1",
-      "match": {
-        "theme": "Interfaces and attention",
-        "score": 3,
-        "hits": [
-          {
-            "keyword": "interface",
-            "where": "description"
-          },
-          {
-            "keyword": "interaction",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Research that changes work",
-          "score": 2
-        },
-        "forced": false
-      },
-      "flags": []
-    },
-    {
-      "id": "f4288f945108",
-      "theme": "Designing with uncertain systems",
-      "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
-      "tag": "AI",
-      "source": "arxiv-hci",
-      "sourceTitle": "One Style Fits All? Cultural Values Embedded in Conversational AI via a People-Pleasing Lens",
-      "sourceUrl": "https://arxiv.org/abs/2611.32939v1",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 3,
-        "hits": [
-          {
-            "keyword": "ai",
-            "where": "headline"
-          },
-          {
-            "keyword": "llm",
-            "where": "description"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Research that changes work",
-          "score": 1
-        },
-        "forced": false
-      },
-      "flags": []
-    },
-    {
-      "id": "910150d2ec7a",
-      "theme": "Designing with uncertain systems",
-      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
-      "tag": "AI",
-      "source": "arxiv-hci",
-      "sourceTitle": "Found in Translation: Five Entry Points to Translate AI Literacy Frameworks in the Design of Educational Materials",
-      "sourceUrl": "https://arxiv.org/abs/2611.32377v1",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 3,
-        "hits": [
-          {
-            "keyword": "ai",
-            "where": "headline"
-          },
-          {
-            "keyword": "generative",
-            "where": "description"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Research that changes work",
-          "score": 1
-        },
         "forced": false
       },
       "flags": []
@@ -1082,35 +933,6 @@
           }
         ],
         "runnerUp": null,
-        "forced": false
-      },
-      "flags": []
-    },
-    {
-      "id": "a2dcb2537a9f",
-      "theme": "Interfaces and attention",
-      "provocation": "When does making an interaction easier also make its consequences harder to see?",
-      "tag": "Research",
-      "source": "arxiv-hci",
-      "sourceTitle": "MidasTUI: Instant Tangible User Interfaces for Wearable Displays using Everyday Objects",
-      "sourceUrl": "https://arxiv.org/abs/2611.34945v1",
-      "match": {
-        "theme": "Interfaces and attention",
-        "score": 3,
-        "hits": [
-          {
-            "keyword": "interface",
-            "where": "headline"
-          },
-          {
-            "keyword": "interaction",
-            "where": "description"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Research that changes work",
-          "score": 1
-        },
         "forced": false
       },
       "flags": []
@@ -1206,35 +1028,6 @@
           }
         ],
         "runnerUp": null,
-        "forced": false
-      },
-      "flags": []
-    },
-    {
-      "id": "fe0354922a2f",
-      "theme": "Designing with uncertain systems",
-      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
-      "tag": "AI",
-      "source": "nngroup",
-      "sourceTitle": "The Role of UX in Agentic Software Factories",
-      "sourceUrl": "https://www.nngroup.com/articles/ux-agentic-software-factories/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 3,
-        "hits": [
-          {
-            "keyword": "ai",
-            "where": "description"
-          },
-          {
-            "keyword": "agent",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Automation and control",
-          "score": 2
-        },
         "forced": false
       },
       "flags": []
