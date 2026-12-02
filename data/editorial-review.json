@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-01T15:29:49.610Z",
+  "generatedAt": "2026-12-02T13:43:22.501Z",
   "summary": {
-    "topics": 33,
-    "flagged": 20,
+    "topics": 31,
+    "flagged": 19,
     "byFlag": {
-      "fallback-frame": 4,
-      "thin-match": 8,
-      "ambiguous": 9
+      "fallback-frame": 2,
+      "thin-match": 9,
+      "ambiguous": 8
     },
     "weakKeywords": [
       {
@@ -15,24 +15,49 @@
         "flagged": 5
       },
       {
-        "keyword": "accessibility",
-        "theme": "Access as a product choice",
-        "flagged": 3
-      },
-      {
-        "keyword": "accessible",
-        "theme": "Access as a product choice",
-        "flagged": 2
-      },
-      {
-        "keyword": "wcag",
-        "theme": "Access as a product choice",
+        "keyword": "team",
+        "theme": "Leadership through uncertainty",
         "flagged": 2
       },
       {
         "keyword": "agent",
         "theme": "Designing with uncertain systems",
         "flagged": 2
+      },
+      {
+        "keyword": "design system",
+        "theme": "Design systems and judgment",
+        "flagged": 2
+      },
+      {
+        "keyword": "manager",
+        "theme": "Leadership through uncertainty",
+        "flagged": 1
+      },
+      {
+        "keyword": "career",
+        "theme": "Leadership through uncertainty",
+        "flagged": 1
+      },
+      {
+        "keyword": "accessibility",
+        "theme": "Access as a product choice",
+        "flagged": 1
+      },
+      {
+        "keyword": "accessible",
+        "theme": "Access as a product choice",
+        "flagged": 1
+      },
+      {
+        "keyword": "wcag",
+        "theme": "Access as a product choice",
+        "flagged": 1
+      },
+      {
+        "keyword": "automation",
+        "theme": "Automation and control",
+        "flagged": 1
       },
       {
         "keyword": "generative",
@@ -47,11 +72,6 @@
       {
         "keyword": "process",
         "theme": "The work around the artifact",
-        "flagged": 1
-      },
-      {
-        "keyword": "design system",
-        "theme": "Design systems and judgment",
         "flagged": 1
       },
       {
@@ -70,11 +90,6 @@
         "flagged": 1
       },
       {
-        "keyword": "team",
-        "theme": "Leadership through uncertainty",
-        "flagged": 1
-      },
-      {
         "keyword": "organization",
         "theme": "Leadership through uncertainty",
         "flagged": 1
@@ -84,20 +99,10 @@
       {
         "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
         "theme": "Designing with uncertain systems",
-        "topics": 4
+        "topics": 5
       },
       {
-        "provocation": "Which assumption about how this work gets done deserves to be questioned?",
-        "theme": "How the work gets made",
-        "topics": 4
-      },
-      {
-        "provocation": "When does an accessibility compromise become a product decision rather than a technical constraint?",
-        "theme": "Access as a product choice",
-        "topics": 3
-      },
-      {
-        "provocation": "What judgment should a design system preserve rather than automate?",
+        "provocation": "Who gets to decide when the system should be broken?",
         "theme": "Design systems and judgment",
         "topics": 3
       }
@@ -109,6 +114,41 @@
     }
   },
   "entries": [
+    {
+      "id": "a677818c9215",
+      "theme": "Leadership through uncertainty",
+      "provocation": "When should a leader protect the team's judgment instead of accelerating its output?",
+      "tag": "Leadership",
+      "source": "uxcollective",
+      "sourceTitle": "You’re living in a networking event that never ends",
+      "sourceUrl": "https://uxdesign.cc/youre-living-in-a-networking-event-that-never-ends-66f3d4f9d1bb?source=rss----138adf9c44c---4",
+      "match": {
+        "theme": "Leadership through uncertainty",
+        "score": 3,
+        "hits": [
+          {
+            "keyword": "manager",
+            "where": "description"
+          },
+          {
+            "keyword": "career",
+            "where": "description"
+          },
+          {
+            "keyword": "team",
+            "where": "description"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Research that changes work",
+          "score": 2
+        },
+        "forced": false
+      },
+      "flags": [
+        "thin-match"
+      ]
+    },
     {
       "id": "e0bccad39bce",
       "theme": "Access as a product choice",
@@ -145,66 +185,6 @@
       ]
     },
     {
-      "id": "e077d2afa55a",
-      "theme": "Access as a product choice",
-      "provocation": "When does an accessibility compromise become a product decision rather than a technical constraint?",
-      "tag": "Process",
-      "source": "arxiv-hci",
-      "sourceTitle": "Beyond Alternative Text: Institutional Semantic Preparation and Local Question Answering for STEM Documents",
-      "sourceUrl": "https://arxiv.org/abs/2611.39552v1",
-      "match": {
-        "theme": "Access as a product choice",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "accessibility",
-            "where": "description"
-          },
-          {
-            "keyword": "accessible",
-            "where": "description"
-          }
-        ],
-        "runnerUp": {
-          "theme": "The work around the artifact",
-          "score": 2
-        },
-        "forced": false
-      },
-      "flags": [
-        "thin-match",
-        "ambiguous"
-      ]
-    },
-    {
-      "id": "56a22e499ab0",
-      "theme": "Designing with uncertain systems",
-      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
-      "tag": "AI",
-      "source": "uxcollective",
-      "sourceTitle": "When GenAIs color brew for color deficiency",
-      "sourceUrl": "https://uxdesign.cc/when-genais-color-brew-for-color-deficiency-726146d4dbb6?source=rss----138adf9c44c---4",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "ai",
-            "where": "description"
-          },
-          {
-            "keyword": "generative",
-            "where": "description"
-          }
-        ],
-        "runnerUp": null,
-        "forced": false
-      },
-      "flags": [
-        "thin-match"
-      ]
-    },
-    {
       "id": "4f5083c222db",
       "theme": "How the work gets made",
       "provocation": "Which assumption about how this work gets done deserves to be questioned?",
@@ -221,37 +201,6 @@
       },
       "flags": [
         "fallback-frame"
-      ]
-    },
-    {
-      "id": "e2b5b5c25215",
-      "theme": "Access as a product choice",
-      "provocation": "When does an accessibility compromise become a product decision rather than a technical constraint?",
-      "tag": "Ethics",
-      "source": "arxiv-hci",
-      "sourceTitle": "NavA11y: A Dynamic Analysis Approach for WCAG 2.4 Focus-Behavior Evaluation",
-      "sourceUrl": "https://arxiv.org/abs/2611.41283v1",
-      "match": {
-        "theme": "Access as a product choice",
-        "score": 3,
-        "hits": [
-          {
-            "keyword": "accessibility",
-            "where": "description"
-          },
-          {
-            "keyword": "wcag",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Interfaces and attention",
-          "score": 3
-        },
-        "forced": false
-      },
-      "flags": [
-        "ambiguous"
       ]
     },
     {
@@ -286,19 +235,46 @@
       ]
     },
     {
-      "id": "873d64807d13",
-      "theme": "Designing with uncertain systems",
-      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
-      "tag": "AI",
-      "source": "uxcollective",
-      "sourceTitle": "We’ve designed away the disagreement",
-      "sourceUrl": "https://uxdesign.cc/weve-designed-away-the-disagreement-df7602d58434?source=rss----138adf9c44c---4",
+      "id": "fb38a8dc09eb",
+      "theme": "Design systems and judgment",
+      "provocation": "Who gets to decide when the system should be broken?",
+      "tag": "Systems",
+      "source": "hn-designsystem",
+      "sourceTitle": "Technologists to create copy of GSA web design system amid AI-driven takeover",
+      "sourceUrl": "https://www.nextgov.com/digital-government/2026/10/technologists-create-trustworthy-copy-gsa-web-design-system-amid-ai-driven-takeover/416368/",
       "match": {
-        "theme": "Designing with uncertain systems",
+        "theme": "Design systems and judgment",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "design system",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Designing with uncertain systems",
+          "score": 2
+        },
+        "forced": false
+      },
+      "flags": [
+        "ambiguous"
+      ]
+    },
+    {
+      "id": "09db18ff49b7",
+      "theme": "Automation and control",
+      "provocation": "What control should never disappear simply because a task can be automated?",
+      "tag": "Process",
+      "source": "uxcollective",
+      "sourceTitle": "Say it out loud: The answer to one of design’s most pressing problems",
+      "sourceUrl": "https://uxdesign.cc/say-it-out-loud-the-answer-to-one-of-designs-most-pressing-problems-02fc2fa913bb?source=rss----138adf9c44c---4",
+      "match": {
+        "theme": "Automation and control",
         "score": 1,
         "hits": [
           {
-            "keyword": "ai",
+            "keyword": "automation",
             "where": "description"
           }
         ],
@@ -310,22 +286,31 @@
       ]
     },
     {
-      "id": "679cad795361",
-      "theme": "How the work gets made",
-      "provocation": "Which assumption about how this work gets done deserves to be questioned?",
-      "tag": "Process",
-      "source": "devto-ux",
-      "sourceTitle": "P2P Fraud Is a UX Problem: How One \"Payment Confirmed\" Button Empties Wallets",
-      "sourceUrl": "https://dev.to/unctech/p2p-fraud-is-a-ux-problem-how-one-payment-confirmed-button-empties-wallets-21ge",
+      "id": "56a22e499ab0",
+      "theme": "Designing with uncertain systems",
+      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
+      "tag": "AI",
+      "source": "uxcollective",
+      "sourceTitle": "When GenAIs color brew for color deficiency",
+      "sourceUrl": "https://uxdesign.cc/when-genais-color-brew-for-color-deficiency-726146d4dbb6?source=rss----138adf9c44c---4",
       "match": {
-        "theme": null,
-        "score": 0,
-        "hits": [],
+        "theme": "Designing with uncertain systems",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "ai",
+            "where": "description"
+          },
+          {
+            "keyword": "generative",
+            "where": "description"
+          }
+        ],
         "runnerUp": null,
         "forced": false
       },
       "flags": [
-        "fallback-frame"
+        "thin-match"
       ]
     },
     {
@@ -383,6 +368,30 @@
       ]
     },
     {
+      "id": "873d64807d13",
+      "theme": "Designing with uncertain systems",
+      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
+      "tag": "AI",
+      "source": "uxcollective",
+      "sourceTitle": "We’ve designed away the disagreement",
+      "sourceUrl": "https://uxdesign.cc/weve-designed-away-the-disagreement-df7602d58434?source=rss----138adf9c44c---4",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 1,
+        "hits": [
+          {
+            "keyword": "ai",
+            "where": "description"
+          }
+        ],
+        "runnerUp": null,
+        "forced": false
+      },
+      "flags": [
+        "thin-match"
+      ]
+    },
+    {
       "id": "7b26aeb48f2b",
       "theme": "Designing with uncertain systems",
       "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
@@ -407,52 +416,9 @@
       ]
     },
     {
-      "id": "41fad1127f18",
-      "theme": "The work around the artifact",
-      "provocation": "What keeps getting lost between a design decision and its implementation?",
-      "tag": "Process",
-      "source": "uxcollective",
-      "sourceTitle": "How I cut the code Claude writes by up to 16× and 97% per coded section",
-      "sourceUrl": "https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f?source=rss----138adf9c44c---4",
-      "match": {
-        "theme": "The work around the artifact",
-        "score": 1,
-        "hits": [
-          {
-            "keyword": "process",
-            "where": "description"
-          }
-        ],
-        "runnerUp": null,
-        "forced": false
-      },
-      "flags": [
-        "thin-match"
-      ]
-    },
-    {
-      "id": "13c2f6682267",
-      "theme": "How the work gets made",
-      "provocation": "Which assumption about how this work gets done deserves to be questioned?",
-      "tag": "Process",
-      "source": "uxcollective",
-      "sourceTitle": "The day after a holiday Japan doesn’t have",
-      "sourceUrl": "https://uxdesign.cc/the-day-after-a-holiday-japan-doesnt-have-2060c9e6b093?source=rss----138adf9c44c---4",
-      "match": {
-        "theme": null,
-        "score": 0,
-        "hits": [],
-        "runnerUp": null,
-        "forced": false
-      },
-      "flags": [
-        "fallback-frame"
-      ]
-    },
-    {
-      "id": "9cca55adbbbe",
+      "id": "58fb45f0370e",
       "theme": "Design systems and judgment",
-      "provocation": "What judgment should a design system preserve rather than automate?",
+      "provocation": "When does consistency stop helping a team think clearly?",
       "tag": "Systems",
       "source": "hn-designsystem",
       "sourceTitle": "An open source design system that's customizable and agent ready",
@@ -474,6 +440,30 @@
       },
       "flags": [
         "ambiguous"
+      ]
+    },
+    {
+      "id": "41fad1127f18",
+      "theme": "The work around the artifact",
+      "provocation": "What keeps getting lost between a design decision and its implementation?",
+      "tag": "Process",
+      "source": "uxcollective",
+      "sourceTitle": "How I cut the code Claude writes by up to 16× and 97% per coded section",
+      "sourceUrl": "https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f?source=rss----138adf9c44c---4",
+      "match": {
+        "theme": "The work around the artifact",
+        "score": 1,
+        "hits": [
+          {
+            "keyword": "process",
+            "where": "description"
+          }
+        ],
+        "runnerUp": null,
+        "forced": false
+      },
+      "flags": [
+        "thin-match"
       ]
     },
     {
@@ -673,64 +663,6 @@
       "flags": []
     },
     {
-      "id": "93258404c69d",
-      "theme": "Designing with uncertain systems",
-      "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
-      "tag": "AI",
-      "source": "arxiv-hci",
-      "sourceTitle": "Claiming to Detect AI-Written Texts: An Already Obsolete Conception of Working with LLMs? -Extended Bilingual Research Edition (L'Esprit d'Archim{è}de, 2026, 16)",
-      "sourceUrl": "https://arxiv.org/abs/2611.40748v1",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 5,
-        "hits": [
-          {
-            "keyword": "ai",
-            "where": "headline"
-          },
-          {
-            "keyword": "llm",
-            "where": "headline"
-          },
-          {
-            "keyword": "generative",
-            "where": "description"
-          }
-        ],
-        "runnerUp": {
-          "theme": "The work around the artifact",
-          "score": 3
-        },
-        "forced": false
-      },
-      "flags": []
-    },
-    {
-      "id": "07ad9113670f",
-      "theme": "Interfaces and attention",
-      "provocation": "Which interface choice quietly determines how a person understands the whole product?",
-      "tag": "Research",
-      "source": "arxiv-hci",
-      "sourceTitle": "Point-and-Shoot Targeting for Efficient Neurosurgical Trajectory Planning in Mobile Augmented Reality",
-      "sourceUrl": "https://arxiv.org/abs/2611.39957v1",
-      "match": {
-        "theme": "Interfaces and attention",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "mobile",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Research that changes work",
-          "score": 1
-        },
-        "forced": false
-      },
-      "flags": []
-    },
-    {
       "id": "625500c7aa59",
       "theme": "Designing with uncertain systems",
       "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
@@ -756,38 +688,23 @@
       "flags": []
     },
     {
-      "id": "15896664e7cb",
-      "theme": "Interfaces and attention",
-      "provocation": "What is the interface asking people to notice, and what does it teach them to ignore?",
-      "tag": "AI",
-      "source": "uxcollective",
-      "sourceTitle": "The end of the interface is the beginning of design",
-      "sourceUrl": "https://uxdesign.cc/the-end-of-the-interface-is-the-beginning-of-design-69752781d066?source=rss----138adf9c44c---4",
+      "id": "3cea851fe434",
+      "theme": "Design systems and judgment",
+      "provocation": "Who gets to decide when the system should be broken?",
+      "tag": "Systems",
+      "source": "hn-designsystem",
+      "sourceTitle": "An Open Letter on the Future of the U.S. Web Design System [pdf]",
+      "sourceUrl": "https://fedscoop.com/wp-content/uploads/sites/5/2026/09/Copy-of-USWDS-Open-Letter-for-publication.pdf",
       "match": {
-        "theme": "Interfaces and attention",
-        "score": 5,
+        "theme": "Design systems and judgment",
+        "score": 2,
         "hits": [
           {
-            "keyword": "interface",
+            "keyword": "design system",
             "where": "headline"
-          },
-          {
-            "keyword": "visual design",
-            "where": "description"
-          },
-          {
-            "keyword": "ui",
-            "where": "description"
-          },
-          {
-            "keyword": "search",
-            "where": "description"
           }
         ],
-        "runnerUp": {
-          "theme": "Designing with uncertain systems",
-          "score": 4
-        },
+        "runnerUp": null,
         "forced": false
       },
       "flags": []
@@ -857,6 +774,28 @@
           "theme": "Leadership through uncertainty",
           "score": 1
         },
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "9b61d04877b9",
+      "theme": "Designing with uncertain systems",
+      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
+      "tag": "AI",
+      "source": "devto-ux",
+      "sourceTitle": "Haiku com kit de UX: regras abertas e um código mínimo fazem um modelo pequeno acertar como um maior?",
+      "sourceUrl": "https://dev.to/melolabs_melo_0f8fdb509b9/haiku-com-kit-de-ux-regras-abertas-e-um-codigo-minimo-fazem-um-modelo-pequeno-acertar-como-um-26do",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "model",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": null,
         "forced": false
       },
       "flags": []
