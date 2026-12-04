@@ -1,9 +1,53 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-04T13:18:44.668Z",
-  "windowStart": "2026-11-04T13:18:44.668Z",
-  "windowEnd": "2026-12-04T13:18:44.668Z",
+  "generatedAt": "2026-12-04T23:05:06.009Z",
+  "windowStart": "2026-11-04T23:05:06.009Z",
+  "windowEnd": "2026-12-04T23:05:06.009Z",
   "topics": [
+    {
+      "id": "18f391ca99ad",
+      "title": "Research that changes work",
+      "provocation": "Which part of research work most often disappears between learning and deciding?",
+      "whyNow": "A recent source is raising questions about research that changes work across product and design work.",
+      "lens": "Design",
+      "tag": "Research",
+      "origin": "source-backed",
+      "category": "Latest",
+      "publishedAt": "2026-12-04T18:00:00.000Z",
+      "since": "today",
+      "relevanceScore": 0.857,
+      "categoryReason": "Published 0 days ago",
+      "sources": [
+        {
+          "name": "nngroup",
+          "title": "UX Research Cheat Sheet",
+          "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "publishedAt": "2026-12-04T18:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "4aff5f2ed1b5",
+      "title": "Design systems and judgment",
+      "provocation": "Who gets to decide when the system should be broken?",
+      "whyNow": "A recent source is raising questions about design systems and judgment across product and design work.",
+      "lens": "Design",
+      "tag": "Systems",
+      "origin": "source-backed",
+      "category": "Latest",
+      "publishedAt": "2026-12-04T18:00:00.000Z",
+      "since": "today",
+      "relevanceScore": 0.857,
+      "categoryReason": "Published 0 days ago",
+      "sources": [
+        {
+          "name": "nngroup",
+          "title": "Design Systems 101",
+          "url": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "publishedAt": "2026-12-04T18:00:00.000Z"
+        }
+      ]
+    },
     {
       "id": "d10c5325b3b6",
       "title": "Design systems and judgment",
@@ -181,68 +225,24 @@
       ]
     },
     {
-      "id": "fa1356cbe499",
-      "title": "Research that changes work",
-      "provocation": "What makes an insight powerful enough to change a team's direction?",
-      "whyNow": "A recent source is raising questions about research that changes work across product and design work.",
-      "lens": "Design",
-      "tag": "Research",
+      "id": "dd67e4ed7eb5",
+      "title": "How the work gets made",
+      "provocation": "Which assumption about how this work gets done deserves to be questioned?",
+      "whyNow": "A recent source is raising questions about how the work gets made across product and design work.",
+      "lens": "Ways of Working",
+      "tag": "Process",
       "origin": "source-backed",
       "category": "Latest",
-      "publishedAt": "2026-12-03T07:53:34.000Z",
-      "since": "yesterday",
+      "publishedAt": "2026-12-04T22:22:45.000Z",
+      "since": "today",
       "relevanceScore": 0.429,
-      "categoryReason": "Published 1 days ago",
+      "categoryReason": "Published 0 days ago",
       "sources": [
         {
-          "name": "arxiv-hci",
-          "title": "AreaCatcher: Microgesture-Based Quasi-mode Parallel Multi-selection for Gaze+Pinch",
-          "url": "https://arxiv.org/abs/2612.05181v1",
-          "publishedAt": "2026-12-03T07:53:34.000Z"
-        }
-      ]
-    },
-    {
-      "id": "c53cd92ef018",
-      "title": "Designing with uncertain systems",
-      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
-      "whyNow": "A recent source is raising questions about designing with uncertain systems across product and design work.",
-      "lens": "Technology",
-      "tag": "AI",
-      "origin": "source-backed",
-      "category": "Latest",
-      "publishedAt": "2026-12-03T07:23:19.000Z",
-      "since": "yesterday",
-      "relevanceScore": 0.429,
-      "categoryReason": "Published 1 days ago",
-      "sources": [
-        {
-          "name": "arxiv-hci",
-          "title": "COMICA: A System for Collaborative Multimodal Iteration in Computer-Aided Design",
-          "url": "https://arxiv.org/abs/2612.05143v1",
-          "publishedAt": "2026-12-03T07:23:19.000Z"
-        }
-      ]
-    },
-    {
-      "id": "25c76ae9e85d",
-      "title": "Designing with uncertain systems",
-      "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
-      "whyNow": "A recent source is raising questions about designing with uncertain systems across product and design work.",
-      "lens": "Technology",
-      "tag": "AI",
-      "origin": "source-backed",
-      "category": "Latest",
-      "publishedAt": "2026-12-02T19:57:21.000Z",
-      "since": "2 days ago",
-      "relevanceScore": 0.429,
-      "categoryReason": "Published 2 days ago",
-      "sources": [
-        {
-          "name": "arxiv-hci",
-          "title": "The Curious Case of Character.Ai! Design Intent, Situated Use, and the Talking Machine: An HCI Perspective",
-          "url": "https://arxiv.org/abs/2612.04575v1",
-          "publishedAt": "2026-12-02T19:57:21.000Z"
+          "name": "uxcollective",
+          "title": "To write better, break the rules",
+          "url": "https://uxdesign.cc/to-write-better-break-the-rules-324f1d589c9e?source=rss----138adf9c44c---4",
+          "publishedAt": "2026-12-04T22:22:45.000Z"
         }
       ]
     },
@@ -293,28 +293,6 @@
           "title": "You’re living in a networking event that never ends",
           "url": "https://uxdesign.cc/youre-living-in-a-networking-event-that-never-ends-66f3d4f9d1bb?source=rss----138adf9c44c---4",
           "publishedAt": "2026-12-01T22:49:37.000Z"
-        }
-      ]
-    },
-    {
-      "id": "56a22e499ab0",
-      "title": "Designing with uncertain systems",
-      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
-      "whyNow": "A recent source is raising questions about designing with uncertain systems across product and design work.",
-      "lens": "Technology",
-      "tag": "AI",
-      "origin": "source-backed",
-      "category": "Latest",
-      "publishedAt": "2026-12-01T11:49:00.000Z",
-      "since": "3 days ago",
-      "relevanceScore": 0.714,
-      "categoryReason": "Published 3 days ago",
-      "sources": [
-        {
-          "name": "uxcollective",
-          "title": "When GenAIs color brew for color deficiency",
-          "url": "https://uxdesign.cc/when-genais-color-brew-for-color-deficiency-726146d4dbb6?source=rss----138adf9c44c---4",
-          "publishedAt": "2026-12-01T11:49:00.000Z"
         }
       ]
     },
@@ -407,6 +385,50 @@
       ]
     },
     {
+      "id": "fa1356cbe499",
+      "title": "Research that changes work",
+      "provocation": "What makes an insight powerful enough to change a team's direction?",
+      "whyNow": "A recent source is raising questions about research that changes work across product and design work.",
+      "lens": "Design",
+      "tag": "Research",
+      "origin": "source-backed",
+      "category": "Latest",
+      "publishedAt": "2026-12-03T07:53:34.000Z",
+      "since": "2 days ago",
+      "relevanceScore": 0.429,
+      "categoryReason": "Published 2 days ago",
+      "sources": [
+        {
+          "name": "arxiv-hci",
+          "title": "AreaCatcher: Microgesture-Based Quasi-mode Parallel Multi-selection for Gaze+Pinch",
+          "url": "https://arxiv.org/abs/2612.05181v1",
+          "publishedAt": "2026-12-03T07:53:34.000Z"
+        }
+      ]
+    },
+    {
+      "id": "c53cd92ef018",
+      "title": "Designing with uncertain systems",
+      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
+      "whyNow": "A recent source is raising questions about designing with uncertain systems across product and design work.",
+      "lens": "Technology",
+      "tag": "AI",
+      "origin": "source-backed",
+      "category": "Latest",
+      "publishedAt": "2026-12-03T07:23:19.000Z",
+      "since": "2 days ago",
+      "relevanceScore": 0.429,
+      "categoryReason": "Published 2 days ago",
+      "sources": [
+        {
+          "name": "arxiv-hci",
+          "title": "COMICA: A System for Collaborative Multimodal Iteration in Computer-Aided Design",
+          "url": "https://arxiv.org/abs/2612.05143v1",
+          "publishedAt": "2026-12-03T07:23:19.000Z"
+        }
+      ]
+    },
+    {
       "id": "ba3358276e7f",
       "title": "How the work gets made",
       "provocation": "Which assumption about how this work gets done deserves to be questioned?",
@@ -425,6 +447,28 @@
           "title": "Missing trash cans, shifting norms",
           "url": "https://uxdesign.cc/why-japan-has-started-asking-you-not-to-eat-while-walking-1820fd19f1fe?source=rss----138adf9c44c---4",
           "publishedAt": "2026-12-02T22:15:36.000Z"
+        }
+      ]
+    },
+    {
+      "id": "25c76ae9e85d",
+      "title": "Designing with uncertain systems",
+      "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
+      "whyNow": "A recent source is raising questions about designing with uncertain systems across product and design work.",
+      "lens": "Technology",
+      "tag": "AI",
+      "origin": "source-backed",
+      "category": "Latest",
+      "publishedAt": "2026-12-02T19:57:21.000Z",
+      "since": "2 days ago",
+      "relevanceScore": 0.429,
+      "categoryReason": "Published 2 days ago",
+      "sources": [
+        {
+          "name": "arxiv-hci",
+          "title": "The Curious Case of Character.Ai! Design Intent, Situated Use, and the Talking Machine: An HCI Perspective",
+          "url": "https://arxiv.org/abs/2612.04575v1",
+          "publishedAt": "2026-12-02T19:57:21.000Z"
         }
       ]
     },
@@ -526,9 +570,9 @@
       "origin": "source-backed",
       "category": "Under the Radar",
       "publishedAt": "2026-11-17T08:00:00.000Z",
-      "since": "2 weeks ago",
+      "since": "3 weeks ago",
       "relevanceScore": 0.571,
-      "categoryReason": "High relevance (0.57) with limited coverage over 17 days",
+      "categoryReason": "High relevance (0.57) with limited coverage over 18 days",
       "sources": [
         {
           "name": "smashing",
@@ -594,7 +638,7 @@
       "publishedAt": "2026-11-07T09:51:49.000Z",
       "since": "4 weeks ago",
       "relevanceScore": 0.714,
-      "categoryReason": "High relevance (0.71) with limited coverage over 27 days",
+      "categoryReason": "High relevance (0.71) with limited coverage over 28 days",
       "sources": [
         {
           "name": "devto-design",
@@ -638,7 +682,7 @@
       "publishedAt": "2026-11-06T10:35:22.000Z",
       "since": "4 weeks ago",
       "relevanceScore": 0.429,
-      "categoryReason": "High relevance (0.43) with limited coverage over 28 days",
+      "categoryReason": "High relevance (0.43) with limited coverage over 29 days",
       "sources": [
         {
           "name": "devto-ux",
@@ -704,7 +748,7 @@
       "publishedAt": "2026-11-11T10:17:16.000Z",
       "since": "3 weeks ago",
       "relevanceScore": 0.429,
-      "categoryReason": "High relevance (0.43) with limited coverage over 23 days",
+      "categoryReason": "High relevance (0.43) with limited coverage over 24 days",
       "sources": [
         {
           "name": "devto-ux",
@@ -770,7 +814,7 @@
       "publishedAt": "2026-11-06T08:00:00.000Z",
       "since": "4 weeks ago",
       "relevanceScore": 0.429,
-      "categoryReason": "High relevance (0.43) with limited coverage over 28 days",
+      "categoryReason": "High relevance (0.43) with limited coverage over 29 days",
       "sources": [
         {
           "name": "smashing",
@@ -786,73 +830,73 @@
       "source": "smashing",
       "ok": true,
       "items": 40,
-      "fetchedAt": "2026-12-04T13:18:44.669Z"
+      "fetchedAt": "2026-12-04T23:05:06.010Z"
     },
     {
       "source": "nngroup",
       "ok": true,
       "items": 20,
-      "fetchedAt": "2026-12-04T13:18:44.722Z"
+      "fetchedAt": "2026-12-04T23:05:06.051Z"
     },
     {
       "source": "uxcollective",
       "ok": true,
       "items": 10,
-      "fetchedAt": "2026-12-04T13:18:44.723Z"
+      "fetchedAt": "2026-12-04T23:05:06.052Z"
     },
     {
       "source": "alistapart",
       "ok": true,
       "items": 20,
-      "fetchedAt": "2026-12-04T13:18:44.724Z"
+      "fetchedAt": "2026-12-04T23:05:06.054Z"
     },
     {
       "source": "uxmatters",
       "ok": true,
       "items": 10,
-      "fetchedAt": "2026-12-04T13:18:44.725Z"
+      "fetchedAt": "2026-12-04T23:05:06.054Z"
     },
     {
       "source": "devto-ux",
       "ok": true,
       "items": 30,
-      "fetchedAt": "2026-12-04T13:18:44.726Z"
+      "fetchedAt": "2026-12-04T23:05:06.055Z"
     },
     {
       "source": "devto-design",
       "ok": true,
       "items": 30,
-      "fetchedAt": "2026-12-04T13:18:44.727Z"
+      "fetchedAt": "2026-12-04T23:05:06.056Z"
     },
     {
       "source": "hn-ux",
       "ok": true,
       "items": 5,
-      "fetchedAt": "2026-12-04T13:18:44.727Z"
+      "fetchedAt": "2026-12-04T23:05:06.057Z"
     },
     {
       "source": "hn-designsystem",
       "ok": true,
       "items": 31,
-      "fetchedAt": "2026-12-04T13:18:44.728Z"
+      "fetchedAt": "2026-12-04T23:05:06.057Z"
     },
     {
       "source": "arxiv-hci",
       "ok": true,
       "items": 30,
-      "fetchedAt": "2026-12-04T13:18:44.729Z"
+      "fetchedAt": "2026-12-04T23:05:06.058Z"
     },
     {
       "source": "gh-radix",
       "ok": true,
       "items": 0,
-      "fetchedAt": "2026-12-04T13:18:44.729Z"
+      "fetchedAt": "2026-12-04T23:05:06.059Z"
     },
     {
       "source": "gh-storybook",
       "ok": true,
       "items": 5,
-      "fetchedAt": "2026-12-04T13:18:44.730Z"
+      "fetchedAt": "2026-12-04T23:05:06.060Z"
     }
   ]
 }

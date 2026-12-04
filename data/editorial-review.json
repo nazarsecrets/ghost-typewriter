@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-04T13:18:44.668Z",
+  "generatedAt": "2026-12-04T23:05:06.009Z",
   "summary": {
-    "topics": 35,
+    "topics": 37,
     "flagged": 21,
     "byFlag": {
-      "fallback-frame": 4,
-      "thin-match": 10,
+      "fallback-frame": 5,
+      "thin-match": 9,
       "ambiguous": 7
     },
     "weakKeywords": [
@@ -17,7 +17,7 @@
       {
         "keyword": "ai",
         "theme": "Designing with uncertain systems",
-        "flagged": 4
+        "flagged": 3
       },
       {
         "keyword": "agent",
@@ -75,18 +75,13 @@
         "flagged": 1
       },
       {
-        "keyword": "usability",
-        "theme": "Research that changes work",
-        "flagged": 1
-      },
-      {
-        "keyword": "generative",
-        "theme": "Designing with uncertain systems",
-        "flagged": 1
-      },
-      {
         "keyword": "design system",
         "theme": "Design systems and judgment",
+        "flagged": 1
+      },
+      {
+        "keyword": "usability",
+        "theme": "Research that changes work",
         "flagged": 1
       },
       {
@@ -114,12 +109,12 @@
       {
         "provocation": "Which assumption about how this work gets done deserves to be questioned?",
         "theme": "How the work gets made",
-        "topics": 4
+        "topics": 5
       },
       {
         "provocation": "Who gets to decide when the system should be broken?",
         "theme": "Design systems and judgment",
-        "topics": 3
+        "topics": 4
       },
       {
         "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
@@ -127,18 +122,13 @@
         "topics": 3
       },
       {
-        "provocation": "What makes an insight powerful enough to change a team's direction?",
-        "theme": "Research that changes work",
-        "topics": 3
-      },
-      {
-        "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
-        "theme": "Designing with uncertain systems",
-        "topics": 3
-      },
-      {
         "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
         "theme": "Designing with uncertain systems",
+        "topics": 3
+      },
+      {
+        "provocation": "What makes an insight powerful enough to change a team's direction?",
+        "theme": "Research that changes work",
         "topics": 3
       }
     ],
@@ -309,62 +299,22 @@
       ]
     },
     {
-      "id": "fa1356cbe499",
-      "theme": "Research that changes work",
-      "provocation": "What makes an insight powerful enough to change a team's direction?",
-      "tag": "Research",
-      "source": "arxiv-hci",
-      "sourceTitle": "AreaCatcher: Microgesture-Based Quasi-mode Parallel Multi-selection for Gaze+Pinch",
-      "sourceUrl": "https://arxiv.org/abs/2612.05181v1",
+      "id": "dd67e4ed7eb5",
+      "theme": "How the work gets made",
+      "provocation": "Which assumption about how this work gets done deserves to be questioned?",
+      "tag": "Process",
+      "source": "uxcollective",
+      "sourceTitle": "To write better, break the rules",
+      "sourceUrl": "https://uxdesign.cc/to-write-better-break-the-rules-324f1d589c9e?source=rss----138adf9c44c---4",
       "match": {
-        "theme": "Research that changes work",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "research",
-            "where": "description"
-          },
-          {
-            "keyword": "usability",
-            "where": "description"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Designing with uncertain systems",
-          "score": 1
-        },
-        "forced": false
-      },
-      "flags": [
-        "thin-match"
-      ]
-    },
-    {
-      "id": "c53cd92ef018",
-      "theme": "Designing with uncertain systems",
-      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
-      "tag": "AI",
-      "source": "arxiv-hci",
-      "sourceTitle": "COMICA: A System for Collaborative Multimodal Iteration in Computer-Aided Design",
-      "sourceUrl": "https://arxiv.org/abs/2612.05143v1",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "ai",
-            "where": "description"
-          },
-          {
-            "keyword": "agent",
-            "where": "description"
-          }
-        ],
+        "theme": null,
+        "score": 0,
+        "hits": [],
         "runnerUp": null,
         "forced": false
       },
       "flags": [
-        "thin-match"
+        "fallback-frame"
       ]
     },
     {
@@ -396,34 +346,6 @@
           "theme": "Research that changes work",
           "score": 2
         },
-        "forced": false
-      },
-      "flags": [
-        "thin-match"
-      ]
-    },
-    {
-      "id": "56a22e499ab0",
-      "theme": "Designing with uncertain systems",
-      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
-      "tag": "AI",
-      "source": "uxcollective",
-      "sourceTitle": "When GenAIs color brew for color deficiency",
-      "sourceUrl": "https://uxdesign.cc/when-genais-color-brew-for-color-deficiency-726146d4dbb6?source=rss----138adf9c44c---4",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "ai",
-            "where": "description"
-          },
-          {
-            "keyword": "generative",
-            "where": "description"
-          }
-        ],
-        "runnerUp": null,
         "forced": false
       },
       "flags": [
@@ -482,6 +404,65 @@
       },
       "flags": [
         "ambiguous"
+      ]
+    },
+    {
+      "id": "fa1356cbe499",
+      "theme": "Research that changes work",
+      "provocation": "What makes an insight powerful enough to change a team's direction?",
+      "tag": "Research",
+      "source": "arxiv-hci",
+      "sourceTitle": "AreaCatcher: Microgesture-Based Quasi-mode Parallel Multi-selection for Gaze+Pinch",
+      "sourceUrl": "https://arxiv.org/abs/2612.05181v1",
+      "match": {
+        "theme": "Research that changes work",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "research",
+            "where": "description"
+          },
+          {
+            "keyword": "usability",
+            "where": "description"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Designing with uncertain systems",
+          "score": 1
+        },
+        "forced": false
+      },
+      "flags": [
+        "thin-match"
+      ]
+    },
+    {
+      "id": "c53cd92ef018",
+      "theme": "Designing with uncertain systems",
+      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
+      "tag": "AI",
+      "source": "arxiv-hci",
+      "sourceTitle": "COMICA: A System for Collaborative Multimodal Iteration in Computer-Aided Design",
+      "sourceUrl": "https://arxiv.org/abs/2612.05143v1",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "ai",
+            "where": "description"
+          },
+          {
+            "keyword": "agent",
+            "where": "description"
+          }
+        ],
+        "runnerUp": null,
+        "forced": false
+      },
+      "flags": [
+        "thin-match"
       ]
     },
     {
@@ -729,6 +710,50 @@
       ]
     },
     {
+      "id": "18f391ca99ad",
+      "theme": "Research that changes work",
+      "provocation": "Which part of research work most often disappears between learning and deciding?",
+      "tag": "Research",
+      "source": "nngroup",
+      "sourceTitle": "UX Research Cheat Sheet",
+      "sourceUrl": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "match": {
+        "theme": "Research that changes work",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "research",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": null,
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "4aff5f2ed1b5",
+      "theme": "Design systems and judgment",
+      "provocation": "Who gets to decide when the system should be broken?",
+      "tag": "Systems",
+      "source": "nngroup",
+      "sourceTitle": "Design Systems 101",
+      "sourceUrl": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "match": {
+        "theme": "Design systems and judgment",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "design system",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": null,
+        "forced": false
+      },
+      "flags": []
+    },
+    {
       "id": "d10c5325b3b6",
       "theme": "Design systems and judgment",
       "provocation": "Who gets to decide when the system should be broken?",
@@ -821,43 +846,6 @@
       "flags": []
     },
     {
-      "id": "25c76ae9e85d",
-      "theme": "Designing with uncertain systems",
-      "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
-      "tag": "AI",
-      "source": "arxiv-hci",
-      "sourceTitle": "The Curious Case of Character.Ai! Design Intent, Situated Use, and the Talking Machine: An HCI Perspective",
-      "sourceUrl": "https://arxiv.org/abs/2612.04575v1",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 5,
-        "hits": [
-          {
-            "keyword": "ai",
-            "where": "headline"
-          },
-          {
-            "keyword": "agent",
-            "where": "description"
-          },
-          {
-            "keyword": "model",
-            "where": "description"
-          },
-          {
-            "keyword": "llm",
-            "where": "description"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Interfaces and attention",
-          "score": 2
-        },
-        "forced": false
-      },
-      "flags": []
-    },
-    {
       "id": "7a7c98e576ea",
       "theme": "Leadership through uncertainty",
       "provocation": "What kind of clarity can a design leader provide without pretending to have certainty?",
@@ -919,6 +907,43 @@
           }
         ],
         "runnerUp": null,
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "25c76ae9e85d",
+      "theme": "Designing with uncertain systems",
+      "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
+      "tag": "AI",
+      "source": "arxiv-hci",
+      "sourceTitle": "The Curious Case of Character.Ai! Design Intent, Situated Use, and the Talking Machine: An HCI Perspective",
+      "sourceUrl": "https://arxiv.org/abs/2612.04575v1",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 5,
+        "hits": [
+          {
+            "keyword": "ai",
+            "where": "headline"
+          },
+          {
+            "keyword": "agent",
+            "where": "description"
+          },
+          {
+            "keyword": "model",
+            "where": "description"
+          },
+          {
+            "keyword": "llm",
+            "where": "description"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Interfaces and attention",
+          "score": 2
+        },
         "forced": false
       },
       "flags": []
