@@ -1,53 +1,9 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-04T23:05:06.009Z",
-  "windowStart": "2026-11-04T23:05:06.009Z",
-  "windowEnd": "2026-12-04T23:05:06.009Z",
+  "generatedAt": "2026-12-05T07:08:06.102Z",
+  "windowStart": "2026-11-05T07:08:06.102Z",
+  "windowEnd": "2026-12-05T07:08:06.102Z",
   "topics": [
-    {
-      "id": "18f391ca99ad",
-      "title": "Research that changes work",
-      "provocation": "Which part of research work most often disappears between learning and deciding?",
-      "whyNow": "A recent source is raising questions about research that changes work across product and design work.",
-      "lens": "Design",
-      "tag": "Research",
-      "origin": "source-backed",
-      "category": "Latest",
-      "publishedAt": "2026-12-04T18:00:00.000Z",
-      "since": "today",
-      "relevanceScore": 0.857,
-      "categoryReason": "Published 0 days ago",
-      "sources": [
-        {
-          "name": "nngroup",
-          "title": "UX Research Cheat Sheet",
-          "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "publishedAt": "2026-12-04T18:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "4aff5f2ed1b5",
-      "title": "Design systems and judgment",
-      "provocation": "Who gets to decide when the system should be broken?",
-      "whyNow": "A recent source is raising questions about design systems and judgment across product and design work.",
-      "lens": "Design",
-      "tag": "Systems",
-      "origin": "source-backed",
-      "category": "Latest",
-      "publishedAt": "2026-12-04T18:00:00.000Z",
-      "since": "today",
-      "relevanceScore": 0.857,
-      "categoryReason": "Published 0 days ago",
-      "sources": [
-        {
-          "name": "nngroup",
-          "title": "Design Systems 101",
-          "url": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "publishedAt": "2026-12-04T18:00:00.000Z"
-        }
-      ]
-    },
     {
       "id": "d10c5325b3b6",
       "title": "Design systems and judgment",
@@ -58,9 +14,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-04T12:18:47.000Z",
-      "since": "today",
+      "since": "yesterday",
       "relevanceScore": 1,
-      "categoryReason": "Published 0 days ago",
+      "categoryReason": "Published 1 days ago",
       "sources": [
         {
           "name": "uxcollective",
@@ -102,9 +58,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-03T11:49:19.000Z",
-      "since": "yesterday",
+      "since": "2 days ago",
       "relevanceScore": 1,
-      "categoryReason": "Published 1 days ago",
+      "categoryReason": "Published 2 days ago",
       "sources": [
         {
           "name": "uxcollective",
@@ -146,9 +102,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-01T11:50:45.000Z",
-      "since": "3 days ago",
+      "since": "4 days ago",
       "relevanceScore": 1,
-      "categoryReason": "Published 3 days ago",
+      "categoryReason": "Published 4 days ago",
       "sources": [
         {
           "name": "uxcollective",
@@ -168,9 +124,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-01T11:49:27.000Z",
-      "since": "3 days ago",
+      "since": "4 days ago",
       "relevanceScore": 1,
-      "categoryReason": "Published 3 days ago",
+      "categoryReason": "Published 4 days ago",
       "sources": [
         {
           "name": "uxcollective",
@@ -190,9 +146,9 @@
       "origin": "source-backed",
       "category": "Trending",
       "publishedAt": "2026-11-30T17:45:27.000Z",
-      "since": "4 days ago",
+      "since": "5 days ago",
       "relevanceScore": 0.429,
-      "categoryReason": "Ranked in a design community feed within 4 days",
+      "categoryReason": "Ranked in a design community feed within 5 days",
       "sources": [
         {
           "name": "devto-ux",
@@ -212,9 +168,9 @@
       "origin": "source-backed",
       "category": "Trending",
       "publishedAt": "2026-12-02T16:41:39.000Z",
-      "since": "2 days ago",
+      "since": "3 days ago",
       "relevanceScore": 0.857,
-      "categoryReason": "Ranked in a design community feed within 2 days",
+      "categoryReason": "Ranked in a design community feed within 3 days",
       "sources": [
         {
           "name": "devto-design",
@@ -225,24 +181,46 @@
       ]
     },
     {
-      "id": "dd67e4ed7eb5",
-      "title": "How the work gets made",
-      "provocation": "Which assumption about how this work gets done deserves to be questioned?",
-      "whyNow": "A recent source is raising questions about how the work gets made across product and design work.",
-      "lens": "Ways of Working",
-      "tag": "Process",
+      "id": "18f391ca99ad",
+      "title": "Research that changes work",
+      "provocation": "Which part of research work most often disappears between learning and deciding?",
+      "whyNow": "A recent source is raising questions about research that changes work across product and design work.",
+      "lens": "Design",
+      "tag": "Research",
       "origin": "source-backed",
       "category": "Latest",
-      "publishedAt": "2026-12-04T22:22:45.000Z",
-      "since": "today",
-      "relevanceScore": 0.429,
-      "categoryReason": "Published 0 days ago",
+      "publishedAt": "2026-12-04T18:00:00.000Z",
+      "since": "yesterday",
+      "relevanceScore": 0.857,
+      "categoryReason": "Published 1 days ago",
       "sources": [
         {
-          "name": "uxcollective",
-          "title": "To write better, break the rules",
-          "url": "https://uxdesign.cc/to-write-better-break-the-rules-324f1d589c9e?source=rss----138adf9c44c---4",
-          "publishedAt": "2026-12-04T22:22:45.000Z"
+          "name": "nngroup",
+          "title": "UX Research Cheat Sheet",
+          "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "publishedAt": "2026-12-04T18:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "4aff5f2ed1b5",
+      "title": "Design systems and judgment",
+      "provocation": "Who gets to decide when the system should be broken?",
+      "whyNow": "A recent source is raising questions about design systems and judgment across product and design work.",
+      "lens": "Design",
+      "tag": "Systems",
+      "origin": "source-backed",
+      "category": "Latest",
+      "publishedAt": "2026-12-04T18:00:00.000Z",
+      "since": "yesterday",
+      "relevanceScore": 0.857,
+      "categoryReason": "Published 1 days ago",
+      "sources": [
+        {
+          "name": "nngroup",
+          "title": "Design Systems 101",
+          "url": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "publishedAt": "2026-12-04T18:00:00.000Z"
         }
       ]
     },
@@ -256,9 +234,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-02T14:42:28.000Z",
-      "since": "2 days ago",
+      "since": "3 days ago",
       "relevanceScore": 0.714,
-      "categoryReason": "Published 2 days ago",
+      "categoryReason": "Published 3 days ago",
       "sources": [
         {
           "name": "nngroup",
@@ -306,9 +284,9 @@
       "origin": "source-backed",
       "category": "Under the Radar",
       "publishedAt": "2026-11-17T12:00:00.000Z",
-      "since": "2 weeks ago",
+      "since": "3 weeks ago",
       "relevanceScore": 1,
-      "categoryReason": "High relevance (1.00) with limited coverage over 17 days",
+      "categoryReason": "High relevance (1.00) with limited coverage over 18 days",
       "sources": [
         {
           "name": "smashing",
@@ -330,7 +308,7 @@
       "publishedAt": "2026-11-18T15:30:57.000Z",
       "since": "2 weeks ago",
       "relevanceScore": 0.857,
-      "categoryReason": "High relevance (0.86) with limited coverage over 16 days",
+      "categoryReason": "High relevance (0.86) with limited coverage over 17 days",
       "sources": [
         {
           "name": "hn-designsystem",
@@ -381,6 +359,28 @@
           "title": "Technologists to create copy of GSA web design system amid AI-driven takeover",
           "url": "https://www.nextgov.com/digital-government/2026/10/technologists-create-trustworthy-copy-gsa-web-design-system-amid-ai-driven-takeover/416368/",
           "publishedAt": "2026-12-01T22:55:33.000Z"
+        }
+      ]
+    },
+    {
+      "id": "dd67e4ed7eb5",
+      "title": "How the work gets made",
+      "provocation": "Which assumption about how this work gets done deserves to be questioned?",
+      "whyNow": "A recent source is raising questions about how the work gets made across product and design work.",
+      "lens": "Ways of Working",
+      "tag": "Process",
+      "origin": "source-backed",
+      "category": "Latest",
+      "publishedAt": "2026-12-04T22:22:45.000Z",
+      "since": "today",
+      "relevanceScore": 0.429,
+      "categoryReason": "Published 0 days ago",
+      "sources": [
+        {
+          "name": "uxcollective",
+          "title": "To write better, break the rules",
+          "url": "https://uxdesign.cc/to-write-better-break-the-rules-324f1d589c9e?source=rss----138adf9c44c---4",
+          "publishedAt": "2026-12-04T22:22:45.000Z"
         }
       ]
     },
@@ -495,28 +495,6 @@
       ]
     },
     {
-      "id": "679cad795361",
-      "title": "How the work gets made",
-      "provocation": "Which assumption about how this work gets done deserves to be questioned?",
-      "whyNow": "A recent source is raising questions about how the work gets made across product and design work.",
-      "lens": "Ways of Working",
-      "tag": "Process",
-      "origin": "source-backed",
-      "category": "Trending",
-      "publishedAt": "2026-11-23T17:04:59.000Z",
-      "since": "2 weeks ago",
-      "relevanceScore": 0.429,
-      "categoryReason": "Ranked in a design community feed within 11 days",
-      "sources": [
-        {
-          "name": "devto-ux",
-          "title": "P2P Fraud Is a UX Problem: How One \"Payment Confirmed\" Button Empties Wallets",
-          "url": "https://dev.to/unctech/p2p-fraud-is-a-ux-problem-how-one-payment-confirmed-button-empties-wallets-21ge",
-          "publishedAt": "2026-11-23T17:04:59.000Z"
-        }
-      ]
-    },
-    {
       "id": "75f07e84289d",
       "title": "Design systems and judgment",
       "provocation": "When does consistency stop helping a team think clearly?",
@@ -526,9 +504,9 @@
       "origin": "source-backed",
       "category": "Under the Radar",
       "publishedAt": "2026-11-24T16:33:37.000Z",
-      "since": "1 week ago",
+      "since": "2 weeks ago",
       "relevanceScore": 0.429,
-      "categoryReason": "High relevance (0.43) with limited coverage over 10 days",
+      "categoryReason": "High relevance (0.43) with limited coverage over 11 days",
       "sources": [
         {
           "name": "hn-designsystem",
@@ -546,11 +524,11 @@
       "lens": "Design",
       "tag": "Research",
       "origin": "source-backed",
-      "category": "Latest",
+      "category": "Under the Radar",
       "publishedAt": "2026-11-27T17:00:00.000Z",
       "since": "1 week ago",
       "relevanceScore": 0.429,
-      "categoryReason": "Published 7 days ago",
+      "categoryReason": "High relevance (0.43) with limited coverage over 8 days",
       "sources": [
         {
           "name": "nngroup",
@@ -594,7 +572,7 @@
       "publishedAt": "2026-11-22T18:46:06.000Z",
       "since": "2 weeks ago",
       "relevanceScore": 0.429,
-      "categoryReason": "Ranked in a design community feed within 12 days",
+      "categoryReason": "Ranked in a design community feed within 13 days",
       "sources": [
         {
           "name": "devto-ux",
@@ -616,7 +594,7 @@
       "publishedAt": "2026-11-20T18:00:00.000Z",
       "since": "2 weeks ago",
       "relevanceScore": 0.429,
-      "categoryReason": "High relevance (0.43) with limited coverage over 14 days",
+      "categoryReason": "High relevance (0.43) with limited coverage over 15 days",
       "sources": [
         {
           "name": "nngroup",
@@ -660,7 +638,7 @@
       "publishedAt": "2026-11-13T18:00:00.000Z",
       "since": "3 weeks ago",
       "relevanceScore": 0.429,
-      "categoryReason": "High relevance (0.43) with limited coverage over 21 days",
+      "categoryReason": "High relevance (0.43) with limited coverage over 22 days",
       "sources": [
         {
           "name": "nngroup",
@@ -704,7 +682,7 @@
       "publishedAt": "2026-11-05T17:30:09.000Z",
       "since": "4 weeks ago",
       "relevanceScore": 0.429,
-      "categoryReason": "High relevance (0.43) with limited coverage over 29 days",
+      "categoryReason": "High relevance (0.43) with limited coverage over 30 days",
       "sources": [
         {
           "name": "hn-ux",
@@ -726,35 +704,13 @@
       "publishedAt": "2026-11-08T17:16:09.000Z",
       "since": "4 weeks ago",
       "relevanceScore": 0.429,
-      "categoryReason": "High relevance (0.43) with limited coverage over 26 days",
+      "categoryReason": "High relevance (0.43) with limited coverage over 27 days",
       "sources": [
         {
           "name": "devto-ux",
           "title": "Offline UX Testing: Disconnect During the Task in Your Public SaaS Demo",
           "url": "https://dev.to/urielbitton/offline-ux-testing-disconnect-during-the-task-in-your-public-saas-demo-21pb",
           "publishedAt": "2026-11-08T17:16:09.000Z"
-        }
-      ]
-    },
-    {
-      "id": "9b61d04877b9",
-      "title": "Designing with uncertain systems",
-      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
-      "whyNow": "A recent source is raising questions about designing with uncertain systems across product and design work.",
-      "lens": "Technology",
-      "tag": "AI",
-      "origin": "source-backed",
-      "category": "Under the Radar",
-      "publishedAt": "2026-11-11T10:17:16.000Z",
-      "since": "3 weeks ago",
-      "relevanceScore": 0.429,
-      "categoryReason": "High relevance (0.43) with limited coverage over 24 days",
-      "sources": [
-        {
-          "name": "devto-ux",
-          "title": "Haiku com kit de UX: regras abertas e um código mínimo fazem um modelo pequeno acertar como um maior?",
-          "url": "https://dev.to/melolabs_melo_0f8fdb509b9/haiku-com-kit-de-ux-regras-abertas-e-um-codigo-minimo-fazem-um-modelo-pequeno-acertar-como-um-26do",
-          "publishedAt": "2026-11-11T10:17:16.000Z"
         }
       ]
     },
@@ -770,7 +726,7 @@
       "publishedAt": "2026-11-07T15:00:20.000Z",
       "since": "4 weeks ago",
       "relevanceScore": 0.429,
-      "categoryReason": "High relevance (0.43) with limited coverage over 27 days",
+      "categoryReason": "High relevance (0.43) with limited coverage over 28 days",
       "sources": [
         {
           "name": "hn-ux",
@@ -792,7 +748,7 @@
       "publishedAt": "2026-11-06T18:00:00.000Z",
       "since": "4 weeks ago",
       "relevanceScore": 0.429,
-      "categoryReason": "High relevance (0.43) with limited coverage over 28 days",
+      "categoryReason": "High relevance (0.43) with limited coverage over 29 days",
       "sources": [
         {
           "name": "nngroup",
@@ -830,73 +786,73 @@
       "source": "smashing",
       "ok": true,
       "items": 40,
-      "fetchedAt": "2026-12-04T23:05:06.010Z"
+      "fetchedAt": "2026-12-05T07:08:06.102Z"
     },
     {
       "source": "nngroup",
       "ok": true,
       "items": 20,
-      "fetchedAt": "2026-12-04T23:05:06.051Z"
+      "fetchedAt": "2026-12-05T07:08:06.139Z"
     },
     {
       "source": "uxcollective",
       "ok": true,
       "items": 10,
-      "fetchedAt": "2026-12-04T23:05:06.052Z"
+      "fetchedAt": "2026-12-05T07:08:06.140Z"
     },
     {
       "source": "alistapart",
       "ok": true,
       "items": 20,
-      "fetchedAt": "2026-12-04T23:05:06.054Z"
+      "fetchedAt": "2026-12-05T07:08:06.141Z"
     },
     {
       "source": "uxmatters",
       "ok": true,
       "items": 10,
-      "fetchedAt": "2026-12-04T23:05:06.054Z"
+      "fetchedAt": "2026-12-05T07:08:06.142Z"
     },
     {
       "source": "devto-ux",
       "ok": true,
       "items": 30,
-      "fetchedAt": "2026-12-04T23:05:06.055Z"
+      "fetchedAt": "2026-12-05T07:08:06.142Z"
     },
     {
       "source": "devto-design",
       "ok": true,
       "items": 30,
-      "fetchedAt": "2026-12-04T23:05:06.056Z"
+      "fetchedAt": "2026-12-05T07:08:06.143Z"
     },
     {
       "source": "hn-ux",
       "ok": true,
       "items": 5,
-      "fetchedAt": "2026-12-04T23:05:06.057Z"
+      "fetchedAt": "2026-12-05T07:08:06.144Z"
     },
     {
       "source": "hn-designsystem",
       "ok": true,
       "items": 31,
-      "fetchedAt": "2026-12-04T23:05:06.057Z"
+      "fetchedAt": "2026-12-05T07:08:06.145Z"
     },
     {
       "source": "arxiv-hci",
       "ok": true,
       "items": 30,
-      "fetchedAt": "2026-12-04T23:05:06.058Z"
+      "fetchedAt": "2026-12-05T07:08:06.145Z"
     },
     {
       "source": "gh-radix",
       "ok": true,
       "items": 0,
-      "fetchedAt": "2026-12-04T23:05:06.059Z"
+      "fetchedAt": "2026-12-05T07:08:06.146Z"
     },
     {
       "source": "gh-storybook",
       "ok": true,
       "items": 5,
-      "fetchedAt": "2026-12-04T23:05:06.060Z"
+      "fetchedAt": "2026-12-05T07:08:06.147Z"
     }
   ]
 }
