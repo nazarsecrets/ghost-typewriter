@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-05T07:08:06.102Z",
-  "windowStart": "2026-11-05T07:08:06.102Z",
-  "windowEnd": "2026-12-05T07:08:06.102Z",
+  "generatedAt": "2026-12-05T16:57:28.552Z",
+  "windowStart": "2026-11-05T16:57:28.552Z",
+  "windowEnd": "2026-12-05T16:57:28.552Z",
   "topics": [
     {
       "id": "d10c5325b3b6",
@@ -36,9 +36,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-03T22:02:20.000Z",
-      "since": "yesterday",
+      "since": "2 days ago",
       "relevanceScore": 1,
-      "categoryReason": "Published 1 days ago",
+      "categoryReason": "Published 2 days ago",
       "sources": [
         {
           "name": "uxcollective",
@@ -80,9 +80,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-02T22:16:37.000Z",
-      "since": "2 days ago",
+      "since": "3 days ago",
       "relevanceScore": 1,
-      "categoryReason": "Published 2 days ago",
+      "categoryReason": "Published 3 days ago",
       "sources": [
         {
           "name": "uxcollective",
@@ -262,9 +262,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-01T22:49:37.000Z",
-      "since": "3 days ago",
+      "since": "4 days ago",
       "relevanceScore": 0.714,
-      "categoryReason": "Published 3 days ago",
+      "categoryReason": "Published 4 days ago",
       "sources": [
         {
           "name": "uxcollective",
@@ -328,9 +328,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-01T23:15:10.000Z",
-      "since": "3 days ago",
+      "since": "4 days ago",
       "relevanceScore": 0.429,
-      "categoryReason": "Published 3 days ago",
+      "categoryReason": "Published 4 days ago",
       "sources": [
         {
           "name": "hn-designsystem",
@@ -350,9 +350,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-01T22:55:33.000Z",
-      "since": "3 days ago",
+      "since": "4 days ago",
       "relevanceScore": 0.429,
-      "categoryReason": "Published 3 days ago",
+      "categoryReason": "Published 4 days ago",
       "sources": [
         {
           "name": "hn-designsystem",
@@ -372,9 +372,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-04T22:22:45.000Z",
-      "since": "today",
+      "since": "yesterday",
       "relevanceScore": 0.429,
-      "categoryReason": "Published 0 days ago",
+      "categoryReason": "Published 1 days ago",
       "sources": [
         {
           "name": "uxcollective",
@@ -438,9 +438,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-02T22:15:36.000Z",
-      "since": "2 days ago",
+      "since": "3 days ago",
       "relevanceScore": 0.429,
-      "categoryReason": "Published 2 days ago",
+      "categoryReason": "Published 3 days ago",
       "sources": [
         {
           "name": "uxcollective",
@@ -460,9 +460,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-02T19:57:21.000Z",
-      "since": "2 days ago",
+      "since": "3 days ago",
       "relevanceScore": 0.429,
-      "categoryReason": "Published 2 days ago",
+      "categoryReason": "Published 3 days ago",
       "sources": [
         {
           "name": "arxiv-hci",
@@ -482,9 +482,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-01T22:49:53.000Z",
-      "since": "3 days ago",
+      "since": "4 days ago",
       "relevanceScore": 0.429,
-      "categoryReason": "Published 3 days ago",
+      "categoryReason": "Published 4 days ago",
       "sources": [
         {
           "name": "uxcollective",
@@ -786,73 +786,73 @@
       "source": "smashing",
       "ok": true,
       "items": 40,
-      "fetchedAt": "2026-12-05T07:08:06.102Z"
+      "fetchedAt": "2026-12-05T16:57:28.553Z"
     },
     {
       "source": "nngroup",
       "ok": true,
       "items": 20,
-      "fetchedAt": "2026-12-05T07:08:06.139Z"
+      "fetchedAt": "2026-12-05T16:57:28.603Z"
     },
     {
       "source": "uxcollective",
       "ok": true,
       "items": 10,
-      "fetchedAt": "2026-12-05T07:08:06.140Z"
+      "fetchedAt": "2026-12-05T16:57:28.604Z"
     },
     {
       "source": "alistapart",
       "ok": true,
       "items": 20,
-      "fetchedAt": "2026-12-05T07:08:06.141Z"
+      "fetchedAt": "2026-12-05T16:57:28.606Z"
     },
     {
       "source": "uxmatters",
       "ok": true,
       "items": 10,
-      "fetchedAt": "2026-12-05T07:08:06.142Z"
+      "fetchedAt": "2026-12-05T16:57:28.607Z"
     },
     {
       "source": "devto-ux",
       "ok": true,
       "items": 30,
-      "fetchedAt": "2026-12-05T07:08:06.142Z"
+      "fetchedAt": "2026-12-05T16:57:28.608Z"
     },
     {
       "source": "devto-design",
       "ok": true,
       "items": 30,
-      "fetchedAt": "2026-12-05T07:08:06.143Z"
+      "fetchedAt": "2026-12-05T16:57:28.609Z"
     },
     {
       "source": "hn-ux",
       "ok": true,
-      "items": 5,
-      "fetchedAt": "2026-12-05T07:08:06.144Z"
+      "items": 6,
+      "fetchedAt": "2026-12-05T16:57:28.610Z"
     },
     {
       "source": "hn-designsystem",
       "ok": true,
       "items": 31,
-      "fetchedAt": "2026-12-05T07:08:06.145Z"
+      "fetchedAt": "2026-12-05T16:57:28.611Z"
     },
     {
       "source": "arxiv-hci",
       "ok": true,
       "items": 30,
-      "fetchedAt": "2026-12-05T07:08:06.145Z"
+      "fetchedAt": "2026-12-05T16:57:28.612Z"
     },
     {
       "source": "gh-radix",
       "ok": true,
       "items": 0,
-      "fetchedAt": "2026-12-05T07:08:06.146Z"
+      "fetchedAt": "2026-12-05T16:57:28.614Z"
     },
     {
       "source": "gh-storybook",
       "ok": true,
       "items": 5,
-      "fetchedAt": "2026-12-05T07:08:06.147Z"
+      "fetchedAt": "2026-12-05T16:57:28.615Z"
     }
   ]
 }
