@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T16:57:28.552Z",
+  "generatedAt": "2026-12-06T06:56:32.973Z",
   "summary": {
-    "topics": 35,
-    "flagged": 20,
+    "topics": 33,
+    "flagged": 18,
     "byFlag": {
       "fallback-frame": 4,
       "thin-match": 9,
-      "ambiguous": 7
+      "ambiguous": 5
     },
     "weakKeywords": [
       {
@@ -16,11 +16,6 @@
       },
       {
         "keyword": "ai",
-        "theme": "Designing with uncertain systems",
-        "flagged": 3
-      },
-      {
-        "keyword": "agent",
         "theme": "Designing with uncertain systems",
         "flagged": 3
       },
@@ -85,6 +80,11 @@
         "flagged": 1
       },
       {
+        "keyword": "agent",
+        "theme": "Designing with uncertain systems",
+        "flagged": 1
+      },
+      {
         "keyword": "automation",
         "theme": "Automation and control",
         "flagged": 1
@@ -118,11 +118,6 @@
       },
       {
         "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
-        "theme": "Designing with uncertain systems",
-        "topics": 3
-      },
-      {
-        "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
         "theme": "Designing with uncertain systems",
         "topics": 3
       },
@@ -509,33 +504,6 @@
       ]
     },
     {
-      "id": "d18c15805195",
-      "theme": "Designing with uncertain systems",
-      "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
-      "tag": "AI",
-      "source": "devto-design",
-      "sourceTitle": "I put a design team of four agents in a Slack room: a first-timer's guide to Switch",
-      "sourceUrl": "https://dev.to/romeet9/i-put-a-design-team-of-four-agents-in-a-slack-room-a-first-timers-guide-to-switch-37nf",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "agent",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Leadership through uncertainty",
-          "score": 2
-        },
-        "forced": false
-      },
-      "flags": [
-        "ambiguous"
-      ]
-    },
-    {
       "id": "5329969f46ab",
       "theme": "Research that changes work",
       "provocation": "When does research create understanding, and when does it merely create evidence?",
@@ -579,33 +547,6 @@
       },
       "flags": [
         "fallback-frame"
-      ]
-    },
-    {
-      "id": "11984c643c5c",
-      "theme": "Designing with uncertain systems",
-      "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
-      "tag": "AI",
-      "source": "hn-ux",
-      "sourceTitle": "Show HN: Flawless UI/UX – A design skill and inspection CLI for coding agents",
-      "sourceUrl": "https://github.com/smokeeaasd/flawless-ui-ux",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "agent",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Interfaces and attention",
-          "score": 2
-        },
-        "forced": false
-      },
-      "flags": [
-        "ambiguous"
       ]
     },
     {
