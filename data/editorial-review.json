@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T16:55:50.420Z",
+  "generatedAt": "2026-12-07T07:30:56.625Z",
   "summary": {
-    "topics": 33,
+    "topics": 34,
     "flagged": 18,
     "byFlag": {
-      "fallback-frame": 4,
+      "fallback-frame": 3,
       "thin-match": 9,
-      "ambiguous": 6
+      "ambiguous": 7
     },
     "weakKeywords": [
       {
@@ -20,13 +20,13 @@
         "flagged": 3
       },
       {
-        "keyword": "career",
-        "theme": "Leadership through uncertainty",
-        "flagged": 2
-      },
-      {
         "keyword": "model",
         "theme": "Designing with uncertain systems",
+        "flagged": 3
+      },
+      {
+        "keyword": "career",
+        "theme": "Leadership through uncertainty",
         "flagged": 2
       },
       {
@@ -35,14 +35,9 @@
         "flagged": 2
       },
       {
-        "keyword": "agent",
-        "theme": "Designing with uncertain systems",
-        "flagged": 2
-      },
-      {
-        "keyword": "research",
-        "theme": "Research that changes work",
-        "flagged": 2
+        "keyword": "interaction",
+        "theme": "Interfaces and attention",
+        "flagged": 1
       },
       {
         "keyword": "organisation",
@@ -75,6 +70,11 @@
         "flagged": 1
       },
       {
+        "keyword": "agent",
+        "theme": "Designing with uncertain systems",
+        "flagged": 1
+      },
+      {
         "keyword": "copilot",
         "theme": "Designing with uncertain systems",
         "flagged": 1
@@ -85,13 +85,13 @@
         "flagged": 1
       },
       {
-        "keyword": "usability",
-        "theme": "Research that changes work",
+        "keyword": "automation",
+        "theme": "Automation and control",
         "flagged": 1
       },
       {
-        "keyword": "automation",
-        "theme": "Automation and control",
+        "keyword": "research",
+        "theme": "Research that changes work",
         "flagged": 1
       },
       {
@@ -112,8 +112,8 @@
         "topics": 5
       },
       {
-        "provocation": "Which assumption about how this work gets done deserves to be questioned?",
-        "theme": "How the work gets made",
+        "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
+        "theme": "Designing with uncertain systems",
         "topics": 4
       },
       {
@@ -122,7 +122,12 @@
         "topics": 3
       },
       {
-        "provocation": "What makes an insight powerful enough to change a team's direction?",
+        "provocation": "Which assumption about how this work gets done deserves to be questioned?",
+        "theme": "How the work gets made",
+        "topics": 3
+      },
+      {
+        "provocation": "When does research create understanding, and when does it merely create evidence?",
         "theme": "Research that changes work",
         "topics": 3
       }
@@ -134,6 +139,30 @@
     }
   },
   "entries": [
+    {
+      "id": "57c3387a7a66",
+      "theme": "Interfaces and attention",
+      "provocation": "When does making an interaction easier also make its consequences harder to see?",
+      "tag": "Process",
+      "source": "arxiv-hci",
+      "sourceTitle": "Expected Comfort in Embodied Learning: A Framework of Design Considerations and a Validated Measurement Scale",
+      "sourceUrl": "https://arxiv.org/abs/2612.07801v1",
+      "match": {
+        "theme": "Interfaces and attention",
+        "score": 1,
+        "hits": [
+          {
+            "keyword": "interaction",
+            "where": "description"
+          }
+        ],
+        "runnerUp": null,
+        "forced": false
+      },
+      "flags": [
+        "thin-match"
+      ]
+    },
     {
       "id": "394311ac960d",
       "theme": "Leadership through uncertainty",
@@ -294,42 +323,53 @@
       ]
     },
     {
-      "id": "8a73d04ae679",
+      "id": "4ba92a1e399f",
       "theme": "Designing with uncertain systems",
       "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
       "tag": "AI",
-      "source": "uxcollective",
-      "sourceTitle": "A forklift to pick a daisy",
-      "sourceUrl": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-5e3664708204?source=rss----138adf9c44c---4",
+      "source": "arxiv-hci",
+      "sourceTitle": "MDFNet: Multi-Dimension Fusion of EEG Features for Auditory Spatial Attention Decoding",
+      "sourceUrl": "https://arxiv.org/abs/2612.07083v1",
       "match": {
         "theme": "Designing with uncertain systems",
-        "score": 4,
+        "score": 1,
         "hits": [
-          {
-            "keyword": "ai",
-            "where": "description"
-          },
-          {
-            "keyword": "agent",
-            "where": "description"
-          },
           {
             "keyword": "model",
             "where": "description"
-          },
+          }
+        ],
+        "runnerUp": null,
+        "forced": false
+      },
+      "flags": [
+        "thin-match"
+      ]
+    },
+    {
+      "id": "19402b6db234",
+      "theme": "Designing with uncertain systems",
+      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
+      "tag": "Research",
+      "source": "arxiv-hci",
+      "sourceTitle": "MayDay: Designing a Workplace AI Companion for Interruption Management and Task Resumption",
+      "sourceUrl": "https://arxiv.org/abs/2612.05502v2",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 2,
+        "hits": [
           {
-            "keyword": "copilot",
-            "where": "description"
+            "keyword": "ai",
+            "where": "headline"
           }
         ],
         "runnerUp": {
-          "theme": "Interfaces and attention",
-          "score": 4
+          "theme": "Research that changes work",
+          "score": 2
         },
         "forced": false
       },
       "flags": [
-        "thin-match",
         "ambiguous"
       ]
     },
@@ -369,22 +409,43 @@
       ]
     },
     {
-      "id": "679cad795361",
-      "theme": "How the work gets made",
-      "provocation": "Which assumption about how this work gets done deserves to be questioned?",
-      "tag": "Process",
-      "source": "devto-ux",
-      "sourceTitle": "P2P Fraud Is a UX Problem: How One \"Payment Confirmed\" Button Empties Wallets",
-      "sourceUrl": "https://dev.to/unctech/p2p-fraud-is-a-ux-problem-how-one-payment-confirmed-button-empties-wallets-21ge",
+      "id": "8a73d04ae679",
+      "theme": "Designing with uncertain systems",
+      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
+      "tag": "AI",
+      "source": "uxcollective",
+      "sourceTitle": "A forklift to pick a daisy",
+      "sourceUrl": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-5e3664708204?source=rss----138adf9c44c---4",
       "match": {
-        "theme": null,
-        "score": 0,
-        "hits": [],
-        "runnerUp": null,
+        "theme": "Designing with uncertain systems",
+        "score": 4,
+        "hits": [
+          {
+            "keyword": "ai",
+            "where": "description"
+          },
+          {
+            "keyword": "agent",
+            "where": "description"
+          },
+          {
+            "keyword": "model",
+            "where": "description"
+          },
+          {
+            "keyword": "copilot",
+            "where": "description"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Interfaces and attention",
+          "score": 4
+        },
         "forced": false
       },
       "flags": [
-        "fallback-frame"
+        "thin-match",
+        "ambiguous"
       ]
     },
     {
@@ -458,65 +519,6 @@
       },
       "flags": [
         "fallback-frame"
-      ]
-    },
-    {
-      "id": "fa1356cbe499",
-      "theme": "Research that changes work",
-      "provocation": "What makes an insight powerful enough to change a team's direction?",
-      "tag": "Research",
-      "source": "arxiv-hci",
-      "sourceTitle": "AreaCatcher: Microgesture-Based Quasi-mode Parallel Multi-selection for Gaze+Pinch",
-      "sourceUrl": "https://arxiv.org/abs/2612.05181v1",
-      "match": {
-        "theme": "Research that changes work",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "research",
-            "where": "description"
-          },
-          {
-            "keyword": "usability",
-            "where": "description"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Designing with uncertain systems",
-          "score": 1
-        },
-        "forced": false
-      },
-      "flags": [
-        "thin-match"
-      ]
-    },
-    {
-      "id": "c53cd92ef018",
-      "theme": "Designing with uncertain systems",
-      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
-      "tag": "AI",
-      "source": "arxiv-hci",
-      "sourceTitle": "COMICA: A System for Collaborative Multimodal Iteration in Computer-Aided Design",
-      "sourceUrl": "https://arxiv.org/abs/2612.05143v1",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "ai",
-            "where": "description"
-          },
-          {
-            "keyword": "agent",
-            "where": "description"
-          }
-        ],
-        "runnerUp": null,
-        "forced": false
-      },
-      "flags": [
-        "thin-match"
       ]
     },
     {
@@ -641,6 +643,35 @@
       ]
     },
     {
+      "id": "1ed07a47245e",
+      "theme": "Designing with uncertain systems",
+      "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
+      "tag": "Research",
+      "source": "arxiv-hci",
+      "sourceTitle": "When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction",
+      "sourceUrl": "https://arxiv.org/abs/2612.07780v1",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 4,
+        "hits": [
+          {
+            "keyword": "ai",
+            "where": "headline"
+          },
+          {
+            "keyword": "agent",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Interfaces and attention",
+          "score": 3
+        },
+        "forced": false
+      },
+      "flags": []
+    },
+    {
       "id": "d10c5325b3b6",
       "theme": "Design systems and judgment",
       "provocation": "Who gets to decide when the system should be broken?",
@@ -692,28 +723,6 @@
       "flags": []
     },
     {
-      "id": "d922de9fa804",
-      "theme": "Design systems and judgment",
-      "provocation": "Who gets to decide when the system should be broken?",
-      "tag": "Systems",
-      "source": "hn-ux",
-      "sourceTitle": "U.S. Space Force design system",
-      "sourceUrl": "https://www.rocketcom.com/portfolio/astro-ux-design-system/",
-      "match": {
-        "theme": "Design systems and judgment",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "design system",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": null,
-        "forced": false
-      },
-      "flags": []
-    },
-    {
       "id": "18f391ca99ad",
       "theme": "Research that changes work",
       "provocation": "Which part of research work most often disappears between learning and deciding?",
@@ -758,6 +767,43 @@
       "flags": []
     },
     {
+      "id": "809eb8682a50",
+      "theme": "Research that changes work",
+      "provocation": "When does research create understanding, and when does it merely create evidence?",
+      "tag": "Research",
+      "source": "arxiv-hci",
+      "sourceTitle": "Tracing AI-Assisted Codes to Multimodal Interview Evidence: A Usability Study of ChromaScribe",
+      "sourceUrl": "https://arxiv.org/abs/2612.07051v1",
+      "match": {
+        "theme": "Research that changes work",
+        "score": 6,
+        "hits": [
+          {
+            "keyword": "research",
+            "where": "description"
+          },
+          {
+            "keyword": "interview",
+            "where": "headline"
+          },
+          {
+            "keyword": "participant",
+            "where": "description"
+          },
+          {
+            "keyword": "usability",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Designing with uncertain systems",
+          "score": 3
+        },
+        "forced": false
+      },
+      "flags": []
+    },
+    {
       "id": "7a7c98e576ea",
       "theme": "Leadership through uncertainty",
       "provocation": "What kind of clarity can a design leader provide without pretending to have certainty?",
@@ -771,6 +817,28 @@
         "hits": [
           {
             "keyword": "senior",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": null,
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "d922de9fa804",
+      "theme": "Design systems and judgment",
+      "provocation": "Who gets to decide when the system should be broken?",
+      "tag": "Systems",
+      "source": "hn-ux",
+      "sourceTitle": "U.S. Space Force design system",
+      "sourceUrl": "https://www.rocketcom.com/portfolio/astro-ux-design-system/",
+      "match": {
+        "theme": "Design systems and judgment",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "design system",
             "where": "headline"
           }
         ],
@@ -824,43 +892,6 @@
       "flags": []
     },
     {
-      "id": "25c76ae9e85d",
-      "theme": "Designing with uncertain systems",
-      "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
-      "tag": "AI",
-      "source": "arxiv-hci",
-      "sourceTitle": "The Curious Case of Character.Ai! Design Intent, Situated Use, and the Talking Machine: An HCI Perspective",
-      "sourceUrl": "https://arxiv.org/abs/2612.04575v1",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 5,
-        "hits": [
-          {
-            "keyword": "ai",
-            "where": "headline"
-          },
-          {
-            "keyword": "agent",
-            "where": "description"
-          },
-          {
-            "keyword": "model",
-            "where": "description"
-          },
-          {
-            "keyword": "llm",
-            "where": "description"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Interfaces and attention",
-          "score": 2
-        },
-        "forced": false
-      },
-      "flags": []
-    },
-    {
       "id": "75f07e84289d",
       "theme": "Design systems and judgment",
       "provocation": "When does consistency stop helping a team think clearly?",
@@ -903,6 +934,28 @@
           "theme": "Leadership through uncertainty",
           "score": 1
         },
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "9b61d04877b9",
+      "theme": "Designing with uncertain systems",
+      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
+      "tag": "AI",
+      "source": "devto-ux",
+      "sourceTitle": "Haiku com kit de UX: regras abertas e um código mínimo fazem um modelo pequeno acertar como um maior?",
+      "sourceUrl": "https://dev.to/melolabs_melo_0f8fdb509b9/haiku-com-kit-de-ux-regras-abertas-e-um-codigo-minimo-fazem-um-modelo-pequeno-acertar-como-um-26do",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "model",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": null,
         "forced": false
       },
       "flags": []
@@ -972,28 +1025,6 @@
         "hits": [
           {
             "keyword": "research",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": null,
-        "forced": false
-      },
-      "flags": []
-    },
-    {
-      "id": "951d6a6dd7ca",
-      "theme": "Research that changes work",
-      "provocation": "What makes an insight powerful enough to change a team's direction?",
-      "tag": "Research",
-      "source": "nngroup",
-      "sourceTitle": "Usability 101: Introduction to Usability",
-      "sourceUrl": "https://www.nngroup.com/articles/usability-101-introduction-to-usability/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-      "match": {
-        "theme": "Research that changes work",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "usability",
             "where": "headline"
           }
         ],
