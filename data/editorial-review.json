@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T21:38:10.641Z",
+  "generatedAt": "2026-12-08T10:37:01.113Z",
   "summary": {
-    "topics": 35,
-    "flagged": 18,
+    "topics": 36,
+    "flagged": 17,
     "byFlag": {
       "fallback-frame": 4,
-      "thin-match": 9,
-      "ambiguous": 6
+      "thin-match": 7,
+      "ambiguous": 7
     },
     "weakKeywords": [
       {
@@ -15,29 +15,34 @@
         "flagged": 5
       },
       {
+        "keyword": "agent",
+        "theme": "Designing with uncertain systems",
+        "flagged": 3
+      },
+      {
         "keyword": "team",
         "theme": "Leadership through uncertainty",
-        "flagged": 3
+        "flagged": 2
       },
       {
         "keyword": "model",
         "theme": "Designing with uncertain systems",
-        "flagged": 3
+        "flagged": 2
+      },
+      {
+        "keyword": "research",
+        "theme": "Research that changes work",
+        "flagged": 2
+      },
+      {
+        "keyword": "component",
+        "theme": "Design systems and judgment",
+        "flagged": 1
       },
       {
         "keyword": "career",
         "theme": "Leadership through uncertainty",
-        "flagged": 2
-      },
-      {
-        "keyword": "manager",
-        "theme": "Leadership through uncertainty",
-        "flagged": 2
-      },
-      {
-        "keyword": "agent",
-        "theme": "Designing with uncertain systems",
-        "flagged": 2
+        "flagged": 1
       },
       {
         "keyword": "organisation",
@@ -50,13 +55,28 @@
         "flagged": 1
       },
       {
+        "keyword": "manager",
+        "theme": "Leadership through uncertainty",
+        "flagged": 1
+      },
+      {
         "keyword": "senior",
         "theme": "Leadership through uncertainty",
         "flagged": 1
       },
       {
-        "keyword": "interaction",
-        "theme": "Interfaces and attention",
+        "keyword": "insight",
+        "theme": "Research that changes work",
+        "flagged": 1
+      },
+      {
+        "keyword": "interview",
+        "theme": "Research that changes work",
+        "flagged": 1
+      },
+      {
+        "keyword": "usability",
+        "theme": "Research that changes work",
         "flagged": 1
       },
       {
@@ -67,16 +87,6 @@
       {
         "keyword": "design system",
         "theme": "Design systems and judgment",
-        "flagged": 1
-      },
-      {
-        "keyword": "automation",
-        "theme": "Automation and control",
-        "flagged": 1
-      },
-      {
-        "keyword": "research",
-        "theme": "Research that changes work",
         "flagged": 1
       },
       {
@@ -92,9 +102,14 @@
         "topics": 6
       },
       {
-        "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
+        "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
         "theme": "Designing with uncertain systems",
-        "topics": 5
+        "topics": 4
+      },
+      {
+        "provocation": "What makes an insight powerful enough to change a team's direction?",
+        "theme": "Research that changes work",
+        "topics": 4
       },
       {
         "provocation": "Which assumption about how this work gets done deserves to be questioned?",
@@ -107,8 +122,8 @@
         "topics": 3
       },
       {
-        "provocation": "When does research create understanding, and when does it merely create evidence?",
-        "theme": "Research that changes work",
+        "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
+        "theme": "Designing with uncertain systems",
         "topics": 3
       }
     ],
@@ -119,6 +134,33 @@
     }
   },
   "entries": [
+    {
+      "id": "7a292ce197a2",
+      "theme": "Design systems and judgment",
+      "provocation": "When does consistency stop helping a team think clearly?",
+      "tag": "Research",
+      "source": "arxiv-hci",
+      "sourceTitle": "A Component-Based Approach for Developing Actions in NonHumanoid Elderly Care Robots",
+      "sourceUrl": "https://arxiv.org/abs/2612.11214v1",
+      "match": {
+        "theme": "Design systems and judgment",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "component",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Automation and control",
+          "score": 2
+        },
+        "forced": false
+      },
+      "flags": [
+        "ambiguous"
+      ]
+    },
     {
       "id": "394311ac960d",
       "theme": "Leadership through uncertainty",
@@ -244,16 +286,16 @@
       ]
     },
     {
-      "id": "9bffb41a9dc0",
+      "id": "ca5d77187604",
       "theme": "Designing with uncertain systems",
-      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
+      "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
       "tag": "AI",
-      "source": "uxcollective",
-      "sourceTitle": "Why do we hate greed but love getting rich?",
-      "sourceUrl": "https://uxdesign.cc/why-do-we-hate-greed-but-love-getting-rich-ef5f6ca6202b?source=rss----138adf9c44c---4",
+      "source": "arxiv-hci",
+      "sourceTitle": "Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe",
+      "sourceUrl": "https://arxiv.org/abs/2612.11660v1",
       "match": {
         "theme": "Designing with uncertain systems",
-        "score": 2,
+        "score": 3,
         "hits": [
           {
             "keyword": "ai",
@@ -261,33 +303,33 @@
           },
           {
             "keyword": "agent",
-            "where": "description"
+            "where": "headline"
           }
         ],
         "runnerUp": {
-          "theme": "Research that changes work",
-          "score": 1
+          "theme": "Interfaces and attention",
+          "score": 3
         },
         "forced": false
       },
       "flags": [
-        "thin-match"
+        "ambiguous"
       ]
     },
     {
-      "id": "57c3387a7a66",
-      "theme": "Interfaces and attention",
-      "provocation": "When does making an interaction easier also make its consequences harder to see?",
-      "tag": "Process",
+      "id": "164e98a5a803",
+      "theme": "Research that changes work",
+      "provocation": "What makes an insight powerful enough to change a team's direction?",
+      "tag": "Research",
       "source": "arxiv-hci",
-      "sourceTitle": "Expected Comfort in Embodied Learning: A Framework of Design Considerations and a Validated Measurement Scale",
-      "sourceUrl": "https://arxiv.org/abs/2612.07801v1",
+      "sourceTitle": "The more the better? Multisensory redundant mappings to convey information in abstract visualizations",
+      "sourceUrl": "https://arxiv.org/abs/2612.10668v1",
       "match": {
-        "theme": "Interfaces and attention",
+        "theme": "Research that changes work",
         "score": 1,
         "hits": [
           {
-            "keyword": "interaction",
+            "keyword": "insight",
             "where": "description"
           }
         ],
@@ -299,33 +341,33 @@
       ]
     },
     {
-      "id": "a677818c9215",
-      "theme": "Leadership through uncertainty",
-      "provocation": "When should a leader protect the team's judgment instead of accelerating its output?",
-      "tag": "Leadership",
-      "source": "uxcollective",
-      "sourceTitle": "You’re living in a networking event that never ends",
-      "sourceUrl": "https://uxdesign.cc/youre-living-in-a-networking-event-that-never-ends-66f3d4f9d1bb?source=rss----138adf9c44c---4",
+      "id": "79112efefdf7",
+      "theme": "Research that changes work",
+      "provocation": "What makes an insight powerful enough to change a team's direction?",
+      "tag": "Research",
+      "source": "arxiv-hci",
+      "sourceTitle": "Reading Between the Lines: Enriching Transcripts with Audiovisual Cues for Think-Aloud Analysis",
+      "sourceUrl": "https://arxiv.org/abs/2612.10431v1",
       "match": {
-        "theme": "Leadership through uncertainty",
+        "theme": "Research that changes work",
         "score": 3,
         "hits": [
           {
-            "keyword": "manager",
+            "keyword": "research",
             "where": "description"
           },
           {
-            "keyword": "career",
+            "keyword": "interview",
             "where": "description"
           },
           {
-            "keyword": "team",
+            "keyword": "usability",
             "where": "description"
           }
         ],
         "runnerUp": {
-          "theme": "Research that changes work",
-          "score": 2
+          "theme": "Automation and control",
+          "score": 1
         },
         "forced": false
       },
@@ -374,25 +416,6 @@
       ]
     },
     {
-      "id": "679cad795361",
-      "theme": "How the work gets made",
-      "provocation": "Which assumption about how this work gets done deserves to be questioned?",
-      "tag": "Process",
-      "source": "devto-ux",
-      "sourceTitle": "P2P Fraud Is a UX Problem: How One \"Payment Confirmed\" Button Empties Wallets",
-      "sourceUrl": "https://dev.to/unctech/p2p-fraud-is-a-ux-problem-how-one-payment-confirmed-button-empties-wallets-21ge",
-      "match": {
-        "theme": null,
-        "score": 0,
-        "hits": [],
-        "runnerUp": null,
-        "forced": false
-      },
-      "flags": [
-        "fallback-frame"
-      ]
-    },
-    {
       "id": "577be07924fc",
       "theme": "Designing with uncertain systems",
       "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
@@ -417,6 +440,37 @@
       },
       "flags": [
         "ambiguous"
+      ]
+    },
+    {
+      "id": "9bffb41a9dc0",
+      "theme": "Designing with uncertain systems",
+      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
+      "tag": "AI",
+      "source": "uxcollective",
+      "sourceTitle": "Why do we hate greed but love getting rich?",
+      "sourceUrl": "https://uxdesign.cc/why-do-we-hate-greed-but-love-getting-rich-ef5f6ca6202b?source=rss----138adf9c44c---4",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "ai",
+            "where": "description"
+          },
+          {
+            "keyword": "agent",
+            "where": "description"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Research that changes work",
+          "score": 1
+        },
+        "forced": false
+      },
+      "flags": [
+        "thin-match"
       ]
     },
     {
@@ -466,57 +520,6 @@
       ]
     },
     {
-      "id": "4ba92a1e399f",
-      "theme": "Designing with uncertain systems",
-      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
-      "tag": "AI",
-      "source": "arxiv-hci",
-      "sourceTitle": "MDFNet: Multi-Dimension Fusion of EEG Features for Auditory Spatial Attention Decoding",
-      "sourceUrl": "https://arxiv.org/abs/2612.07083v1",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 1,
-        "hits": [
-          {
-            "keyword": "model",
-            "where": "description"
-          }
-        ],
-        "runnerUp": null,
-        "forced": false
-      },
-      "flags": [
-        "thin-match"
-      ]
-    },
-    {
-      "id": "19402b6db234",
-      "theme": "Designing with uncertain systems",
-      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
-      "tag": "Research",
-      "source": "arxiv-hci",
-      "sourceTitle": "MayDay: Designing a Workplace AI Companion for Interruption Management and Task Resumption",
-      "sourceUrl": "https://arxiv.org/abs/2612.05502v2",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "ai",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Research that changes work",
-          "score": 2
-        },
-        "forced": false
-      },
-      "flags": [
-        "ambiguous"
-      ]
-    },
-    {
       "id": "ba3358276e7f",
       "theme": "How the work gets made",
       "provocation": "Which assumption about how this work gets done deserves to be questioned?",
@@ -536,27 +539,22 @@
       ]
     },
     {
-      "id": "09db18ff49b7",
-      "theme": "Automation and control",
-      "provocation": "What control should never disappear simply because a task can be automated?",
+      "id": "679cad795361",
+      "theme": "How the work gets made",
+      "provocation": "Which assumption about how this work gets done deserves to be questioned?",
       "tag": "Process",
-      "source": "uxcollective",
-      "sourceTitle": "Say it out loud: The answer to one of design’s most pressing problems",
-      "sourceUrl": "https://uxdesign.cc/say-it-out-loud-the-answer-to-one-of-designs-most-pressing-problems-02fc2fa913bb?source=rss----138adf9c44c---4",
+      "source": "devto-ux",
+      "sourceTitle": "P2P Fraud Is a UX Problem: How One \"Payment Confirmed\" Button Empties Wallets",
+      "sourceUrl": "https://dev.to/unctech/p2p-fraud-is-a-ux-problem-how-one-payment-confirmed-button-empties-wallets-21ge",
       "match": {
-        "theme": "Automation and control",
-        "score": 1,
-        "hits": [
-          {
-            "keyword": "automation",
-            "where": "description"
-          }
-        ],
+        "theme": null,
+        "score": 0,
+        "hits": [],
         "runnerUp": null,
         "forced": false
       },
       "flags": [
-        "thin-match"
+        "fallback-frame"
       ]
     },
     {
@@ -611,6 +609,130 @@
       ]
     },
     {
+      "id": "dadca4ab486c",
+      "theme": "Designing with uncertain systems",
+      "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
+      "tag": "Systems",
+      "source": "uxcollective",
+      "sourceTitle": "Designing disagreement, embracing AI, 2026 design awards",
+      "sourceUrl": "https://uxdesign.cc/designing-disagreement-embracing-ai-2026-design-awards-7baedcac8cff?source=rss----138adf9c44c---4",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 3,
+        "hits": [
+          {
+            "keyword": "ai",
+            "where": "headline"
+          },
+          {
+            "keyword": "agent",
+            "where": "description"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Leadership through uncertainty",
+          "score": 2
+        },
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "fc012153aed9",
+      "theme": "Designing with uncertain systems",
+      "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
+      "tag": "Research",
+      "source": "uxcollective",
+      "sourceTitle": "The human-centered approach designers bring to AI evals",
+      "sourceUrl": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265?source=rss----138adf9c44c---4",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 4,
+        "hits": [
+          {
+            "keyword": "ai",
+            "where": "headline"
+          },
+          {
+            "keyword": "model",
+            "where": "description"
+          },
+          {
+            "keyword": "llm",
+            "where": "description"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Research that changes work",
+          "score": 3
+        },
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "16e11dbd287f",
+      "theme": "Designing with uncertain systems",
+      "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
+      "tag": "Research",
+      "source": "arxiv-hci",
+      "sourceTitle": "Rethinking Frictionless Design: A NeuroIS Investigation of Intentional Friction in Generative AI-Assisted Task Performance",
+      "sourceUrl": "https://arxiv.org/abs/2612.11295v1",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 4,
+        "hits": [
+          {
+            "keyword": "ai",
+            "where": "headline"
+          },
+          {
+            "keyword": "generative",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Research that changes work",
+          "score": 2
+        },
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "eb1c70038b02",
+      "theme": "Research that changes work",
+      "provocation": "What makes an insight powerful enough to change a team's direction?",
+      "tag": "Research",
+      "source": "arxiv-hci",
+      "sourceTitle": "Evaluating the Usability of Password Managers in Virtual Reality",
+      "sourceUrl": "https://arxiv.org/abs/2612.11220v1",
+      "match": {
+        "theme": "Research that changes work",
+        "score": 4,
+        "hits": [
+          {
+            "keyword": "research",
+            "where": "description"
+          },
+          {
+            "keyword": "participant",
+            "where": "description"
+          },
+          {
+            "keyword": "usability",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Interfaces and attention",
+          "score": 3
+        },
+        "forced": false
+      },
+      "flags": []
+    },
+    {
       "id": "d10c5325b3b6",
       "theme": "Design systems and judgment",
       "provocation": "Who gets to decide when the system should be broken?",
@@ -618,28 +740,6 @@
       "source": "uxcollective",
       "sourceTitle": "The people who hold design systems together",
       "sourceUrl": "https://uxdesign.cc/the-people-who-hold-design-systems-together-5cca9f694111?source=rss----138adf9c44c---4",
-      "match": {
-        "theme": "Design systems and judgment",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "design system",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": null,
-        "forced": false
-      },
-      "flags": []
-    },
-    {
-      "id": "c77974eb74b9",
-      "theme": "Design systems and judgment",
-      "provocation": "Who gets to decide when the system should be broken?",
-      "tag": "Systems",
-      "source": "hn-designsystem",
-      "sourceTitle": "Systomic: Turn your design system into lint rules",
-      "sourceUrl": "https://systomic.dev/",
       "match": {
         "theme": "Design systems and judgment",
         "score": 2,
@@ -728,35 +828,6 @@
       "flags": []
     },
     {
-      "id": "1ed07a47245e",
-      "theme": "Designing with uncertain systems",
-      "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
-      "tag": "Research",
-      "source": "arxiv-hci",
-      "sourceTitle": "When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction",
-      "sourceUrl": "https://arxiv.org/abs/2612.07780v1",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 4,
-        "hits": [
-          {
-            "keyword": "ai",
-            "where": "headline"
-          },
-          {
-            "keyword": "agent",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Interfaces and attention",
-          "score": 3
-        },
-        "forced": false
-      },
-      "flags": []
-    },
-    {
       "id": "7a7c98e576ea",
       "theme": "Leadership through uncertainty",
       "provocation": "What kind of clarity can a design leader provide without pretending to have certainty?",
@@ -770,6 +841,28 @@
         "hits": [
           {
             "keyword": "senior",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": null,
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "c77974eb74b9",
+      "theme": "Design systems and judgment",
+      "provocation": "Who gets to decide when the system should be broken?",
+      "tag": "Systems",
+      "source": "hn-designsystem",
+      "sourceTitle": "Systomic: Turn your design system into lint rules",
+      "sourceUrl": "https://systomic.dev/",
+      "match": {
+        "theme": "Design systems and judgment",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "design system",
             "where": "headline"
           }
         ],
@@ -840,43 +933,6 @@
           }
         ],
         "runnerUp": null,
-        "forced": false
-      },
-      "flags": []
-    },
-    {
-      "id": "809eb8682a50",
-      "theme": "Research that changes work",
-      "provocation": "When does research create understanding, and when does it merely create evidence?",
-      "tag": "Research",
-      "source": "arxiv-hci",
-      "sourceTitle": "Tracing AI-Assisted Codes to Multimodal Interview Evidence: A Usability Study of ChromaScribe",
-      "sourceUrl": "https://arxiv.org/abs/2612.07051v1",
-      "match": {
-        "theme": "Research that changes work",
-        "score": 6,
-        "hits": [
-          {
-            "keyword": "research",
-            "where": "description"
-          },
-          {
-            "keyword": "interview",
-            "where": "headline"
-          },
-          {
-            "keyword": "participant",
-            "where": "description"
-          },
-          {
-            "keyword": "usability",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Designing with uncertain systems",
-          "score": 3
-        },
         "forced": false
       },
       "flags": []
