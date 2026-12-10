@@ -1,27 +1,22 @@
 {
-  "generatedAt": "2026-12-09T23:16:48.210Z",
+  "generatedAt": "2026-12-10T14:00:46.355Z",
   "summary": {
     "topics": 34,
-    "flagged": 13,
+    "flagged": 11,
     "byFlag": {
-      "fallback-frame": 2,
-      "thin-match": 5,
-      "ambiguous": 7
+      "fallback-frame": 3,
+      "thin-match": 4,
+      "ambiguous": 5
     },
     "weakKeywords": [
       {
         "keyword": "ai",
         "theme": "Designing with uncertain systems",
-        "flagged": 4
+        "flagged": 3
       },
       {
         "keyword": "agent",
         "theme": "Designing with uncertain systems",
-        "flagged": 3
-      },
-      {
-        "keyword": "automated",
-        "theme": "Automation and control",
         "flagged": 2
       },
       {
@@ -45,22 +40,7 @@
         "flagged": 1
       },
       {
-        "keyword": "engineering",
-        "theme": "The work around the artifact",
-        "flagged": 1
-      },
-      {
-        "keyword": "privacy",
-        "theme": "Consent and product incentives",
-        "flagged": 1
-      },
-      {
-        "keyword": "surveillance",
-        "theme": "Consent and product incentives",
-        "flagged": 1
-      },
-      {
-        "keyword": "robot",
+        "keyword": "automated",
         "theme": "Automation and control",
         "flagged": 1
       },
@@ -85,6 +65,11 @@
         "flagged": 1
       },
       {
+        "keyword": "engineering",
+        "theme": "The work around the artifact",
+        "flagged": 1
+      },
+      {
         "keyword": "design system",
         "theme": "Design systems and judgment",
         "flagged": 1
@@ -102,14 +87,19 @@
         "topics": 6
       },
       {
+        "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
+        "theme": "Designing with uncertain systems",
+        "topics": 5
+      },
+      {
         "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
         "theme": "Designing with uncertain systems",
         "topics": 4
       },
       {
-        "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
-        "theme": "Designing with uncertain systems",
-        "topics": 4
+        "provocation": "Which assumption about how this work gets done deserves to be questioned?",
+        "theme": "How the work gets made",
+        "topics": 3
       }
     ],
     "verdicts": {
@@ -175,95 +165,6 @@
       },
       "flags": [
         "fallback-frame"
-      ]
-    },
-    {
-      "id": "124d8bd21e72",
-      "theme": "The work around the artifact",
-      "provocation": "Which part of collaboration matters most but leaves the least visible artifact?",
-      "tag": "Systems",
-      "source": "arxiv-hci",
-      "sourceTitle": "Engineering Markov Blankets for Clinical Triage: Triadic Active Inference Analysis of Interactive Scheduling Artifacts",
-      "sourceUrl": "https://arxiv.org/abs/2612.13629v1",
-      "match": {
-        "theme": "The work around the artifact",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "engineering",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Interfaces and attention",
-          "score": 2
-        },
-        "forced": false
-      },
-      "flags": [
-        "ambiguous"
-      ]
-    },
-    {
-      "id": "9bdc281963b1",
-      "theme": "Consent and product incentives",
-      "provocation": "Which product incentive makes an ethical design choice hardest to defend?",
-      "tag": "Ethics",
-      "source": "arxiv-hci",
-      "sourceTitle": "Designing MamaMoves: Self and Collaborative Supports for Lowering Sedentary Behaviors During Pregnancy",
-      "sourceUrl": "https://arxiv.org/abs/2612.12099v1",
-      "match": {
-        "theme": "Consent and product incentives",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "privacy",
-            "where": "description"
-          },
-          {
-            "keyword": "surveillance",
-            "where": "description"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Prototypes as decisions",
-          "score": 1
-        },
-        "forced": false
-      },
-      "flags": [
-        "thin-match"
-      ]
-    },
-    {
-      "id": "0d74969cd49a",
-      "theme": "Automation and control",
-      "provocation": "What control should never disappear simply because a task can be automated?",
-      "tag": "Research",
-      "source": "arxiv-hci",
-      "sourceTitle": "RoboCommons: Open, Evolving Evaluation for Generalist Robot Policies",
-      "sourceUrl": "https://arxiv.org/abs/2612.12064v1",
-      "match": {
-        "theme": "Automation and control",
-        "score": 3,
-        "hits": [
-          {
-            "keyword": "automated",
-            "where": "description"
-          },
-          {
-            "keyword": "robot",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Research that changes work",
-          "score": 3
-        },
-        "forced": false
-      },
-      "flags": [
-        "ambiguous"
       ]
     },
     {
@@ -342,6 +243,25 @@
       ]
     },
     {
+      "id": "679cad795361",
+      "theme": "How the work gets made",
+      "provocation": "Which assumption about how this work gets done deserves to be questioned?",
+      "tag": "Process",
+      "source": "devto-ux",
+      "sourceTitle": "P2P Fraud Is a UX Problem: How One \"Payment Confirmed\" Button Empties Wallets",
+      "sourceUrl": "https://dev.to/unctech/p2p-fraud-is-a-ux-problem-how-one-payment-confirmed-button-empties-wallets-21ge",
+      "match": {
+        "theme": null,
+        "score": 0,
+        "hits": [],
+        "runnerUp": null,
+        "forced": false
+      },
+      "flags": [
+        "fallback-frame"
+      ]
+    },
+    {
       "id": "577be07924fc",
       "theme": "Designing with uncertain systems",
       "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
@@ -360,6 +280,33 @@
         ],
         "runnerUp": {
           "theme": "Design systems and judgment",
+          "score": 2
+        },
+        "forced": false
+      },
+      "flags": [
+        "ambiguous"
+      ]
+    },
+    {
+      "id": "124d8bd21e72",
+      "theme": "The work around the artifact",
+      "provocation": "Which part of collaboration matters most but leaves the least visible artifact?",
+      "tag": "Systems",
+      "source": "arxiv-hci",
+      "sourceTitle": "Engineering Markov Blankets for Clinical Triage: Triadic Active Inference Analysis of Interactive Scheduling Artifacts",
+      "sourceUrl": "https://arxiv.org/abs/2612.13629v1",
+      "match": {
+        "theme": "The work around the artifact",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "engineering",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Interfaces and attention",
           "score": 2
         },
         "forced": false
@@ -419,37 +366,6 @@
       ]
     },
     {
-      "id": "ca5d77187604",
-      "theme": "Designing with uncertain systems",
-      "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
-      "tag": "AI",
-      "source": "arxiv-hci",
-      "sourceTitle": "Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe",
-      "sourceUrl": "https://arxiv.org/abs/2612.11660v1",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 3,
-        "hits": [
-          {
-            "keyword": "ai",
-            "where": "description"
-          },
-          {
-            "keyword": "agent",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Interfaces and attention",
-          "score": 3
-        },
-        "forced": false
-      },
-      "flags": [
-        "ambiguous"
-      ]
-    },
-    {
       "id": "fb38a8dc09eb",
       "theme": "Design systems and judgment",
       "provocation": "Who gets to decide when the system should be broken?",
@@ -504,45 +420,30 @@
       ]
     },
     {
-      "id": "006a4dfb40f0",
-      "theme": "Design systems and judgment",
-      "provocation": "Who gets to decide when the system should be broken?",
-      "tag": "Systems",
-      "source": "hn-designsystem",
-      "sourceTitle": "Show HN: Design System Gallery – Compare 65 design systems on one page",
-      "sourceUrl": "https://designsystemgallery.com",
+      "id": "40ec3aa63239",
+      "theme": "Designing with uncertain systems",
+      "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
+      "tag": "AI",
+      "source": "arxiv-hci",
+      "sourceTitle": "Constrained Integration of LLMs into Interactive Decision-Support Systems: A Case Study on African Sleeping Sickness",
+      "sourceUrl": "https://arxiv.org/abs/2612.14702v1",
       "match": {
-        "theme": "Design systems and judgment",
-        "score": 2,
+        "theme": "Designing with uncertain systems",
+        "score": 3,
         "hits": [
           {
-            "keyword": "design system",
+            "keyword": "model",
+            "where": "description"
+          },
+          {
+            "keyword": "llm",
             "where": "headline"
           }
         ],
-        "runnerUp": null,
-        "forced": false
-      },
-      "flags": []
-    },
-    {
-      "id": "ff923311af71",
-      "theme": "Design systems and judgment",
-      "provocation": "What judgment should a design system preserve rather than automate?",
-      "tag": "Systems",
-      "source": "smashing",
-      "sourceTitle": "Meet Maturing Design Systems, A Brand-New Smashing Book",
-      "sourceUrl": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
-      "match": {
-        "theme": "Design systems and judgment",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "design system",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": null,
+        "runnerUp": {
+          "theme": "Prototypes as decisions",
+          "score": 1
+        },
         "forced": false
       },
       "flags": []
@@ -610,34 +511,70 @@
       "flags": []
     },
     {
-      "id": "5b2f9704e50d",
+      "id": "006a4dfb40f0",
+      "theme": "Design systems and judgment",
+      "provocation": "Who gets to decide when the system should be broken?",
+      "tag": "Systems",
+      "source": "hn-designsystem",
+      "sourceTitle": "Show HN: Design System Gallery – Compare 65 design systems on one page",
+      "sourceUrl": "https://designsystemgallery.com",
+      "match": {
+        "theme": "Design systems and judgment",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "design system",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": null,
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "0093dc5683c7",
       "theme": "Designing with uncertain systems",
-      "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
+      "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
       "tag": "AI",
       "source": "arxiv-hci",
-      "sourceTitle": "Team Navigator: An LLM-powered Facilitator for Group Deliberation in Multidisciplinary Team Meetings",
-      "sourceUrl": "https://arxiv.org/abs/2612.12369v1",
+      "sourceTitle": "Whose Efficiency Counts? Human References and Time Criteria in Comparing Computer-Use Agents",
+      "sourceUrl": "https://arxiv.org/abs/2612.14957v1",
       "match": {
         "theme": "Designing with uncertain systems",
-        "score": 4,
+        "score": 2,
         "hits": [
           {
             "keyword": "agent",
-            "where": "description"
-          },
-          {
-            "keyword": "model",
-            "where": "description"
-          },
-          {
-            "keyword": "llm",
             "where": "headline"
           }
         ],
         "runnerUp": {
-          "theme": "Leadership through uncertainty",
-          "score": 2
+          "theme": "Research that changes work",
+          "score": 1
         },
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "ff923311af71",
+      "theme": "Design systems and judgment",
+      "provocation": "What judgment should a design system preserve rather than automate?",
+      "tag": "Systems",
+      "source": "smashing",
+      "sourceTitle": "Meet Maturing Design Systems, A Brand-New Smashing Book",
+      "sourceUrl": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+      "match": {
+        "theme": "Design systems and judgment",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "design system",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": null,
         "forced": false
       },
       "flags": []
@@ -716,25 +653,29 @@
       "flags": []
     },
     {
-      "id": "9eb5734aae65",
+      "id": "f4e627d5129d",
       "theme": "Designing with uncertain systems",
       "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
       "tag": "AI",
-      "source": "uxcollective",
-      "sourceTitle": "AI slop has an author",
-      "sourceUrl": "https://uxdesign.cc/ai-slop-has-an-author-d4b12d6cf058?source=rss----138adf9c44c---4",
+      "source": "devto-ux",
+      "sourceTitle": "What a senior designer finds in an AI-built app that looks finished",
+      "sourceUrl": "https://dev.to/andyur/what-a-senior-designer-finds-in-an-ai-built-app-that-looks-finished-4473",
       "match": {
         "theme": "Designing with uncertain systems",
-        "score": 2,
+        "score": 3,
         "hits": [
           {
             "keyword": "ai",
             "where": "headline"
+          },
+          {
+            "keyword": "agent",
+            "where": "description"
           }
         ],
         "runnerUp": {
-          "theme": "Automation and control",
-          "score": 1
+          "theme": "Leadership through uncertainty",
+          "score": 2
         },
         "forced": false
       },
@@ -853,6 +794,31 @@
           }
         ],
         "runnerUp": null,
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "9eb5734aae65",
+      "theme": "Designing with uncertain systems",
+      "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
+      "tag": "AI",
+      "source": "uxcollective",
+      "sourceTitle": "AI slop has an author",
+      "sourceUrl": "https://uxdesign.cc/ai-slop-has-an-author-d4b12d6cf058?source=rss----138adf9c44c---4",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "ai",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Automation and control",
+          "score": 1
+        },
         "forced": false
       },
       "flags": []
