@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-12T01:24:27.223Z",
-  "windowStart": "2026-11-12T01:24:27.223Z",
-  "windowEnd": "2026-12-12T01:24:27.223Z",
+  "generatedAt": "2026-12-12T23:54:24.330Z",
+  "windowStart": "2026-11-12T23:54:24.330Z",
+  "windowEnd": "2026-12-12T23:54:24.330Z",
   "topics": [
     {
       "id": "b6412b9b5aa4",
@@ -14,9 +14,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-10T20:37:14.000Z",
-      "since": "yesterday",
+      "since": "2 days ago",
       "relevanceScore": 1,
-      "categoryReason": "Published 1 days ago",
+      "categoryReason": "Published 2 days ago",
       "sources": [
         {
           "name": "uxcollective",
@@ -36,9 +36,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-10T20:36:39.000Z",
-      "since": "yesterday",
+      "since": "2 days ago",
       "relevanceScore": 1,
-      "categoryReason": "Published 1 days ago",
+      "categoryReason": "Published 2 days ago",
       "sources": [
         {
           "name": "uxcollective",
@@ -58,9 +58,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-10T20:35:42.000Z",
-      "since": "yesterday",
+      "since": "2 days ago",
       "relevanceScore": 1,
-      "categoryReason": "Published 1 days ago",
+      "categoryReason": "Published 2 days ago",
       "sources": [
         {
           "name": "uxcollective",
@@ -80,9 +80,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-10T20:35:13.000Z",
-      "since": "yesterday",
+      "since": "2 days ago",
       "relevanceScore": 1,
-      "categoryReason": "Published 1 days ago",
+      "categoryReason": "Published 2 days ago",
       "sources": [
         {
           "name": "uxcollective",
@@ -102,9 +102,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-09T22:01:28.000Z",
-      "since": "2 days ago",
+      "since": "3 days ago",
       "relevanceScore": 1,
-      "categoryReason": "Published 2 days ago",
+      "categoryReason": "Published 3 days ago",
       "sources": [
         {
           "name": "uxcollective",
@@ -124,9 +124,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-09T14:48:20.000Z",
-      "since": "2 days ago",
+      "since": "3 days ago",
       "relevanceScore": 0.857,
-      "categoryReason": "Published 2 days ago",
+      "categoryReason": "Published 3 days ago",
       "sources": [
         {
           "name": "hn-designsystem",
@@ -146,9 +146,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-09T22:41:47.000Z",
-      "since": "2 days ago",
+      "since": "3 days ago",
       "relevanceScore": 0.857,
-      "categoryReason": "Published 2 days ago",
+      "categoryReason": "Published 3 days ago",
       "sources": [
         {
           "name": "arxiv-hci",
@@ -168,9 +168,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-09T11:00:00.000Z",
-      "since": "3 days ago",
+      "since": "4 days ago",
       "relevanceScore": 0.857,
-      "categoryReason": "Published 3 days ago",
+      "categoryReason": "Published 4 days ago",
       "sources": [
         {
           "name": "smashing",
@@ -192,7 +192,7 @@
       "publishedAt": "2026-11-30T17:45:27.000Z",
       "since": "2 weeks ago",
       "relevanceScore": 0.429,
-      "categoryReason": "Ranked in a design community feed within 11 days",
+      "categoryReason": "Ranked in a design community feed within 12 days",
       "sources": [
         {
           "name": "devto-ux",
@@ -214,57 +214,13 @@
       "publishedAt": "2026-12-02T16:41:39.000Z",
       "since": "1 week ago",
       "relevanceScore": 0.857,
-      "categoryReason": "Ranked in a design community feed within 9 days",
+      "categoryReason": "Ranked in a design community feed within 10 days",
       "sources": [
         {
           "name": "devto-design",
           "title": "AI Automated My Work. So Why Did I Burn Out? 2026 Through the Eyes of a UX Engineer",
           "url": "https://dev.to/kavitasystems/ai-automated-my-work-so-why-did-i-burn-out-2026-through-the-eyes-of-a-ux-engineer-3ea3",
           "publishedAt": "2026-12-02T16:41:39.000Z"
-        }
-      ]
-    },
-    {
-      "id": "504524f784c1",
-      "title": "How the work gets made",
-      "provocation": "Which assumption about how this work gets done deserves to be questioned?",
-      "whyNow": "A recent source is raising questions about how the work gets made across product and design work.",
-      "lens": "Ways of Working",
-      "tag": "Process",
-      "origin": "source-backed",
-      "category": "Latest",
-      "publishedAt": "2026-12-11T18:51:45.000Z",
-      "since": "today",
-      "relevanceScore": 0.429,
-      "categoryReason": "Published 0 days ago",
-      "sources": [
-        {
-          "name": "uxcollective",
-          "title": "Your plane is built to withstand the worst. Why isn’t your product?",
-          "url": "https://uxdesign.cc/your-plane-is-built-to-withstand-the-worst-why-isnt-your-product-07f4eb291abc?source=rss----138adf9c44c---4",
-          "publishedAt": "2026-12-11T18:51:45.000Z"
-        }
-      ]
-    },
-    {
-      "id": "f6adbe2f4182",
-      "title": "Designing with uncertain systems",
-      "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
-      "whyNow": "A recent source is raising questions about designing with uncertain systems across product and design work.",
-      "lens": "Technology",
-      "tag": "AI",
-      "origin": "source-backed",
-      "category": "Latest",
-      "publishedAt": "2026-12-11T18:00:00.000Z",
-      "since": "today",
-      "relevanceScore": 0.429,
-      "categoryReason": "Published 0 days ago",
-      "sources": [
-        {
-          "name": "nngroup",
-          "title": "AI for UX: Getting Started with 6 Core Proficiencies",
-          "url": "https://www.nngroup.com/articles/ai-ux-getting-started/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "publishedAt": "2026-12-11T18:00:00.000Z"
         }
       ]
     },
@@ -276,11 +232,11 @@
       "lens": "Design",
       "tag": "Systems",
       "origin": "source-backed",
-      "category": "Latest",
+      "category": "Under the Radar",
       "publishedAt": "2026-12-04T18:00:00.000Z",
       "since": "1 week ago",
       "relevanceScore": 0.857,
-      "categoryReason": "Published 7 days ago",
+      "categoryReason": "High relevance (0.86) with limited coverage over 8 days",
       "sources": [
         {
           "name": "nngroup",
@@ -298,11 +254,11 @@
       "lens": "Design",
       "tag": "Research",
       "origin": "source-backed",
-      "category": "Latest",
+      "category": "Under the Radar",
       "publishedAt": "2026-12-04T18:00:00.000Z",
       "since": "1 week ago",
       "relevanceScore": 0.857,
-      "categoryReason": "Published 7 days ago",
+      "categoryReason": "High relevance (0.86) with limited coverage over 8 days",
       "sources": [
         {
           "name": "nngroup",
@@ -322,9 +278,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-09T10:05:02.000Z",
-      "since": "3 days ago",
+      "since": "4 days ago",
       "relevanceScore": 0.714,
-      "categoryReason": "Published 3 days ago",
+      "categoryReason": "Published 4 days ago",
       "sources": [
         {
           "name": "arxiv-hci",
@@ -366,9 +322,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-10T09:49:53.000Z",
-      "since": "2 days ago",
+      "since": "3 days ago",
       "relevanceScore": 0.571,
-      "categoryReason": "Published 2 days ago",
+      "categoryReason": "Published 3 days ago",
       "sources": [
         {
           "name": "arxiv-hci",
@@ -410,9 +366,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-08T23:28:03.000Z",
-      "since": "3 days ago",
+      "since": "4 days ago",
       "relevanceScore": 0.571,
-      "categoryReason": "Published 3 days ago",
+      "categoryReason": "Published 4 days ago",
       "sources": [
         {
           "name": "uxcollective",
@@ -434,7 +390,7 @@
       "publishedAt": "2026-12-02T14:42:28.000Z",
       "since": "1 week ago",
       "relevanceScore": 0.714,
-      "categoryReason": "High relevance (0.71) with limited coverage over 9 days",
+      "categoryReason": "High relevance (0.71) with limited coverage over 10 days",
       "sources": [
         {
           "name": "nngroup",
@@ -460,9 +416,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-10T23:47:36.000Z",
-      "since": "yesterday",
+      "since": "2 days ago",
       "relevanceScore": 0.429,
-      "categoryReason": "Published 1 days ago",
+      "categoryReason": "Published 2 days ago",
       "sources": [
         {
           "name": "hn-designsystem",
@@ -482,9 +438,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-08T10:00:00.000Z",
-      "since": "4 days ago",
+      "since": "5 days ago",
       "relevanceScore": 0.571,
-      "categoryReason": "Published 4 days ago",
+      "categoryReason": "Published 5 days ago",
       "sources": [
         {
           "name": "smashing",
@@ -504,9 +460,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-07T18:06:06.000Z",
-      "since": "4 days ago",
+      "since": "5 days ago",
       "relevanceScore": 0.429,
-      "categoryReason": "Published 4 days ago",
+      "categoryReason": "Published 5 days ago",
       "sources": [
         {
           "name": "hn-designsystem",
@@ -535,6 +491,50 @@
           "title": "U.S. Space Force design system",
           "url": "https://www.rocketcom.com/portfolio/astro-ux-design-system/",
           "publishedAt": "2026-12-06T12:12:28.000Z"
+        }
+      ]
+    },
+    {
+      "id": "504524f784c1",
+      "title": "How the work gets made",
+      "provocation": "Which assumption about how this work gets done deserves to be questioned?",
+      "whyNow": "A recent source is raising questions about how the work gets made across product and design work.",
+      "lens": "Ways of Working",
+      "tag": "Process",
+      "origin": "source-backed",
+      "category": "Latest",
+      "publishedAt": "2026-12-11T18:51:45.000Z",
+      "since": "yesterday",
+      "relevanceScore": 0.429,
+      "categoryReason": "Published 1 days ago",
+      "sources": [
+        {
+          "name": "uxcollective",
+          "title": "Your plane is built to withstand the worst. Why isn’t your product?",
+          "url": "https://uxdesign.cc/your-plane-is-built-to-withstand-the-worst-why-isnt-your-product-07f4eb291abc?source=rss----138adf9c44c---4",
+          "publishedAt": "2026-12-11T18:51:45.000Z"
+        }
+      ]
+    },
+    {
+      "id": "f6adbe2f4182",
+      "title": "Designing with uncertain systems",
+      "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
+      "whyNow": "A recent source is raising questions about designing with uncertain systems across product and design work.",
+      "lens": "Technology",
+      "tag": "AI",
+      "origin": "source-backed",
+      "category": "Latest",
+      "publishedAt": "2026-12-11T18:00:00.000Z",
+      "since": "yesterday",
+      "relevanceScore": 0.429,
+      "categoryReason": "Published 1 days ago",
+      "sources": [
+        {
+          "name": "nngroup",
+          "title": "AI for UX: Getting Started with 6 Core Proficiencies",
+          "url": "https://www.nngroup.com/articles/ai-ux-getting-started/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "publishedAt": "2026-12-11T18:00:00.000Z"
         }
       ]
     },
@@ -570,9 +570,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-09T21:55:58.000Z",
-      "since": "2 days ago",
+      "since": "3 days ago",
       "relevanceScore": 0.429,
-      "categoryReason": "Published 2 days ago",
+      "categoryReason": "Published 3 days ago",
       "sources": [
         {
           "name": "uxcollective",
@@ -592,9 +592,9 @@
       "origin": "source-backed",
       "category": "Trending",
       "publishedAt": "2026-12-09T14:28:10.000Z",
-      "since": "2 days ago",
+      "since": "3 days ago",
       "relevanceScore": 0.429,
-      "categoryReason": "Ranked in a design community feed within 2 days",
+      "categoryReason": "Ranked in a design community feed within 3 days",
       "sources": [
         {
           "name": "devto-ux",
@@ -636,9 +636,9 @@
       "origin": "source-backed",
       "category": "Under the Radar",
       "publishedAt": "2026-12-01T23:15:10.000Z",
-      "since": "1 week ago",
+      "since": "2 weeks ago",
       "relevanceScore": 0.429,
-      "categoryReason": "High relevance (0.43) with limited coverage over 10 days",
+      "categoryReason": "High relevance (0.43) with limited coverage over 11 days",
       "sources": [
         {
           "name": "hn-designsystem",
@@ -658,9 +658,9 @@
       "origin": "source-backed",
       "category": "Under the Radar",
       "publishedAt": "2026-12-01T22:55:33.000Z",
-      "since": "1 week ago",
+      "since": "2 weeks ago",
       "relevanceScore": 0.429,
-      "categoryReason": "High relevance (0.43) with limited coverage over 10 days",
+      "categoryReason": "High relevance (0.43) with limited coverage over 11 days",
       "sources": [
         {
           "name": "hn-designsystem",
@@ -682,7 +682,7 @@
       "publishedAt": "2026-11-23T17:04:59.000Z",
       "since": "3 weeks ago",
       "relevanceScore": 0.429,
-      "categoryReason": "Ranked in a design community feed within 18 days",
+      "categoryReason": "Ranked in a design community feed within 19 days",
       "sources": [
         {
           "name": "devto-ux",
@@ -704,7 +704,7 @@
       "publishedAt": "2026-11-27T17:00:00.000Z",
       "since": "2 weeks ago",
       "relevanceScore": 0.429,
-      "categoryReason": "High relevance (0.43) with limited coverage over 14 days",
+      "categoryReason": "High relevance (0.43) with limited coverage over 15 days",
       "sources": [
         {
           "name": "nngroup",
@@ -726,7 +726,7 @@
       "publishedAt": "2026-11-17T08:00:00.000Z",
       "since": "4 weeks ago",
       "relevanceScore": 0.571,
-      "categoryReason": "High relevance (0.57) with limited coverage over 25 days",
+      "categoryReason": "High relevance (0.57) with limited coverage over 26 days",
       "sources": [
         {
           "name": "smashing",
@@ -748,7 +748,7 @@
       "publishedAt": "2026-11-22T18:46:06.000Z",
       "since": "3 weeks ago",
       "relevanceScore": 0.429,
-      "categoryReason": "Ranked in a design community feed within 19 days",
+      "categoryReason": "Ranked in a design community feed within 20 days",
       "sources": [
         {
           "name": "devto-ux",
@@ -770,7 +770,7 @@
       "publishedAt": "2026-11-20T18:00:00.000Z",
       "since": "3 weeks ago",
       "relevanceScore": 0.429,
-      "categoryReason": "High relevance (0.43) with limited coverage over 21 days",
+      "categoryReason": "High relevance (0.43) with limited coverage over 22 days",
       "sources": [
         {
           "name": "nngroup",
@@ -792,7 +792,7 @@
       "publishedAt": "2026-11-13T18:00:00.000Z",
       "since": "4 weeks ago",
       "relevanceScore": 0.429,
-      "categoryReason": "High relevance (0.43) with limited coverage over 28 days",
+      "categoryReason": "High relevance (0.43) with limited coverage over 29 days",
       "sources": [
         {
           "name": "nngroup",
@@ -808,73 +808,73 @@
       "source": "smashing",
       "ok": true,
       "items": 40,
-      "fetchedAt": "2026-12-12T01:24:27.224Z"
+      "fetchedAt": "2026-12-12T23:54:24.331Z"
     },
     {
       "source": "nngroup",
       "ok": true,
       "items": 20,
-      "fetchedAt": "2026-12-12T01:24:27.261Z"
+      "fetchedAt": "2026-12-12T23:54:24.370Z"
     },
     {
       "source": "uxcollective",
       "ok": true,
       "items": 10,
-      "fetchedAt": "2026-12-12T01:24:27.262Z"
+      "fetchedAt": "2026-12-12T23:54:24.371Z"
     },
     {
       "source": "alistapart",
       "ok": true,
       "items": 20,
-      "fetchedAt": "2026-12-12T01:24:27.263Z"
+      "fetchedAt": "2026-12-12T23:54:24.371Z"
     },
     {
       "source": "uxmatters",
       "ok": true,
       "items": 10,
-      "fetchedAt": "2026-12-12T01:24:27.264Z"
+      "fetchedAt": "2026-12-12T23:54:24.372Z"
     },
     {
       "source": "devto-ux",
       "ok": true,
       "items": 30,
-      "fetchedAt": "2026-12-12T01:24:27.265Z"
+      "fetchedAt": "2026-12-12T23:54:24.373Z"
     },
     {
       "source": "devto-design",
       "ok": true,
       "items": 30,
-      "fetchedAt": "2026-12-12T01:24:27.265Z"
+      "fetchedAt": "2026-12-12T23:54:24.374Z"
     },
     {
       "source": "hn-ux",
       "ok": true,
       "items": 6,
-      "fetchedAt": "2026-12-12T01:24:27.266Z"
+      "fetchedAt": "2026-12-12T23:54:24.375Z"
     },
     {
       "source": "hn-designsystem",
       "ok": true,
       "items": 32,
-      "fetchedAt": "2026-12-12T01:24:27.267Z"
+      "fetchedAt": "2026-12-12T23:54:24.375Z"
     },
     {
       "source": "arxiv-hci",
       "ok": true,
       "items": 30,
-      "fetchedAt": "2026-12-12T01:24:27.267Z"
+      "fetchedAt": "2026-12-12T23:54:24.376Z"
     },
     {
       "source": "gh-radix",
       "ok": true,
       "items": 0,
-      "fetchedAt": "2026-12-12T01:24:27.268Z"
+      "fetchedAt": "2026-12-12T23:54:24.377Z"
     },
     {
       "source": "gh-storybook",
       "ok": true,
       "items": 7,
-      "fetchedAt": "2026-12-12T01:24:27.269Z"
+      "fetchedAt": "2026-12-12T23:54:24.377Z"
     }
   ]
 }
