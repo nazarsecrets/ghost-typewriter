@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-11T07:58:53.662Z",
+  "generatedAt": "2026-12-12T01:24:27.223Z",
   "summary": {
-    "topics": 37,
+    "topics": 36,
     "flagged": 14,
     "byFlag": {
       "fallback-frame": 3,
@@ -80,11 +80,6 @@
         "flagged": 1
       },
       {
-        "keyword": "interaction",
-        "theme": "Interfaces and attention",
-        "flagged": 1
-      },
-      {
         "keyword": "mobile",
         "theme": "Interfaces and attention",
         "flagged": 1
@@ -96,6 +91,11 @@
       },
       {
         "keyword": "website",
+        "theme": "Interfaces and attention",
+        "flagged": 1
+      },
+      {
+        "keyword": "interaction",
         "theme": "Interfaces and attention",
         "flagged": 1
       },
@@ -134,7 +134,7 @@
       {
         "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
         "theme": "Designing with uncertain systems",
-        "topics": 4
+        "topics": 5
       },
       {
         "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
@@ -280,33 +280,6 @@
       ]
     },
     {
-      "id": "42e98b5ccff0",
-      "theme": "Interfaces and attention",
-      "provocation": "Which interface choice quietly determines how a person understands the whole product?",
-      "tag": "AI",
-      "source": "arxiv-hci",
-      "sourceTitle": "A Multimodal Interaction Design Agenda for Future Remote Patient Care Technologies",
-      "sourceUrl": "https://arxiv.org/abs/2612.15872v1",
-      "match": {
-        "theme": "Interfaces and attention",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "interaction",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Research that changes work",
-          "score": 2
-        },
-        "forced": false
-      },
-      "flags": [
-        "ambiguous"
-      ]
-    },
-    {
       "id": "8900a2ecf2e7",
       "theme": "Interfaces and attention",
       "provocation": "When does making an interaction easier also make its consequences harder to see?",
@@ -346,52 +319,24 @@
       ]
     },
     {
-      "id": "490094fcfb85",
-      "theme": "Design systems and judgment",
-      "provocation": "Who gets to decide when the system should be broken?",
-      "tag": "Systems",
+      "id": "42e98b5ccff0",
+      "theme": "Interfaces and attention",
+      "provocation": "Which interface choice quietly determines how a person understands the whole product?",
+      "tag": "AI",
       "source": "arxiv-hci",
-      "sourceTitle": "Descript: Creating and Composing Reusable Image-Based Palettes from Hand-Crafted Material",
-      "sourceUrl": "https://arxiv.org/abs/2612.16453v1",
+      "sourceTitle": "A Multimodal Interaction Design Agenda for Future Remote Patient Care Technologies",
+      "sourceUrl": "https://arxiv.org/abs/2612.15872v1",
       "match": {
-        "theme": "Design systems and judgment",
-        "score": 1,
-        "hits": [
-          {
-            "keyword": "component",
-            "where": "description"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Research that changes work",
-          "score": 1
-        },
-        "forced": false
-      },
-      "flags": [
-        "thin-match",
-        "ambiguous"
-      ]
-    },
-    {
-      "id": "646ae5ddc978",
-      "theme": "Design systems and judgment",
-      "provocation": "Who gets to decide when the system should be broken?",
-      "tag": "Systems",
-      "source": "hn-designsystem",
-      "sourceTitle": "Teaching agents your design system",
-      "sourceUrl": "https://samrose.me/blog/ds-harness/",
-      "match": {
-        "theme": "Design systems and judgment",
+        "theme": "Interfaces and attention",
         "score": 2,
         "hits": [
           {
-            "keyword": "design system",
+            "keyword": "interaction",
             "where": "headline"
           }
         ],
         "runnerUp": {
-          "theme": "Designing with uncertain systems",
+          "theme": "Research that changes work",
           "score": 2
         },
         "forced": false
@@ -417,6 +362,53 @@
       },
       "flags": [
         "fallback-frame"
+      ]
+    },
+    {
+      "id": "504524f784c1",
+      "theme": "How the work gets made",
+      "provocation": "Which assumption about how this work gets done deserves to be questioned?",
+      "tag": "Process",
+      "source": "uxcollective",
+      "sourceTitle": "Your plane is built to withstand the worst. Why isn’t your product?",
+      "sourceUrl": "https://uxdesign.cc/your-plane-is-built-to-withstand-the-worst-why-isnt-your-product-07f4eb291abc?source=rss----138adf9c44c---4",
+      "match": {
+        "theme": null,
+        "score": 0,
+        "hits": [],
+        "runnerUp": null,
+        "forced": false
+      },
+      "flags": [
+        "fallback-frame"
+      ]
+    },
+    {
+      "id": "490094fcfb85",
+      "theme": "Design systems and judgment",
+      "provocation": "Who gets to decide when the system should be broken?",
+      "tag": "Systems",
+      "source": "arxiv-hci",
+      "sourceTitle": "Descript: Creating and Composing Reusable Image-Based Palettes from Hand-Crafted Material",
+      "sourceUrl": "https://arxiv.org/abs/2612.16453v1",
+      "match": {
+        "theme": "Design systems and judgment",
+        "score": 1,
+        "hits": [
+          {
+            "keyword": "component",
+            "where": "description"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Research that changes work",
+          "score": 1
+        },
+        "forced": false
+      },
+      "flags": [
+        "thin-match",
+        "ambiguous"
       ]
     },
     {
@@ -455,6 +447,33 @@
       ]
     },
     {
+      "id": "646ae5ddc978",
+      "theme": "Design systems and judgment",
+      "provocation": "Who gets to decide when the system should be broken?",
+      "tag": "Systems",
+      "source": "hn-designsystem",
+      "sourceTitle": "Teaching agents your design system",
+      "sourceUrl": "https://samrose.me/blog/ds-harness/",
+      "match": {
+        "theme": "Design systems and judgment",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "design system",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Designing with uncertain systems",
+          "score": 2
+        },
+        "forced": false
+      },
+      "flags": [
+        "ambiguous"
+      ]
+    },
+    {
       "id": "577be07924fc",
       "theme": "Designing with uncertain systems",
       "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
@@ -479,25 +498,6 @@
       },
       "flags": [
         "ambiguous"
-      ]
-    },
-    {
-      "id": "0eb7e10f72cb",
-      "theme": "How the work gets made",
-      "provocation": "Which assumption about how this work gets done deserves to be questioned?",
-      "tag": "Process",
-      "source": "uxcollective",
-      "sourceTitle": "Why people ignore emergency alerts: writing for the exhausted",
-      "sourceUrl": "https://uxdesign.cc/why-people-ignore-emergency-alerts-writing-for-the-exhausted-870264a09017?source=rss----138adf9c44c---4",
-      "match": {
-        "theme": null,
-        "score": 0,
-        "hits": [],
-        "runnerUp": null,
-        "forced": false
-      },
-      "flags": [
-        "fallback-frame"
       ]
     },
     {
@@ -688,19 +688,19 @@
       "flags": []
     },
     {
-      "id": "18f391ca99ad",
-      "theme": "Research that changes work",
-      "provocation": "Which part of research work most often disappears between learning and deciding?",
-      "tag": "Research",
+      "id": "f6adbe2f4182",
+      "theme": "Designing with uncertain systems",
+      "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
+      "tag": "AI",
       "source": "nngroup",
-      "sourceTitle": "UX Research Cheat Sheet",
-      "sourceUrl": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "sourceTitle": "AI for UX: Getting Started with 6 Core Proficiencies",
+      "sourceUrl": "https://www.nngroup.com/articles/ai-ux-getting-started/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
       "match": {
-        "theme": "Research that changes work",
+        "theme": "Designing with uncertain systems",
         "score": 2,
         "hits": [
           {
-            "keyword": "research",
+            "keyword": "ai",
             "where": "headline"
           }
         ],
@@ -723,6 +723,28 @@
         "hits": [
           {
             "keyword": "design system",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": null,
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "18f391ca99ad",
+      "theme": "Research that changes work",
+      "provocation": "Which part of research work most often disappears between learning and deciding?",
+      "tag": "Research",
+      "source": "nngroup",
+      "sourceTitle": "UX Research Cheat Sheet",
+      "sourceUrl": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "match": {
+        "theme": "Research that changes work",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "research",
             "where": "headline"
           }
         ],
@@ -1004,28 +1026,6 @@
       "flags": []
     },
     {
-      "id": "75f07e84289d",
-      "theme": "Design systems and judgment",
-      "provocation": "When does consistency stop helping a team think clearly?",
-      "tag": "Systems",
-      "source": "hn-designsystem",
-      "sourceTitle": "Can a Skill Replace a Design System?",
-      "sourceUrl": "https://openteams.com/engineering-blog/can-a-skill-replace-a-design-system/",
-      "match": {
-        "theme": "Design systems and judgment",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "design system",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": null,
-        "forced": false
-      },
-      "flags": []
-    },
-    {
       "id": "72a4217d7866",
       "theme": "Research that changes work",
       "provocation": "When does research create understanding, and when does it merely create evidence?",
@@ -1046,28 +1046,6 @@
           "theme": "Leadership through uncertainty",
           "score": 1
         },
-        "forced": false
-      },
-      "flags": []
-    },
-    {
-      "id": "9b61d04877b9",
-      "theme": "Designing with uncertain systems",
-      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
-      "tag": "AI",
-      "source": "devto-ux",
-      "sourceTitle": "Haiku com kit de UX: regras abertas e um código mínimo fazem um modelo pequeno acertar como um maior?",
-      "sourceUrl": "https://dev.to/melolabs_melo_0f8fdb509b9/haiku-com-kit-de-ux-regras-abertas-e-um-codigo-minimo-fazem-um-modelo-pequeno-acertar-como-um-26do",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "model",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": null,
         "forced": false
       },
       "flags": []
