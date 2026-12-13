@@ -35,7 +35,9 @@ done-when check.
 
 ## 🔄 In progress
 
-- 🔄 **2026-12-13 [Dev] P0-1** Main merged into `enchanted-diary` without conflicts; build covers 36 provocations and browser Today shows Current source desk. Guard rejects v1 and populated manifests without provocations. PR, merge and Pages verification in progress; author authorized commit and merge after checks pass.
+- 🔄 **2026-12-13 [Dev] P0-2 release follow-up** Timestamp correction passes build, regression and browser autosave checks; publishing the correction remains in progress.
+
+- 🔄 **2026-12-13 [Dev] P0-1** Main merged into `enchanted-diary` without conflicts; build covers 36 provocations and browser Today shows Current source desk. Guard rejects v1 and populated manifests without provocations. PR #1 merged as `6122d1d`; Pages run `49167507065` succeeded (build 18s, deploy 12s). Live source desk and backup controls verified; final draft-memory UI verification remains pending. Author authorized commit and merge after checks pass.
 
 ---
 
@@ -82,6 +84,15 @@ done-when check.
 ---
 
 ## ✅ Completed
+
+- ✅ **2026-12-13 [Dev]**
+  ```text
+  Retain edit dates when preserving unchanged drafts
+
+  Keep unchanged draft timestamps during autosave and backup preparation
+  so an open local copy cannot incorrectly beat a newer backup.
+  ```
+  `drafts:check` 6/6 and build pass; browser restored a newer backup over an unchanged active draft, updated the editor, and confirmed autosave retained both imported text and edit date.
 
 - ✅ **2026-12-13 [Dev] P0-2**
   ```text
