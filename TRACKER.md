@@ -29,15 +29,13 @@ done-when check.
 
 ## 🎯 Next action (do this next)
 
-**[Dev] P0-1: Sync `enchanted-diary` with `main` and harden the guide check.** Merge `origin/main` (take its `public/topics.json` and `data/editorial-review.json`); make `tools/check-guide-coverage.mjs` fail on a non-v2 manifest or zero provocations; open a PR so draft memory and guide overstrikes reach production. Done when the build reports a nonzero provocation count and local Today shows a source desk. See critique §5 P0-1.
+**[UX+Dev] P1-2: Read through and publish.** Build the no-AI Read through view and publishing/export actions described below. P0-1 and P0-2 are shipped and verified. Start future theme work from `main` after its existing priority gates.
 
 ---
 
 ## 🔄 In progress
 
-- 🔄 **2026-12-13 [Dev] P0-2 release follow-up** Timestamp correction passes build, regression and browser autosave checks; publishing the correction remains in progress.
-
-- 🔄 **2026-12-13 [Dev] P0-1** Main merged into `enchanted-diary` without conflicts; build covers 36 provocations and browser Today shows Current source desk. Guard rejects v1 and populated manifests without provocations. PR #1 merged as `6122d1d`; Pages run `49167507065` succeeded (build 18s, deploy 12s). Live source desk and backup controls verified; final draft-memory UI verification remains pending. Author authorized commit and merge after checks pass.
+_Nothing in progress. Both requested P0 items are shipped; Enchanted Diary remains on hold._
 
 ---
 
@@ -48,10 +46,6 @@ done-when check.
 ---
 
 ## ⬜ Pending
-
-### P0 — integrity
-
-- P0-1 release verification remains in progress above; P0-2 is completed below.
 
 ### P1 — ends of the loop
 
@@ -85,6 +79,16 @@ done-when check.
 
 ## ✅ Completed
 
+- ✅ **2026-12-13 [Dev] P0-1**
+  ```text
+  Sync production and reject invalid guide coverage manifests
+
+  Merge current main into enchanted-diary and reject non-v2 manifests
+  and populated manifests without provocations. Ship draft memory,
+  recoverable guides, and draft recovery through the main branch.
+  ```
+  [PR #1](https://github.com/nazarsecrets/ghost-typewriter/pull/1) and [timestamp follow-up #2](https://github.com/nazarsecrets/ghost-typewriter/pull/2) merged. [Pages run 49168146156](https://github.com/nazarsecrets/ghost-typewriter/actions/runs/49168146156) succeeded for `a31611f`. Build reports 36 provocations; local and live Today show Current source desk. Live Ghost menu exposes draft memory. Production browser round trip reproduced both draft records by ID in a clean profile, preserved Shift+Enter and saved paragraph focus, retained newer copies on repeat restore, and rejected invalid files. Local `main` is current; future theme branches start there. Next action: P1-2.
+
 - ✅ **2026-12-13 [Dev]**
   ```text
   Retain edit dates when preserving unchanged drafts
@@ -103,7 +107,7 @@ done-when check.
   Keep editor focus after opening drafts and document unbounded storage.
   Run draft and guide-guard regression checks in Pages builds.
   ```
-  Exact Shift+Enter blank lines and saved paragraph focus survive reopen; a downloaded two-draft backup reproduced every record in a clean browser profile. Repeated merge kept local copies, invalid JSON changed no drafts, and 320px drawer had no overflow. Build passes (36 provocations); `drafts:check` 5/5 and `ghost:check` 10/10 pass. Screenshot: `output/playwright/p0-draft-recovery-mobile.png`.
+  Exact Shift+Enter blank lines and saved paragraph focus survive reopen; a downloaded two-draft backup reproduced every record in a clean browser profile. Repeated merge kept local copies, invalid JSON changed no drafts, and 320px drawer had no overflow. Build passes (36 provocations); `drafts:check` 6/6 and `ghost:check` 10/10 pass (including the timestamp follow-up below). Screenshot: `output/playwright/p0-draft-recovery-mobile.png`.
 
 - ✅ **2026-12-13 [UX]**
   ```text
