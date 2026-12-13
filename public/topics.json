@@ -1,9 +1,75 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-12T23:54:24.330Z",
-  "windowStart": "2026-11-12T23:54:24.330Z",
-  "windowEnd": "2026-12-12T23:54:24.330Z",
+  "generatedAt": "2026-12-13T12:54:36.123Z",
+  "windowStart": "2026-11-13T12:54:36.123Z",
+  "windowEnd": "2026-12-13T12:54:36.123Z",
   "topics": [
+    {
+      "id": "ecc901f7bd6d",
+      "title": "Interfaces and attention",
+      "provocation": "When does making an interaction easier also make its consequences harder to see?",
+      "whyNow": "A recent source is raising questions about interfaces and attention across product and design work.",
+      "lens": "Design",
+      "tag": "Research",
+      "origin": "source-backed",
+      "category": "Latest",
+      "publishedAt": "2026-12-13T00:33:57.000Z",
+      "since": "yesterday",
+      "relevanceScore": 1,
+      "categoryReason": "Published 1 days ago",
+      "sources": [
+        {
+          "name": "uxcollective",
+          "title": "Every blocker is a tool you haven’t built yet",
+          "url": "https://uxdesign.cc/every-blocker-is-a-tool-you-havent-built-yet-b29b12b7e5bb?source=rss----138adf9c44c---4",
+          "publishedAt": "2026-12-13T00:33:57.000Z"
+        }
+      ]
+    },
+    {
+      "id": "d44298976488",
+      "title": "Research that changes work",
+      "provocation": "Which part of research work most often disappears between learning and deciding?",
+      "whyNow": "A recent source is raising questions about research that changes work across product and design work.",
+      "lens": "Design",
+      "tag": "Research",
+      "origin": "source-backed",
+      "category": "Latest",
+      "publishedAt": "2026-12-13T00:26:12.000Z",
+      "since": "yesterday",
+      "relevanceScore": 1,
+      "categoryReason": "Published 1 days ago",
+      "sources": [
+        {
+          "name": "uxcollective",
+          "title": "AI won’t tell you what you need to hear. Your idea sucks.",
+          "url": "https://uxdesign.cc/ai-wont-tell-you-what-you-need-to-hear-your-idea-sucks-4266997980ca?source=rss----138adf9c44c---4",
+          "publishedAt": "2026-12-13T00:26:12.000Z"
+        }
+      ]
+    },
+    {
+      "id": "6eb8d2000e1c",
+      "title": "Designing with uncertain systems",
+      "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
+      "whyNow": "A recent source is raising questions about designing with uncertain systems across product and design work.",
+      "lens": "Technology",
+      "tag": "AI",
+      "origin": "source-backed",
+      "category": "Latest",
+      "publishedAt": "2026-12-13T00:33:37.000Z",
+      "since": "yesterday",
+      "relevanceScore": 0.714,
+      "categoryReason": "Published 1 days ago",
+      "sources": [
+        {
+          "name": "uxcollective",
+          "title": "How learning about code changed the way I design with AI",
+          "url": "https://uxdesign.cc/how-learning-about-code-changed-the-way-i-design-with-ai-30031194c958?source=rss----138adf9c44c---4",
+          "publishedAt": "2026-12-13T00:33:37.000Z"
+        }
+      ]
+    },
     {
       "id": "b6412b9b5aa4",
       "title": "Design systems and judgment",
@@ -14,9 +80,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-10T20:37:14.000Z",
-      "since": "2 days ago",
+      "since": "3 days ago",
       "relevanceScore": 1,
-      "categoryReason": "Published 2 days ago",
+      "categoryReason": "Published 3 days ago",
       "sources": [
         {
           "name": "uxcollective",
@@ -36,9 +102,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-10T20:36:39.000Z",
-      "since": "2 days ago",
+      "since": "3 days ago",
       "relevanceScore": 1,
-      "categoryReason": "Published 2 days ago",
+      "categoryReason": "Published 3 days ago",
       "sources": [
         {
           "name": "uxcollective",
@@ -58,9 +124,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-10T20:35:42.000Z",
-      "since": "2 days ago",
+      "since": "3 days ago",
       "relevanceScore": 1,
-      "categoryReason": "Published 2 days ago",
+      "categoryReason": "Published 3 days ago",
       "sources": [
         {
           "name": "uxcollective",
@@ -80,37 +146,15 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-10T20:35:13.000Z",
-      "since": "2 days ago",
-      "relevanceScore": 1,
-      "categoryReason": "Published 2 days ago",
-      "sources": [
-        {
-          "name": "uxcollective",
-          "title": "Form follows prompt",
-          "url": "https://uxdesign.cc/form-follows-prompt-3e8ddeb42f2e?source=rss----138adf9c44c---4",
-          "publishedAt": "2026-12-10T20:35:13.000Z"
-        }
-      ]
-    },
-    {
-      "id": "8900a2ecf2e7",
-      "title": "Interfaces and attention",
-      "provocation": "When does making an interaction easier also make its consequences harder to see?",
-      "whyNow": "A recent source is raising questions about interfaces and attention across product and design work.",
-      "lens": "Design",
-      "tag": "Systems",
-      "origin": "source-backed",
-      "category": "Latest",
-      "publishedAt": "2026-12-09T22:01:28.000Z",
       "since": "3 days ago",
       "relevanceScore": 1,
       "categoryReason": "Published 3 days ago",
       "sources": [
         {
           "name": "uxcollective",
-          "title": "Temp love: why de-slopping comes too late",
-          "url": "https://uxdesign.cc/temp-love-why-de-slopping-comes-too-late-20179c9fbcdc?source=rss----138adf9c44c---4",
-          "publishedAt": "2026-12-09T22:01:28.000Z"
+          "title": "Form follows prompt",
+          "url": "https://uxdesign.cc/form-follows-prompt-3e8ddeb42f2e?source=rss----138adf9c44c---4",
+          "publishedAt": "2026-12-10T20:35:13.000Z"
         }
       ]
     },
@@ -124,15 +168,37 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-09T14:48:20.000Z",
-      "since": "3 days ago",
+      "since": "4 days ago",
       "relevanceScore": 0.857,
-      "categoryReason": "Published 3 days ago",
+      "categoryReason": "Published 4 days ago",
       "sources": [
         {
           "name": "hn-designsystem",
           "title": "Show HN: Design System Gallery – Compare 65 design systems on one page",
           "url": "https://designsystemgallery.com",
           "publishedAt": "2026-12-09T14:48:20.000Z"
+        }
+      ]
+    },
+    {
+      "id": "d4af5abcd8bf",
+      "title": "Automation and control",
+      "provocation": "Which part of the work should automation make more visible rather than remove?",
+      "whyNow": "A recent source is raising questions about automation and control across product and design work.",
+      "lens": "Technology",
+      "tag": "Leadership",
+      "origin": "source-backed",
+      "category": "Latest",
+      "publishedAt": "2026-12-13T00:27:02.000Z",
+      "since": "yesterday",
+      "relevanceScore": 0.571,
+      "categoryReason": "Published 1 days ago",
+      "sources": [
+        {
+          "name": "uxcollective",
+          "title": "An ever sharper tool",
+          "url": "https://uxdesign.cc/an-ever-sharper-tool-e995d832a72b?source=rss----138adf9c44c---4",
+          "publishedAt": "2026-12-13T00:27:02.000Z"
         }
       ]
     },
@@ -146,9 +212,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-09T22:41:47.000Z",
-      "since": "3 days ago",
+      "since": "4 days ago",
       "relevanceScore": 0.857,
-      "categoryReason": "Published 3 days ago",
+      "categoryReason": "Published 4 days ago",
       "sources": [
         {
           "name": "arxiv-hci",
@@ -181,6 +247,28 @@
       ]
     },
     {
+      "id": "09ac34eead20",
+      "title": "Interfaces and attention",
+      "provocation": "What is the interface asking people to notice, and what does it teach them to ignore?",
+      "whyNow": "A recent source is raising questions about interfaces and attention across product and design work.",
+      "lens": "Design",
+      "tag": "Leadership",
+      "origin": "source-backed",
+      "category": "Latest",
+      "publishedAt": "2026-12-13T11:18:03.000Z",
+      "since": "today",
+      "relevanceScore": 0.429,
+      "categoryReason": "Published 0 days ago",
+      "sources": [
+        {
+          "name": "uxcollective",
+          "title": "How to lose a streak of loyal users",
+          "url": "https://uxdesign.cc/how-to-lose-a-streak-of-loyal-users-13c01c2a93e9?source=rss----138adf9c44c---4",
+          "publishedAt": "2026-12-13T11:18:03.000Z"
+        }
+      ]
+    },
+    {
       "id": "4f5083c222db",
       "title": "How the work gets made",
       "provocation": "Which assumption about how this work gets done deserves to be questioned?",
@@ -192,7 +280,7 @@
       "publishedAt": "2026-11-30T17:45:27.000Z",
       "since": "2 weeks ago",
       "relevanceScore": 0.429,
-      "categoryReason": "Ranked in a design community feed within 12 days",
+      "categoryReason": "Ranked in a design community feed within 13 days",
       "sources": [
         {
           "name": "devto-ux",
@@ -212,9 +300,9 @@
       "origin": "source-backed",
       "category": "Trending",
       "publishedAt": "2026-12-02T16:41:39.000Z",
-      "since": "1 week ago",
+      "since": "2 weeks ago",
       "relevanceScore": 0.857,
-      "categoryReason": "Ranked in a design community feed within 10 days",
+      "categoryReason": "Ranked in a design community feed within 11 days",
       "sources": [
         {
           "name": "devto-design",
@@ -236,7 +324,7 @@
       "publishedAt": "2026-12-04T18:00:00.000Z",
       "since": "1 week ago",
       "relevanceScore": 0.857,
-      "categoryReason": "High relevance (0.86) with limited coverage over 8 days",
+      "categoryReason": "High relevance (0.86) with limited coverage over 9 days",
       "sources": [
         {
           "name": "nngroup",
@@ -258,7 +346,7 @@
       "publishedAt": "2026-12-04T18:00:00.000Z",
       "since": "1 week ago",
       "relevanceScore": 0.857,
-      "categoryReason": "High relevance (0.86) with limited coverage over 8 days",
+      "categoryReason": "High relevance (0.86) with limited coverage over 9 days",
       "sources": [
         {
           "name": "nngroup",
@@ -287,28 +375,6 @@
           "title": "Constrained Integration of LLMs into Interactive Decision-Support Systems: A Case Study on African Sleeping Sickness",
           "url": "https://arxiv.org/abs/2612.14702v1",
           "publishedAt": "2026-12-09T10:05:02.000Z"
-        }
-      ]
-    },
-    {
-      "id": "9eba4b0b25b3",
-      "title": "Leadership through uncertainty",
-      "provocation": "Which part of senior design work is important precisely because it is hard to point to?",
-      "whyNow": "A recent source is raising questions about leadership through uncertainty across product and design work.",
-      "lens": "Self",
-      "tag": "Leadership",
-      "origin": "source-backed",
-      "category": "Latest",
-      "publishedAt": "2026-12-08T12:13:28.000Z",
-      "since": "4 days ago",
-      "relevanceScore": 0.714,
-      "categoryReason": "Published 4 days ago",
-      "sources": [
-        {
-          "name": "uxcollective",
-          "title": "Why your design conversations with leadership need to be brilliant and short",
-          "url": "https://uxdesign.cc/why-your-design-conversations-with-leadership-need-to-be-brilliant-and-short-ecd0bb8f7cde?source=rss----138adf9c44c---4",
-          "publishedAt": "2026-12-08T12:13:28.000Z"
         }
       ]
     },
@@ -344,37 +410,15 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-09T13:21:38.000Z",
-      "since": "3 days ago",
+      "since": "4 days ago",
       "relevanceScore": 0.571,
-      "categoryReason": "Published 3 days ago",
+      "categoryReason": "Published 4 days ago",
       "sources": [
         {
           "name": "arxiv-hci",
           "title": "Whose Efficiency Counts? Human References and Time Criteria in Comparing Computer-Use Agents",
           "url": "https://arxiv.org/abs/2612.14957v1",
           "publishedAt": "2026-12-09T13:21:38.000Z"
-        }
-      ]
-    },
-    {
-      "id": "8bf6511319d5",
-      "title": "Automation and control",
-      "provocation": "Which part of the work should automation make more visible rather than remove?",
-      "whyNow": "A recent source is raising questions about automation and control across product and design work.",
-      "lens": "Technology",
-      "tag": "Leadership",
-      "origin": "source-backed",
-      "category": "Latest",
-      "publishedAt": "2026-12-08T23:28:03.000Z",
-      "since": "4 days ago",
-      "relevanceScore": 0.571,
-      "categoryReason": "Published 4 days ago",
-      "sources": [
-        {
-          "name": "uxcollective",
-          "title": "Care as a feature",
-          "url": "https://uxdesign.cc/care-as-a-feature-6755b2e6c29a?source=rss----138adf9c44c---4",
-          "publishedAt": "2026-12-08T23:28:03.000Z"
         }
       ]
     },
@@ -388,9 +432,9 @@
       "origin": "source-backed",
       "category": "Under the Radar",
       "publishedAt": "2026-12-02T14:42:28.000Z",
-      "since": "1 week ago",
+      "since": "2 weeks ago",
       "relevanceScore": 0.714,
-      "categoryReason": "High relevance (0.71) with limited coverage over 10 days",
+      "categoryReason": "High relevance (0.71) with limited coverage over 11 days",
       "sources": [
         {
           "name": "nngroup",
@@ -416,9 +460,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-10T23:47:36.000Z",
-      "since": "2 days ago",
+      "since": "3 days ago",
       "relevanceScore": 0.429,
-      "categoryReason": "Published 2 days ago",
+      "categoryReason": "Published 3 days ago",
       "sources": [
         {
           "name": "hn-designsystem",
@@ -460,9 +504,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-07T18:06:06.000Z",
-      "since": "5 days ago",
+      "since": "6 days ago",
       "relevanceScore": 0.429,
-      "categoryReason": "Published 5 days ago",
+      "categoryReason": "Published 6 days ago",
       "sources": [
         {
           "name": "hn-designsystem",
@@ -482,9 +526,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-06T12:12:28.000Z",
-      "since": "6 days ago",
+      "since": "1 week ago",
       "relevanceScore": 0.429,
-      "categoryReason": "Published 6 days ago",
+      "categoryReason": "Published 7 days ago",
       "sources": [
         {
           "name": "hn-ux",
@@ -504,9 +548,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-11T18:51:45.000Z",
-      "since": "yesterday",
+      "since": "2 days ago",
       "relevanceScore": 0.429,
-      "categoryReason": "Published 1 days ago",
+      "categoryReason": "Published 2 days ago",
       "sources": [
         {
           "name": "uxcollective",
@@ -526,9 +570,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-11T18:00:00.000Z",
-      "since": "yesterday",
+      "since": "2 days ago",
       "relevanceScore": 0.429,
-      "categoryReason": "Published 1 days ago",
+      "categoryReason": "Published 2 days ago",
       "sources": [
         {
           "name": "nngroup",
@@ -550,35 +594,13 @@
       "publishedAt": "2026-11-17T12:00:00.000Z",
       "since": "4 weeks ago",
       "relevanceScore": 1,
-      "categoryReason": "High relevance (1.00) with limited coverage over 25 days",
+      "categoryReason": "High relevance (1.00) with limited coverage over 26 days",
       "sources": [
         {
           "name": "smashing",
           "title": "Meet AI 2027 Conference (Dec 1)",
           "url": "https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/",
           "publishedAt": "2026-11-17T12:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "9eb5734aae65",
-      "title": "Designing with uncertain systems",
-      "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
-      "whyNow": "A recent source is raising questions about designing with uncertain systems across product and design work.",
-      "lens": "Technology",
-      "tag": "AI",
-      "origin": "source-backed",
-      "category": "Latest",
-      "publishedAt": "2026-12-09T21:55:58.000Z",
-      "since": "3 days ago",
-      "relevanceScore": 0.429,
-      "categoryReason": "Published 3 days ago",
-      "sources": [
-        {
-          "name": "uxcollective",
-          "title": "AI slop has an author",
-          "url": "https://uxdesign.cc/ai-slop-has-an-author-d4b12d6cf058?source=rss----138adf9c44c---4",
-          "publishedAt": "2026-12-09T21:55:58.000Z"
         }
       ]
     },
@@ -592,37 +614,15 @@
       "origin": "source-backed",
       "category": "Trending",
       "publishedAt": "2026-12-09T14:28:10.000Z",
-      "since": "3 days ago",
+      "since": "4 days ago",
       "relevanceScore": 0.429,
-      "categoryReason": "Ranked in a design community feed within 3 days",
+      "categoryReason": "Ranked in a design community feed within 4 days",
       "sources": [
         {
           "name": "devto-ux",
           "title": "What a senior designer finds in an AI-built app that looks finished",
           "url": "https://dev.to/andyur/what-a-senior-designer-finds-in-an-ai-built-app-that-looks-finished-4473",
           "publishedAt": "2026-12-09T14:28:10.000Z"
-        }
-      ]
-    },
-    {
-      "id": "0879354024b7",
-      "title": "Leadership through uncertainty",
-      "provocation": "What kind of clarity can a design leader provide without pretending to have certainty?",
-      "whyNow": "A recent source is raising questions about leadership through uncertainty across product and design work.",
-      "lens": "Self",
-      "tag": "AI",
-      "origin": "source-backed",
-      "category": "Latest",
-      "publishedAt": "2026-12-08T12:13:18.000Z",
-      "since": "4 days ago",
-      "relevanceScore": 0.429,
-      "categoryReason": "Published 4 days ago",
-      "sources": [
-        {
-          "name": "uxcollective",
-          "title": "Is the way organisations think the next frontier of design?",
-          "url": "https://uxdesign.cc/is-the-way-organisations-think-the-next-frontier-of-design-2da1d84be6d7?source=rss----138adf9c44c---4",
-          "publishedAt": "2026-12-08T12:13:18.000Z"
         }
       ]
     },
@@ -638,7 +638,7 @@
       "publishedAt": "2026-12-01T23:15:10.000Z",
       "since": "2 weeks ago",
       "relevanceScore": 0.429,
-      "categoryReason": "High relevance (0.43) with limited coverage over 11 days",
+      "categoryReason": "High relevance (0.43) with limited coverage over 12 days",
       "sources": [
         {
           "name": "hn-designsystem",
@@ -660,7 +660,7 @@
       "publishedAt": "2026-12-01T22:55:33.000Z",
       "since": "2 weeks ago",
       "relevanceScore": 0.429,
-      "categoryReason": "High relevance (0.43) with limited coverage over 11 days",
+      "categoryReason": "High relevance (0.43) with limited coverage over 12 days",
       "sources": [
         {
           "name": "hn-designsystem",
@@ -682,7 +682,7 @@
       "publishedAt": "2026-11-23T17:04:59.000Z",
       "since": "3 weeks ago",
       "relevanceScore": 0.429,
-      "categoryReason": "Ranked in a design community feed within 19 days",
+      "categoryReason": "Ranked in a design community feed within 20 days",
       "sources": [
         {
           "name": "devto-ux",
@@ -704,7 +704,7 @@
       "publishedAt": "2026-11-27T17:00:00.000Z",
       "since": "2 weeks ago",
       "relevanceScore": 0.429,
-      "categoryReason": "High relevance (0.43) with limited coverage over 15 days",
+      "categoryReason": "High relevance (0.43) with limited coverage over 16 days",
       "sources": [
         {
           "name": "nngroup",
@@ -748,7 +748,7 @@
       "publishedAt": "2026-11-22T18:46:06.000Z",
       "since": "3 weeks ago",
       "relevanceScore": 0.429,
-      "categoryReason": "Ranked in a design community feed within 20 days",
+      "categoryReason": "Ranked in a design community feed within 21 days",
       "sources": [
         {
           "name": "devto-ux",
@@ -770,7 +770,7 @@
       "publishedAt": "2026-11-20T18:00:00.000Z",
       "since": "3 weeks ago",
       "relevanceScore": 0.429,
-      "categoryReason": "High relevance (0.43) with limited coverage over 22 days",
+      "categoryReason": "High relevance (0.43) with limited coverage over 23 days",
       "sources": [
         {
           "name": "nngroup",
@@ -792,7 +792,7 @@
       "publishedAt": "2026-11-13T18:00:00.000Z",
       "since": "4 weeks ago",
       "relevanceScore": 0.429,
-      "categoryReason": "High relevance (0.43) with limited coverage over 29 days",
+      "categoryReason": "High relevance (0.43) with limited coverage over 30 days",
       "sources": [
         {
           "name": "nngroup",
@@ -808,73 +808,73 @@
       "source": "smashing",
       "ok": true,
       "items": 40,
-      "fetchedAt": "2026-12-12T23:54:24.331Z"
+      "fetchedAt": "2026-12-13T12:54:36.124Z"
     },
     {
       "source": "nngroup",
       "ok": true,
       "items": 20,
-      "fetchedAt": "2026-12-12T23:54:24.370Z"
+      "fetchedAt": "2026-12-13T12:54:36.179Z"
     },
     {
       "source": "uxcollective",
       "ok": true,
       "items": 10,
-      "fetchedAt": "2026-12-12T23:54:24.371Z"
+      "fetchedAt": "2026-12-13T12:54:36.180Z"
     },
     {
       "source": "alistapart",
       "ok": true,
       "items": 20,
-      "fetchedAt": "2026-12-12T23:54:24.371Z"
+      "fetchedAt": "2026-12-13T12:54:36.181Z"
     },
     {
       "source": "uxmatters",
       "ok": true,
       "items": 10,
-      "fetchedAt": "2026-12-12T23:54:24.372Z"
+      "fetchedAt": "2026-12-13T12:54:36.182Z"
     },
     {
       "source": "devto-ux",
       "ok": true,
       "items": 30,
-      "fetchedAt": "2026-12-12T23:54:24.373Z"
+      "fetchedAt": "2026-12-13T12:54:36.183Z"
     },
     {
       "source": "devto-design",
       "ok": true,
       "items": 30,
-      "fetchedAt": "2026-12-12T23:54:24.374Z"
+      "fetchedAt": "2026-12-13T12:54:36.184Z"
     },
     {
       "source": "hn-ux",
       "ok": true,
-      "items": 6,
-      "fetchedAt": "2026-12-12T23:54:24.375Z"
+      "items": 7,
+      "fetchedAt": "2026-12-13T12:54:36.185Z"
     },
     {
       "source": "hn-designsystem",
       "ok": true,
       "items": 32,
-      "fetchedAt": "2026-12-12T23:54:24.375Z"
+      "fetchedAt": "2026-12-13T12:54:36.186Z"
     },
     {
       "source": "arxiv-hci",
       "ok": true,
       "items": 30,
-      "fetchedAt": "2026-12-12T23:54:24.376Z"
+      "fetchedAt": "2026-12-13T12:54:36.187Z"
     },
     {
       "source": "gh-radix",
       "ok": true,
       "items": 0,
-      "fetchedAt": "2026-12-12T23:54:24.377Z"
+      "fetchedAt": "2026-12-13T12:54:36.187Z"
     },
     {
       "source": "gh-storybook",
       "ok": true,
       "items": 7,
-      "fetchedAt": "2026-12-12T23:54:24.377Z"
+      "fetchedAt": "2026-12-13T12:54:36.188Z"
     }
   ]
 }
