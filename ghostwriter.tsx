@@ -1,4 +1,4 @@
-import { mergeDrafts, parseBackup, restoreParagraphs, type Draft } from "./src/drafts";
+import { mergeDrafts, parseBackup, restoreParagraphs, retainDraftTimestamp, type Draft } from "./src/drafts";
 import { lazy, Suspense, useCallback, useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent } from "react";
 import { carriageReturn, guideOverstrike, recedeGuides, enterWritingMode, focusParagraph, paperImpulse, pathwayEnter, pathwayExit, quietParagraph, strikeOf } from "./src/motion";
 import { advanceDeskOffset, loadTopics as loadTopicDesk, syncStatus, type DisplayTopic, type EditorialLens, type TopicResult } from "./src/topicSource";
@@ -409,7 +409,7 @@ export default function Ghostwriter() {
       try {
         const timestamp = new Date().toISOString();
         if (title.trim() || manuscript.trim() || Object.values(reflectionAnswers).some((answer) => answer?.trim()) || readStorage<Draft[]>(DRAFTS_KEY, []).some((draft) => draft.id === draftId)) {
-          const draft: Draft = { guideChecks, ghost, id: draftId, title: title || "Untitled manuscript", content: manuscript, paragraphs: [...paragraphs], activeParagraph, topic: selectedTopic, notes: reflectionAnswers, updatedAt: new Date().toISOString() };
+          const draft = retainDraftTimestamp({ guideChecks, ghost, id: draftId, title: title || "Untitled manuscript", content: manuscript, paragraphs: [...paragraphs], activeParagraph, topic: selectedTopic, notes: reflectionAnswers, updatedAt: new Date().toISOString() }, readStorage<Draft[]>(DRAFTS_KEY, []).find(d => d.id === draftId));
           const updated = [draft, ...readStorage<Draft[]>(DRAFTS_KEY, []).filter((item) => item.id !== draftId)];
           writeStorage(DRAFTS_KEY, updated);
           setDrafts(updated);
@@ -540,7 +540,7 @@ export default function Ghostwriter() {
     if (deletedDraftIds.current.has(draftId)) return true;
     if (!title.trim() && !manuscript.trim() && !Object.values(reflectionAnswers).some((answer) => answer?.trim())) return true;
     try {
-      const draft: Draft = { guideChecks, ghost, id: draftId, title: title || "Untitled manuscript", content: manuscript, paragraphs: [...paragraphs], activeParagraph, topic: selectedTopic, notes: reflectionAnswers, updatedAt: new Date().toISOString() };
+      const draft = retainDraftTimestamp({ guideChecks, ghost, id: draftId, title: title || "Untitled manuscript", content: manuscript, paragraphs: [...paragraphs], activeParagraph, topic: selectedTopic, notes: reflectionAnswers, updatedAt: new Date().toISOString() }, readStorage<Draft[]>(DRAFTS_KEY, []).find(d => d.id === draftId));
       const updated = [draft, ...drafts.filter((item) => item.id !== draftId)];
       writeStorage(DRAFTS_KEY, updated); setDrafts(updated);
       return true;

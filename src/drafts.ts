@@ -66,3 +66,11 @@ export function mergeDrafts(local: Draft[], incoming: Draft[]) {
   }
   return { drafts: [...merged.values()].sort((a, b) => Date.parse(b.updatedAt) - Date.parse(a.updatedAt)), restored, kept };
 }
+
+// Navigation and backup are not edits. Keep the saved date when draft state
+// is unchanged, so preserving an open draft cannot defeat a newer backup.
+export function retainDraftTimestamp(draft: Draft, existing?: Draft): Draft {
+  const keys = Object.keys(draft).filter(key => key !== 'updatedAt') as (keyof Draft)[];
+  return existing && keys.every(key => JSON.stringify(draft[key]) === JSON.stringify(existing[key]))
+    ? { ...draft, updatedAt: existing.updatedAt } : draft;
+}

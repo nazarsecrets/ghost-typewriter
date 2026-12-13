@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { mergeDrafts, parseBackup, restoreParagraphs, type Draft } from '../src/drafts';
+import { mergeDrafts, parseBackup, restoreParagraphs, retainDraftTimestamp, type Draft } from '../src/drafts';
 import { initialGhost } from '../src/ghostModel';
 
 const draft: Draft = { id: 'one', title: 'Blank lines', content: 'First\n\ninside\n\nLast', paragraphs: ['First\n\ninside', 'Last'], activeParagraph: 1, updatedAt: '2026-12-13T10:00:00Z', ghost: initialGhost(false), notes: { Memory: 'A note' }, guideChecks: ['Memory'] };
@@ -29,4 +29,12 @@ test('invalid envelopes and malformed nested draft state reject the entire impor
     assert.throws(() => parseBackup(backup([draft, { ...invalid, id: 'bad' } as Draft])));
   }
   assert.throws(() => parseBackup(backup([draft, draft])));
+});
+
+test('preserving an unchanged active draft does not make it newer than a backup', () => {
+  const preserved = retainDraftTimestamp({ ...draft, updatedAt: '2026-12-13T14:00:00Z' }, draft);
+  assert.equal(preserved.updatedAt, draft.updatedAt);
+  const incoming = { ...draft, content: 'New words', paragraphs: ['New words'], activeParagraph: 0, updatedAt: '2026-12-13T12:00:00Z' };
+  assert.equal(mergeDrafts([preserved], [incoming]).restored, 1);
+  assert.equal(retainDraftTimestamp({ ...draft, title: 'Edited', updatedAt: incoming.updatedAt }, draft).updatedAt, incoming.updatedAt);
 });
