@@ -292,6 +292,7 @@ export default function Ghostwriter() {
   const reviewHeadingRef = useRef<HTMLHeadingElement | null>(null);
   const exportRef = useRef<HTMLDivElement | null>(null);
   const draftsOpener = useRef<HTMLElement | null>(null);
+  const openingDraft = useRef(false);
   const reflectionRef = useRef<HTMLDivElement | null>(null);
   const writingRef = useRef<HTMLDivElement | null>(null);
   const paragraphRefs = useRef(new Map<number, HTMLTextAreaElement>());
@@ -518,9 +519,22 @@ export default function Ghostwriter() {
     return () => {
       document.removeEventListener("keydown", onKeyDown);
       // Restore after the drawer has actually gone, or removing it blurs us again.
-      requestAnimationFrame(() => { if (opener?.isConnected) opener.focus(); });
+      requestAnimationFrame(() => { if (!openingDraft.current && opener?.isConnected) opener.focus(); });
     };
   }, [showDrafts]);
+
+  useEffect(() => {
+    if (showDrafts || !openingDraft.current) return;
+    const frame = requestAnimationFrame(() => {
+      const element = paragraphRefs.current.get(activeParagraph);
+      if (element) {
+        if (!matchMedia("(pointer: coarse)").matches) element.focus({ preventScroll: true });
+        focusParagraph(element, caretOffset(element));
+      }
+      openingDraft.current = false;
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [showDrafts, activeParagraph, draftId]);
 
   function preserveDraft() {
     if (deletedDraftIds.current.has(draftId)) return true;
@@ -749,6 +763,7 @@ export default function Ghostwriter() {
       {drafts.length ? drafts.map((draft) => <div className="draft-row" key={draft.id}>
         <button className="draft-open" type="button" onClick={() => {
           if (!preserveDraft()) return;
+          openingDraft.current = true;
           draft = readStorage<Draft[]>(DRAFTS_KEY, []).find(item => item.id === draft.id) ?? draft;
           savedSelection.current = null;
           setDraftId(draft.id); setSelectedTopic(draft.topic || null); setPathways(null); setReflectionAnswers(draft.notes || {}); setPathwayIndex(0); setReview("");

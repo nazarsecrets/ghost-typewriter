@@ -35,7 +35,7 @@ done-when check.
 
 ## 🔄 In progress
 
-- 🔄 **2026-12-13 [Dev] P0-1 / P0-2** Main merged into `enchanted-diary` (generated files updated without conflicts). Hardening guide coverage and implementing draft fidelity, active-paragraph restoration, and validated backup/restore; release and browser verification remain in progress.
+- 🔄 **2026-12-13 [Dev] P0-1** Main merged into `enchanted-diary` without conflicts; build covers 36 provocations and browser Today shows Current source desk. Guard rejects v1 and populated manifests without provocations. PR, merge and Pages verification in progress; author authorized commit and merge after checks pass.
 
 ---
 
@@ -49,8 +49,7 @@ done-when check.
 
 ### P0 — integrity
 
-- ⬜ **[Dev] P0-1** Branch sync and guide-check guard (see 🎯 Next action).
-- ⬜ **[Dev] P0-2** Draft fidelity and recovery: store `paragraphs` and `activeParagraph` on each draft (Shift+Enter blank lines currently split into new paragraphs on reopen; reopen always lands on paragraph 1); add **Back up all drafts** (JSON) and **Restore from backup** (merge by id, newer `updatedAt` wins); state in the PRD that drafts are unbounded. Critique §5 P0-2.
+- P0-1 release verification remains in progress above; P0-2 is completed below.
 
 ### P1 — ends of the loop
 
@@ -83,6 +82,17 @@ done-when check.
 ---
 
 ## ✅ Completed
+
+- ✅ **2026-12-13 [Dev] P0-2**
+  ```text
+  Preserve draft paragraphs and add validated backup recovery
+
+  Retain exact paragraph arrays and active positions with legacy fallback.
+  Add full JSON backup and validated restore by ID and newer timestamp.
+  Keep editor focus after opening drafts and document unbounded storage.
+  Run draft and guide-guard regression checks in Pages builds.
+  ```
+  Exact Shift+Enter blank lines and saved paragraph focus survive reopen; a downloaded two-draft backup reproduced every record in a clean browser profile. Repeated merge kept local copies, invalid JSON changed no drafts, and 320px drawer had no overflow. Build passes (36 provocations); `drafts:check` 5/5 and `ghost:check` 10/10 pass. Screenshot: `output/playwright/p0-draft-recovery-mobile.png`.
 
 - ✅ **2026-12-13 [UX]**
   ```text

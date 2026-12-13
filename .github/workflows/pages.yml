@@ -29,6 +29,8 @@ jobs:
       - run: npm ci
       - name: Validate Ghost contracts
         run: npm run ghost:check
+      - name: Validate draft recovery and guide guards
+        run: npm run drafts:check
       - name: Build project site
         env:
           VITE_BASE_PATH: /${{ github.event.repository.name }}/
