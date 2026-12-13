@@ -16,7 +16,15 @@ const copy = JSON.parse(readFileSync(new URL("../src/writingGuideCopy.json", imp
 const manifest = JSON.parse(readFileSync(new URL("../public/topics.json", import.meta.url), "utf8"));
 const topicsSource = readFileSync(new URL("../src/topics.ts", import.meta.url), "utf8");
 
-const provocations = (manifest.topics ?? manifest).map((t) => t.provocation).filter(Boolean);
+if (manifest.version !== 2 || !Array.isArray(manifest.topics)) {
+  console.error("Guide copy check failed: expected a version 2 topic manifest with a topics array.");
+  process.exit(1);
+}
+const provocations = manifest.topics.map((t) => t.provocation).filter(p => typeof p === "string" && p.trim());
+if (manifest.topics.length && !provocations.length) {
+  console.error("Guide copy check failed: manifest has topics but no provocations.");
+  process.exit(1);
+}
 const evergreenIds = [...topicsSource.matchAll(/id:\s*"([^"]+)"/g)].map((m) => m[1]);
 
 const problems = [];

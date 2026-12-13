@@ -70,6 +70,10 @@ The product must never allow Ghost to take over Me. This separation governs topi
 
 A senior B2B product designer with a UX-generalist and systems-thinking practice. The user writes reflective articles grounded in research, complex workflows, realistic prototypes, team decisions, and observed outcomes.
 
+**Audience direction (author decision 2026-11-24):** the product will be built out for writers in general, both novice and seasoned. Today the author is the only user, so single-author, on-device and account-free remain the V1 constraints. New work must serve both: seasoned writers keep silence and precision (Quiet Ghost), and novice writers can opt into structure and company (see `docs/ghost-companion-design.md`). Progress is shown through the writer's own words, never through scores or streaks.
+
+**Draft memory (FR, prototype 2026-11-24):** from Ghost's menu, **Find related passages in my other drafts** matches the current draft or selected passage against the writer's saved drafts on this device. It returns up to three passages, one per draft, each with its draft title, date, paragraph number and the words it shares. Nothing is sent, and it works with reading off or AI unconfigured. Matching is lexical (BM25) in Phase 1; on-device embeddings may replace scoring later behind the same interface.
+
 ### Core jobs
 
 When the user wants to publish but does not know where to begin, they want to see a small set of relevant current conversations so they can identify one that connects to their work.
@@ -387,31 +391,18 @@ The curated desk is an offline fallback and may also become a deliberate inspira
 
 Guided reflection is optional. The default POC path is Choose → Write; the author may invoke guided reflection before writing when a topic feels interesting but still abstract.
 
-#### FR-3.1 Sequential pathways
+#### FR-3.1 Writing angles
 
-The Reflect view presents one pathway at a time in this order:
+Memory, Tension, Outcome, System, and People are optional, topic-specific reference guides above one continuous manuscript. They may be used in any order. The topic's editorial lens belongs in the Reflect toolbar, outside the manuscript column. The first empty paragraph uses the Memory guide as a placeholder.
 
-1. Memory
-2. Tension
-3. Outcome
-4. System
-5. People
+#### FR-3.2 Guide behavior
 
-Each pathway contains one specific, grounded prompt. All five cards must never appear simultaneously.
-
-The reflection payload may also contain a one-sentence underlying angle. When shown, it provides quiet context for the sequence and must not read like a thesis the user is expected to adopt.
-
-#### FR-3.2 Self-interview behavior
-
-- The user may write an optional response under each question.
-- Responses persist as part of the active session.
-- Continue advances to the next pathway.
-- **Show me another angle** replaces the current question with another prompt of the same pathway type; it does not duplicate Continue behavior.
-- The pathway trail shows visited, current, and future states.
-- Visited pathways remain selectable.
-- Future pathways remain unavailable until reached.
-- The final pathway offers **Enter the manuscript**.
-- Reflection responses remain private working notes and are not automatically inserted into the manuscript.
+- Each angle can be marked as explored with a reversible native checkbox and a short typed overstrike. Marks persist per draft; existing drafts default to no marks.
+- Marks never change manuscript text or restrict another angle. No progress bar, score, required sequence, welcome survey, AI starter draft, or unsolicited tooltip.
+- On entry with existing prose, guides fold to label buttons; each reveals its guide and checkbox. Show all / Fold remains available.
+- Once the manuscript has words, guides fade to 0.68 opacity without collapsing or moving the caret. Hover and keyboard focus restore full visibility. Forced colors and print retain full opacity.
+- Motion stays on Anime.js, with immediate states under reduced motion. GSAP remains Ghost-only.
+- Earlier reflection notes remain recoverable and move into the manuscript only on explicit request.
 
 #### FR-3.3 Prompt generation and fallback
 
@@ -561,6 +552,8 @@ Wide screens use the gutter. Where the gutter cannot hold a legible slip, use a 
 
 Slips remain visible after editing, marked **Written for an earlier version of this draft**. A failed request preserves the previous slip. Check my frame maps every chosen beat to numbered paragraphs as strong, thin or missing, with a question to develop it. Frames stay author-chosen.
 
+Passage-anchored notes are specified as a design proposal in [docs/passage-notes-design.md](./docs/passage-notes-design.md): explicit attachment, edit tracking, detached-note recovery, and responsive margin presentation. They are not implemented; the current slip behavior above remains shipped behavior.
+
 #### FR-5.2 Critique requirements
 
 A validated JSON response contains, in order:
@@ -607,9 +600,11 @@ The active session contains view, mode, tone, selected topic, pathways, pathway 
 #### FR-6.2 Recent drafts
 
 - Recent drafts are stored under `svr-ghostwriter-drafts`.
-- Up to 20 drafts are retained.
-- Draft records include a stable ID, title, timestamp, and manuscript content.
-- Selecting a draft restores its title and paragraphs into Write.
+- Drafts are unbounded; no draft is automatically dropped. If device storage fills, show the storage warning and offer export.
+- Draft records include a stable ID, title, timestamp, manuscript content, exact paragraph array, and last active paragraph. Older records fall back to splitting content on blank lines.
+- Selecting a draft restores its title, exact paragraphs (including Shift+Enter blank lines), and last active paragraph into Write.
+- **Back up all drafts** downloads `ghostwriter-drafts-YYYY-MM-DD.json` with `{ version: 1, exportedAt, drafts }`, including the latest current draft.
+- **Restore from backup** validates the complete file before merging by ID. Newer `updatedAt` wins; equal timestamps keep the local copy. Explain this policy before restore and report restored and kept counts. Invalid files change no drafts.
 - Each Recent drafts row has a right-edge Delete control that appears on hover or keyboard focus and stays visible on touch screens. Deletion requires confirmation; deleting the active draft resets the active session so autosave cannot recreate it.
 - Requesting a successful review creates a draft snapshot in the current implementation.
 - Requesting Review again must update or intentionally version the existing snapshot rather than silently creating indistinguishable duplicates.
@@ -1017,7 +1012,7 @@ The target V1 is accepted when:
 | Feed/API changes or rate limits | Refresh failures | Source adapters, health reporting, per-source failure isolation, cached manifest |
 | Semantic model download or inference fails | Clustering degrades | Deterministic fallback and previous valid manifest |
 | WebGPU/browser inconsistency | Poor client performance | Run enrichment in scheduled Node job instead of browser |
-| Local storage is cleared | Lost local-only work | Clear product disclosure; later optional file backup/export |
+| Local storage is cleared | Lost local-only work | Local-only disclosure; Back up all drafts and validated Restore from backup |
 | Static hosting cannot hold secrets | Review unavailable in production | Serverless proxy or explicit BYO-key decision |
 | AI critique rewrites the author's identity | Product loses purpose | Strong voice prompt, structured critique, manuscript remains authoritative |
 | Ghost becomes an always-on AI assistant | Writing is interrupted and authorship blurs | Dormant-by-default invocation; no inline completion or permanent panel |

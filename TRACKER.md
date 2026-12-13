@@ -17,67 +17,150 @@ Every agent and every session must keep this current (see the rule in `CLAUDE.md
 copy-ready commit message in a fenced `text` block, directly under its
 date/label line and before the outcome (format in `CLAUDE.md` / `AGENTS.md`).
 
-_Last updated: 2026-11-17_
+_Last updated: 2026-12-13_
+
+**Priority order (from [the 2026-12-13 critique](./docs/critique-2026-12-13.md)):**
+P0 integrity → P1 the ends of the loop (curiosity in, published piece out,
+evidence it works) → P2 health that unblocks later work → P3 deferred. Each
+item below cites its critique section, which has the step-by-step plan and the
+done-when check.
 
 ---
 
 ## 🎯 Next action (do this next)
 
-**[UX+Dev] Enchanted Diary Phase 1.** Add the opt-in appearance selector and static diary styling per `ENCHANTED_DIARY_PLAN.md`, preserving the mounted editor and saved drafts. Ghost is published and live reading verified; the separate rate-limit follow-up below remains pending.
+**[Dev] P0-1: Sync `enchanted-diary` with `main` and harden the guide check.** Merge `origin/main` (take its `public/topics.json` and `data/editorial-review.json`); make `tools/check-guide-coverage.mjs` fail on a non-v2 manifest or zero provocations; open a PR so draft memory and guide overstrikes reach production. Done when the build reports a nonzero provocation count and local Today shows a source desk. See critique §5 P0-1.
 
 ---
 
 ## 🔄 In progress
 
-No active implementation item.
-
+- 🔄 **2026-12-13 [Dev] P0-1** Main merged into `enchanted-diary` without conflicts; build covers 36 provocations and browser Today shows Current source desk. Guard rejects v1 and populated manifests without provocations. PR, merge and Pages verification in progress; author authorized commit and merge after checks pass.
 
 ---
 
 ## ⏸ On hold
 
-- ⏸ **[UX] (held 2026-11-11 by author, while other aspects are built)** Assess long-session comfort on the open white canvas. Sound authenticity, comfort, and the on/off control were approved on 2026-10-18, with current motions retained for now. Remaining: write with the native caret and optional sound, and judge whether strike motion and Return's 8px text shift still earn their place without a sheet. (Merged with the former Pending comfort follow-up; the prior animated quill was distracting or tiring and the first silent trial was dull, but neither validates this version.)
+- ⏸ **[UX+Dev] (started 2026-11-17, held 2026-12-13 by priority audit)** Enchanted Diary Phase 1: opt-in appearance selector and static diary styling around the mounted editor, per `ENCHANTED_DIARY_PLAN.md`. No runtime code exists yet. Resume after P1-2, P1-4 and P2-1 (its exit gate needs stable editor node identity). Phase 2 follows Phase 1 as before.
 
 ---
 
 ## ⬜ Pending
 
-### Optional Enchanted Diary theme
+### P0 — integrity
 
-- ⬜ **[UX+Dev]** Phase 1 of [ENCHANTED_DIARY_PLAN.md](./ENCHANTED_DIARY_PLAN.md): add an opt-in appearance selector and static diary styling around the mounted existing editor; preserve all session/draft records, writing behavior, navigation, and exports. Implementation has not started.
-- ⬜ **[UX+Dev]** Phase 2, after Phase 1 preservation checks pass: refine diary materials and add cancellable, accessible prompt/review ink presentation using existing Anime.js; no manuscript absorption, new AI service, storage migration, or replacement editor. Retain effects only after an author comfort check.
+- P0-1 release verification remains in progress above; P0-2 is completed below.
 
-### Focused POC — prove World → Me
+### P1 — ends of the loop
 
-- ⬜ **[UX]** Remaining writing-space ideas the author has not taken up yet: move the lens out of the text column into the margin or toolbar, and fade the five reference bullets out once writing is under way.
-- ⬜ **[UX]** (added 2026-11-17) Remaining onboarding-reference proposal for the Reflect guides: guides the author ticks off with a typed overstrike, with no progress bar. Author to decide. Also author to decide whether Reflect guide motion should move from Anime.js to GSAP (it would extend the 2026-11-11 Ghost-only GSAP exception to writing-time UI). Rejected as off-doctrine: welcome surveys, AI starter drafts, unsolicited tooltips, streaks or progress meters.
+- ⬜ **[UX+Dev] P1-2** Read through and publish: turn the unreachable legacy `review` view into a no-AI **Read through** view reachable from Write, holding Copy for Medium + Open Medium, Copy for LinkedIn (plain text, factual 3,000-character line), Download Markdown and Download text; rename the pre-writing "Reflect" to "Guides" in UI copy. Critique §5 P1-2.
+- ⬜ **[UX+Dev] P1-3** Private outcome ledger: add `createdAt`, `firstWordAt`, `exportedAt`, `publishedVia`, `ghostReadings` to drafts; show each draft's state in words in the drawer (no totals, scores or streaks); add `npm run ledger` over a backup file for the PRD §15 measures. Critique §5 P1-3.
+- ⬜ **[UX+Dev] P1-1** Desk quality: never show the same provocation twice in one desk (`selectBalanced`); build Why now from source names, counts and recency in `pipeline/editorialize.ts` instead of the two fixed templates; label Trending only with ≥2 independent sources or a real engagement signal. On the 2026-12-13 live manifest one question carried 8 of 36 topics and 35 of 36 topics had one source. Critique §5 P1-1.
+- ⬜ **[UX] P1-1 (author)** Frames and verdicts: an agent may draft candidate frames into `data/frame-candidates.md` for the author to accept or strike (frames stay author-owned); the author runs `npm run topics:review` weekly and records ~3 verdicts in `data/editorial-verdicts.json` (still empty). Every accepted provocation needs five guide lines in `src/writingGuideCopy.json`. Replaces the earlier separate frames and verdicts items.
+- ⬜ **[UX] P1-4 (author; was on hold since 2026-11-11)** Long-session comfort on the open white canvas: three ≥25-minute real writing sessions (one with sound, one in the evening), five questions logged per session in `docs/comfort-log.md`; cut or halve any motion named distracting twice, otherwise close. Run before any theme work. Critique §5 P1-4.
+- ⬜ **[UX+Dev] P1-5** Ghost live quality and carried questions: 18-reading sampling rubric (5 lenses + Editor's slip × 3 real drafts) recorded in `GHOST_VALIDATION.md`, tightening `GHOST_SYSTEM` where under 75% pass; add **Keep this question** on slip questions, appending to the Park note without touching prose. Critique §5 P1-5.
 
-### Discovery robustness — after the core POC handoff
+### P2 — health that unblocks later work
 
-- ⬜ **[UX+Dev]** Refresh cadence, remaining work: an all-seen state ("You've read this whole edition") and resetting the seen list per category, because today the source-backed desk stops changing after about 8 refreshes. Optional edition footnote and Evergreen copy are still awaiting the author's pick. The sync line is done; see Completed, 2026-11-11.
-- ⬜ **[UX]** Author: write more frames where the editorial review shows one question carrying several topics. On the 2026-10-12 build the single Process fallback question carried 7 of 42 topics, and Design systems, Designing with uncertain systems, Interfaces, and Research each had a question on 3–5. Every new provocation in `pipeline/editorialize.ts` needs five guide lines in `src/writingGuideCopy.json` or the build fails. No frames were added by an agent, so the existing set stays author-owned.
-- ⬜ **[UX]** Author: read `npm run topics:review` and record the first real verdicts in `data/editorial-verdicts.json`; the file is empty.
-- ⬜ **[Dev]** Optionally evaluate local Hugging Face embeddings for semantic relevance/clustering; keep the deterministic pipeline as the required fallback
+- ⬜ **[Dev] P2-1** Extract `useSession()` and `useDrafts()` from `ghostwriter.tsx`; give paragraphs in-memory stable IDs (serialization unchanged); commit an 8-check Playwright smoke suite under `tests/e2e/` and run it in `pages.yml`. Prerequisite for passage notes and Enchanted Diary. Critique §5 P2-1.
+- ⬜ **[Dev] P2-2** Protect the reading endpoint: Turnstile (invisible, token only on lens invocation) or an optional author passphrase checked against a Worker secret; also covers the open rate-limit question (the six-per-minute binding did not emit 429 in bounded probes; do not claim a hard cap, see `GHOST_VALIDATION.md`). Critique §5 P2-2.
+- ⬜ **[UX] P2-3** PRD reconciliation: one shipped flow in §7, §8 status and §17 acceptance criteria rewritten against today's build (criteria 9–11 and 19 describe removed features), FR-4.6 Plume moved to an appendix, clarification banners folded in. Critique §5 P2-3.
+- ⬜ **[UX+Dev]** Refresh cadence: an all-seen state ("You've read this whole edition") and resetting the seen list per category, because the source-backed desk stops changing after about 8 refreshes. Edition footnote and Evergreen copy still await the author's pick.
+- ⬜ **[UX+Dev]** Distinguish revisions from new drafts (FR-6.2); pairs naturally with P1-3's draft fields.
 
-### Ghost reattachment — after the paper is proven
+### P3 — deferred (with return conditions)
 
-- ⬜ **[UX+Dev]** Design passage-anchored Ghost margin notes for Idea, Clarity, Voice, Evidence, and Structure while preserving the raw draft (PRD FR-5.1; log.md idea 12)
-- ⬜ **[UX+Dev]** Distinguish revisions from new drafts (FR-6.2). The structured critique schema and slip UI from FR-5.2 are implemented and live-provider validation passed on 2026-11-17.
-- ⬜ **[UX+Dev]** Add accept-insight and margin-comment motion only when their corresponding interactions exist (log.md idea 6)
-
-- ⬜ **[UX+Dev]** Decide whether an explicit pencil icon is useful beside the existing row-click editing action. If adopted, match the new inline SVG delete icon's line weight and keep both buttons accessible.
-
-### Hosted Ghost follow-up
-
-- ⬜ **[Dev]** Investigate remote rate-limit enforcement: the configured six-per-minute binding did not emit 429 during bounded invalid-request probes (7 then 20). Local rejection handling passes. Do not claim a hard global cap; see `GHOST_VALIDATION.md`.
-
-### Release and optional polish
-
-- ⬜ **[UX+Dev]** Evaluate remaining optional immersion only after the core writing behavior is settled: soft caret, paper texture, and View Transitions (PRD FR-8)
+- ⬜ **[UX+Dev]** Enchanted Diary Phase 2 (see On hold for Phase 1): diary materials and cancellable, accessible prompt/review ink presentation with Anime.js; no manuscript absorption, new AI service, storage migration or replacement editor.
+- ⬜ **[UX+Dev]** Passage-anchored notes ([design](./docs/passage-notes-design.md)): after P2-1 stable IDs; P1-5's Keep this question covers most of the value first.
+- ⬜ **[UX+Dev]** Ghost companion ([proposal](./docs/ghost-companion-design.md)): pulls against principle 8; revisit after the P1-3 ledger shows where writers stall. Author must still decide the four rule amendments and the look (§7).
+- ⬜ **[UX+Dev]** Draft memory Phase 2: comfort check on ~10 real drafts, then open-at-paragraph and whether on-device embeddings earn their download.
+- ⬜ **[UX+Dev]** Accept-insight and margin-comment motion, only once those interactions exist (log.md idea 6).
+- ⬜ **[Dev]** Optionally evaluate local Hugging Face embeddings for pipeline relevance/clustering; the deterministic pipeline stays the required fallback.
+- ⬜ **[UX+Dev]** Pencil icon beside row-click editing in Drafts: decide if useful; match the delete icon's line weight.
+- ⬜ **[UX+Dev]** Optional immersion after core writing behavior is settled: soft caret, paper texture, View Transitions (PRD FR-8).
 
 ---
 
 ## ✅ Completed
+
+- ✅ **2026-12-13 [Dev] P0-2**
+  ```text
+  Preserve draft paragraphs and add validated backup recovery
+
+  Retain exact paragraph arrays and active positions with legacy fallback.
+  Add full JSON backup and validated restore by ID and newer timestamp.
+  Keep editor focus after opening drafts and document unbounded storage.
+  Run draft and guide-guard regression checks in Pages builds.
+  ```
+  Exact Shift+Enter blank lines and saved paragraph focus survive reopen; a downloaded two-draft backup reproduced every record in a clean browser profile. Repeated merge kept local copies, invalid JSON changed no drafts, and 320px drawer had no overflow. Build passes (36 provocations); `drafts:check` 5/5 and `ghost:check` 10/10 pass. Screenshot: `output/playwright/p0-draft-recovery-mobile.png`.
+
+- ✅ **2026-12-13 [UX]**
+  ```text
+  Add a visual one-page version of the 2026-12-13 critique
+
+  docs/critique-2026-12-13.html shows the writing loop's strong and weak
+  stages, five key numbers, a scorecard, prioritized fix cards with
+  done-when checks, and the recommended order. Same findings as the
+  Markdown critique; no new claims.
+  ```
+  Published privately as an artifact for quick reading; content mirrors `docs/critique-2026-12-13.md`. Documentation only; next action unchanged (P0-1).
+
+- ✅ **2026-12-13 [UX]**
+  ```text
+  Add intent-versus-implementation critique and reprioritize tracker
+
+  Audit the shipped app, pipeline, Ghost worker and docs against the
+  product intent (curiosity, momentum, invited help, published output).
+  Record findings with step-by-step plans in docs/critique-2026-12-13.md
+  and reorder the tracker into P0-P3, moving Enchanted Diary to on hold
+  and the long-session comfort check back into active priority.
+  ```
+  Critique written from code and data, not docs alone: build passes, `ghost:check` 10/10, pipeline typecheck passes; found the branch's v1 manifest (guide check passes on "0 provocations"), unreachable Medium/text export, Shift+Enter paragraph split on draft reopen, templated Why now, and no outcome measures. Tracker reordered by priority; next action is P0-1. No runtime code changed.
+
+- ✅ **2026-11-24 [UX+Dev]**
+  ```text
+  Add on-device draft memory to Ghost
+
+  Ghost's menu can now find passages in the writer's other saved drafts
+  that relate to the current draft or selection. Matching is lexical
+  BM25 over paragraphs, runs entirely in the browser, sends nothing, and
+  shows the shared words for each match. Records the author decision to
+  build for novice and seasoned writers in the PRD.
+  ```
+  `src/draftMemory.ts` and a "Your own words" entry in Ghost's menu return up to three passages, one per draft, with title, date, paragraph and shared words. Available with reading off or AI unconfigured. `npm run build` passes; `npm run ghost:check` passes 10 tests, 4 of them new for draft memory. In headless Chromium, the related March paragraph surfaced and the unrelated draft stayed out, with no page errors and no overflow at 1440px or 390px (where the existing bottom sheet is used).
+
+- ✅ **2026-11-19 [UX]**
+  ```text
+  Propose an opt-in Clippy-style Ghost companion
+
+  Add docs/ghost-companion-design.md: Clippy lessons mapped to rules,
+  Quiet/Companion/Mentor levels, boundary-only reactions, author-set
+  Mentor habits, a Ghost-led opt-in tour of the existing onboarding,
+  GSAP gesture plan, and the rule amendments awaiting author decision.
+  ```
+  Proposal only; Ghost stays in the right margin, Quiet remains the default, and no code changed. Author decisions and Phase 1 prototype added to Pending.
+
+- ✅ **2026-11-17 [UX]**
+  ```text
+  Specify passage-anchored Ghost margin notes
+  ```
+  Added `docs/passage-notes-design.md` with intentional attachment, per-draft anchors, edit/split/merge and detached-note rules, wide margin and narrow sheet/toolbar layouts, accessibility, and prototype acceptance criteria. Linked from PRD; checked against current textarea selection, paragraph editing, and slip contract. Design only: no runtime change or validation claim. Stable IDs, undo mapping, highlight geometry, and author review remain implementation gates. Concurrent Enchanted Diary item and next action preserved.
+
+- ✅ **2026-11-17 [UX+Dev]**
+  ```text
+  Move the Reflect lens and add optional guide overstrikes
+
+  Keep the lens in the toolbar, recede reference guides without reflow,
+  and persist reversible guide marks with each draft. Retain Anime.js
+  and immediate reduced-motion states; keep GSAP limited to Ghost.
+  ```
+  Moved the lens out of the text column, added keyboard-accessible per-draft guide marks with stepped overstrikes, and fade guides to 0.68 after writing begins with hover/focus recovery and full opacity in forced colors/print. Ink-colored reference text preserves readability while dimmed. No progress meters or unsolicited onboarding. Updated PRD and README. Build and diff checks pass; Chromium verified reload persistence, reversible and keyboard marks, unchanged prose, stable manuscript position during fade, focus recovery, reduced motion/forced colors, and no overflow at 320px. Screenshots: `output/playwright/reflect-guide-marks-{mobile,desktop}.png`. Enchanted Diary remains next. Changes are local and uncommitted.
+
+- ✅ **2026-11-17 [UX]**
+  ```text
+  Update the getting-started guide for the Reflect writing flow
+  ```
+  Updated README onboarding for optional angles, the first-paragraph cue, folded labels, shared manuscript, local saves/export, and deliberate Ghost reading; replaced obsolete Anthropic setup instructions. Checked labels and consent behavior against current source. Documentation only; no runtime tests needed. Overstrike and motion proposals remain pending; Enchanted Diary remains next.
 
 - ✅ **2026-11-17 [Dev]**
   ```text
