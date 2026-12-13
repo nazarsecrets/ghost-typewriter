@@ -345,3 +345,7 @@ html:has(.app[data-theme="typewriter"].view-write) { background: #fff; }
 /* Start reference text in ink so its receded state remains readable. */
 .guide-set .guide-note p, .guide-set .open-guide,
 .guide-set .guide-label-row button { color: var(--ink); }
+
+.draft-backup-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.draft-backup-actions button { border: 1px solid var(--rule); background: transparent; color: var(--ink); padding: 8px 10px; cursor: pointer; font: inherit; }
+.draft-backup-actions button:focus-visible { outline: 2px solid var(--signal); outline-offset: 3px; }

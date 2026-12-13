@@ -1,3 +1,4 @@
+import { mergeDrafts, parseBackup, restoreParagraphs, type Draft } from "./src/drafts";
 import { lazy, Suspense, useCallback, useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent } from "react";
 import { carriageReturn, guideOverstrike, recedeGuides, enterWritingMode, focusParagraph, paperImpulse, pathwayEnter, pathwayExit, quietParagraph, strikeOf } from "./src/motion";
 import { advanceDeskOffset, loadTopics as loadTopicDesk, syncStatus, type DisplayTopic, type EditorialLens, type TopicResult } from "./src/topicSource";
@@ -19,7 +20,7 @@ type PathwayType = "Memory" | "Tension" | "Outcome" | "System" | "People";
 type Topic = DisplayTopic;
 type Pathway = { prompt: string; type: PathwayType };
 type Reflection = { angle: string; pathways: Pathway[] };
-type Draft = { guideChecks?: string[]; ghost?: GhostState; id: string; title: string; updatedAt: string; content: string; topic?: Topic | null; notes?: Partial<Record<PathwayType, string>> };
+
 type Session = {
   guideChecks?: string[];
   ghost?: GhostState;
@@ -277,6 +278,9 @@ export default function Ghostwriter() {
   const lastPageView = useRef<View | null>(null);
   const [drafts, setDrafts] = useState(() => readStorage<Draft[]>(DRAFTS_KEY, []));
   const [showDrafts, setShowDrafts] = useState(false);
+  const [backupMessage, setBackupMessage] = useState("");
+  const [restoringBackup, setRestoringBackup] = useState(false);
+  const backupInput = useRef<HTMLInputElement | null>(null);
   const [exportOpen, setExportOpen] = useState(false);
   const [copyMessage, setCopyMessage] = useState<string | null>(null);
   const [soundOn, setSoundOn] = useState(() => readStorage<boolean>(SOUND_KEY, false) === true);
@@ -404,7 +408,7 @@ export default function Ghostwriter() {
       try {
         const timestamp = new Date().toISOString();
         if (title.trim() || manuscript.trim() || Object.values(reflectionAnswers).some((answer) => answer?.trim()) || readStorage<Draft[]>(DRAFTS_KEY, []).some((draft) => draft.id === draftId)) {
-          const draft: Draft = { guideChecks, ghost, id: draftId, title: title || "Untitled manuscript", content: manuscript, topic: selectedTopic, notes: reflectionAnswers, updatedAt: new Date().toISOString() };
+          const draft: Draft = { guideChecks, ghost, id: draftId, title: title || "Untitled manuscript", content: manuscript, paragraphs: [...paragraphs], activeParagraph, topic: selectedTopic, notes: reflectionAnswers, updatedAt: new Date().toISOString() };
           const updated = [draft, ...readStorage<Draft[]>(DRAFTS_KEY, []).filter((item) => item.id !== draftId)];
           writeStorage(DRAFTS_KEY, updated);
           setDrafts(updated);
@@ -466,7 +470,7 @@ export default function Ghostwriter() {
     if (!writing || !element) return;
     focusParagraph(element, caretOffset(element));
     quietParagraph([...refs.entries()].map(([index, paragraph]) => ({ element: paragraph, distance: activeParagraph - index })));
-  }, [activeParagraph, view]);
+  }, [activeParagraph, view, draftId]);
 
   // A forward merge updates the focused textarea without changing its index.
   // Restore the join position before paint, rather than one frame later.
@@ -498,7 +502,7 @@ export default function Ghostwriter() {
     const drawer = draftsRef.current;
     if (!drawer) return;
     const opener = draftsOpener.current;
-    const focusable = () => [...drawer.querySelectorAll<HTMLElement>("button, [href], input, textarea, [tabindex]:not([tabindex='-1'])")];
+    const focusable = () => [...drawer.querySelectorAll<HTMLElement>("button:not([disabled]), [href], input:not([hidden]), textarea, [tabindex]:not([tabindex='-1'])")];
     focusable()[0]?.focus();
     const onKeyDown = (event: globalThis.KeyboardEvent) => {
       if (event.key === "Escape") { event.preventDefault(); setShowDrafts(false); return; }
@@ -522,11 +526,57 @@ export default function Ghostwriter() {
     if (deletedDraftIds.current.has(draftId)) return true;
     if (!title.trim() && !manuscript.trim() && !Object.values(reflectionAnswers).some((answer) => answer?.trim())) return true;
     try {
-      const draft: Draft = { guideChecks, ghost, id: draftId, title: title || "Untitled manuscript", content: manuscript, topic: selectedTopic, notes: reflectionAnswers, updatedAt: new Date().toISOString() };
+      const draft: Draft = { guideChecks, ghost, id: draftId, title: title || "Untitled manuscript", content: manuscript, paragraphs: [...paragraphs], activeParagraph, topic: selectedTopic, notes: reflectionAnswers, updatedAt: new Date().toISOString() };
       const updated = [draft, ...drafts.filter((item) => item.id !== draftId)];
       writeStorage(DRAFTS_KEY, updated); setDrafts(updated);
       return true;
     } catch { setSaveStatus("error"); return false; }
+  }
+
+  function backUpDrafts() {
+    if (!preserveDraft()) { setBackupMessage("Could not save the current draft. Export its text before leaving."); return; }
+    const exportedAt = new Date().toISOString();
+    const allDrafts = readStorage<Draft[]>(DRAFTS_KEY, []);
+    const blob = new Blob([JSON.stringify({ version: 1, exportedAt, drafts: allDrafts }, null, 2)], { type: "application/json" });
+    const url = URL.createObjectURL(blob);
+    const anchor = document.createElement("a");
+    anchor.href = url;
+    anchor.download = `ghostwriter-drafts-${new Date().toLocaleDateString("en-CA")}.json`;
+    anchor.click();
+    window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+    setBackupMessage(`Backed up ${allDrafts.length} drafts. Keep this file somewhere safe.`);
+  }
+
+  const applyBackup = useRef<(incoming: Draft[]) => void>(() => {});
+  applyBackup.current = (incoming: Draft[]) => {
+      if (!preserveDraft()) throw new Error("Could not save the current draft. No backup was restored.");
+      const local = readStorage<Draft[]>(DRAFTS_KEY, []);
+      const result = mergeDrafts(local, incoming);
+      const importedActive = result.drafts.find(d => d.id === draftId);
+      const priorActive = local.find(d => d.id === draftId);
+      writeStorage(DRAFTS_KEY, result.drafts);
+      incoming.forEach(d => deletedDraftIds.current.delete(d.id));
+      setDrafts(result.drafts);
+      if (importedActive && (!priorActive || Date.parse(importedActive.updatedAt) > Date.parse(priorActive.updatedAt))) {
+        const restored = restoreParagraphs(importedActive);
+        savedSelection.current = null;
+        setTitle(importedActive.title); setParagraphs(restored.paragraphs); setActiveParagraph(restored.activeParagraph);
+        setSelectedTopic(importedActive.topic ?? null); setReflectionAnswers(importedActive.notes ?? {});
+        setGuideChecks(importedActive.guideChecks ?? []); setGhost(importedActive.ghost ?? initialGhost(Boolean(importedActive.topic)));
+        setPathways(null); setPathwayIndex(0); setReview("");
+      }
+      setBackupMessage(`Restored ${result.restored}, kept ${result.kept} newer or identical copies on this device. Newer backup copies replace older saved copies.`);
+  };
+
+  async function restoreBackup(file: File) {
+    setRestoringBackup(true);
+    setBackupMessage("");
+    try {
+      const incoming = parseBackup(await file.text());
+      applyBackup.current(incoming);
+    } catch (error) {
+      setBackupMessage(error instanceof Error ? error.message : "Backup could not be restored.");
+    } finally { setRestoringBackup(false); }
   }
 
   function chooseTopic(topic: Topic) {
@@ -686,12 +736,23 @@ export default function Ghostwriter() {
 
     {showDrafts ? <div className="draft-drawer" ref={draftsRef} role="dialog" aria-modal="true" aria-labelledby="drafts-heading">
       <div className="drawer-heading"><span id="drafts-heading">Recent drafts</span><button onClick={() => setShowDrafts(false)}>Close</button></div>
+      <div className="draft-backup-actions">
+        <button type="button" onClick={backUpDrafts} disabled={restoringBackup}>Back up all drafts</button>
+        <button type="button" onClick={() => backupInput.current?.click()} disabled={restoringBackup}>Restore from backup</button>
+        <input ref={backupInput} hidden type="file" accept=".json,application/json" onChange={event => {
+          const file = event.currentTarget.files?.[0]; event.currentTarget.value = "";
+          if (file) void restoreBackup(file);
+        }} />
+      </div>
+      <p>Backups include all drafts. Restore merges by ID; newer copies replace older ones. Equal dates keep this device’s copy.</p>
+      {backupMessage ? <p role="status">{backupMessage}</p> : null}
       {drafts.length ? drafts.map((draft) => <div className="draft-row" key={draft.id}>
         <button className="draft-open" type="button" onClick={() => {
           if (!preserveDraft()) return;
+          draft = readStorage<Draft[]>(DRAFTS_KEY, []).find(item => item.id === draft.id) ?? draft;
           savedSelection.current = null;
           setDraftId(draft.id); setSelectedTopic(draft.topic || null); setPathways(null); setReflectionAnswers(draft.notes || {}); setPathwayIndex(0); setReview("");
-          setGuideChecks(draft.guideChecks ?? []); setGhost(draft.ghost ?? initialGhost(Boolean(draft.topic))); setTitle(draft.title); setParagraphs(draft.content.split(/\n\s*\n/)); setActiveParagraph(0); setShowDrafts(false); setView("write");
+          setGuideChecks(draft.guideChecks ?? []); setGhost(draft.ghost ?? initialGhost(Boolean(draft.topic))); setTitle(draft.title); setParagraphs(restoreParagraphs(draft).paragraphs); setActiveParagraph(restoreParagraphs(draft).activeParagraph); setShowDrafts(false); setView("write");
         }} aria-label={`Open draft: ${draft.title}`}><strong>{draft.title}</strong><time dateTime={draft.updatedAt}>{new Date(draft.updatedAt).toLocaleDateString()}</time></button>
         <button className="draft-delete" type="button" aria-label={`Delete draft: ${draft.title}`} title={`Delete ${draft.title}`} onClick={() => deleteDraft(draft)}>
           <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3m3 0-1 13H7L6 7m4 4v5m4-5v5" /></svg>

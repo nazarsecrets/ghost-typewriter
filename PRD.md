@@ -600,9 +600,11 @@ The active session contains view, mode, tone, selected topic, pathways, pathway 
 #### FR-6.2 Recent drafts
 
 - Recent drafts are stored under `svr-ghostwriter-drafts`.
-- Up to 20 drafts are retained.
-- Draft records include a stable ID, title, timestamp, and manuscript content.
-- Selecting a draft restores its title and paragraphs into Write.
+- Drafts are unbounded; no draft is automatically dropped. If device storage fills, show the storage warning and offer export.
+- Draft records include a stable ID, title, timestamp, manuscript content, exact paragraph array, and last active paragraph. Older records fall back to splitting content on blank lines.
+- Selecting a draft restores its title, exact paragraphs (including Shift+Enter blank lines), and last active paragraph into Write.
+- **Back up all drafts** downloads `ghostwriter-drafts-YYYY-MM-DD.json` with `{ version: 1, exportedAt, drafts }`, including the latest current draft.
+- **Restore from backup** validates the complete file before merging by ID. Newer `updatedAt` wins; equal timestamps keep the local copy. Explain this policy before restore and report restored and kept counts. Invalid files change no drafts.
 - Each Recent drafts row has a right-edge Delete control that appears on hover or keyboard focus and stays visible on touch screens. Deletion requires confirmation; deleting the active draft resets the active session so autosave cannot recreate it.
 - Requesting a successful review creates a draft snapshot in the current implementation.
 - Requesting Review again must update or intentionally version the existing snapshot rather than silently creating indistinguishable duplicates.
@@ -1010,7 +1012,7 @@ The target V1 is accepted when:
 | Feed/API changes or rate limits | Refresh failures | Source adapters, health reporting, per-source failure isolation, cached manifest |
 | Semantic model download or inference fails | Clustering degrades | Deterministic fallback and previous valid manifest |
 | WebGPU/browser inconsistency | Poor client performance | Run enrichment in scheduled Node job instead of browser |
-| Local storage is cleared | Lost local-only work | Clear product disclosure; later optional file backup/export |
+| Local storage is cleared | Lost local-only work | Local-only disclosure; Back up all drafts and validated Restore from backup |
 | Static hosting cannot hold secrets | Review unavailable in production | Serverless proxy or explicit BYO-key decision |
 | AI critique rewrites the author's identity | Product loses purpose | Strong voice prompt, structured critique, manuscript remains authoritative |
 | Ghost becomes an always-on AI assistant | Writing is interrupted and authorship blurs | Dormant-by-default invocation; no inline completion or permanent panel |

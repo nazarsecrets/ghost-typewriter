@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "docs/critique-2026-12-13.html"
+        ],
+        "createdAt": "2026-12-13T21:26:01.458Z",
+        "reason": "agent triage: flagged lines are full-bleed dark .band sections whose text is inset by padding-inline max(5vw,16px) and clamp(28px,4vw,56px) block padding; not cramped"
+      }
+    ]
+  }
+}
