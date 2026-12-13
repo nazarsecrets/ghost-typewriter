@@ -1,3 +1,5 @@
+import { draftWithHistory, draftState, historyOf, recordHandoff, type DraftHistory, type PublishVia } from "./src/draftHistory";
+import { publishingContent, linkedInCount } from "./src/publishing";
 import { mergeDrafts, parseBackup, restoreParagraphs, retainDraftTimestamp, type Draft } from "./src/drafts";
 import { lazy, Suspense, useCallback, useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent } from "react";
 import { carriageReturn, guideOverstrike, recedeGuides, enterWritingMode, focusParagraph, paperImpulse, pathwayEnter, pathwayExit, quietParagraph, strikeOf } from "./src/motion";
@@ -13,7 +15,7 @@ const Ghost = lazy(() => import("./src/Ghost"));
 
 declare const __GHOST_CONFIGURED__: boolean;
 
-type View = "today" | "reflect" | "write" | "review";
+type View = "today" | "reflect" | "write" | "read";
 type Mode = "article" | "linkedin";
 type Tone = "reflective" | "editorial";
 type PathwayType = "Memory" | "Tension" | "Outcome" | "System" | "People";
@@ -22,6 +24,7 @@ type Pathway = { prompt: string; type: PathwayType };
 type Reflection = { angle: string; pathways: Pathway[] };
 
 type Session = {
+  history?: DraftHistory;
   guideChecks?: string[];
   ghost?: GhostState;
   draftId?: string;
@@ -245,8 +248,19 @@ function ParagraphEditor({ value, index, activeIndex, paragraphCount, soundOn, r
 }
 
 export default function Ghostwriter() {
-  const [initialSession] = useState(() => readStorage(SESSION_KEY, INITIAL_SESSION));
+  const [initialSession] = useState(() => {
+    const saved = readStorage<Session & { view: string }>(SESSION_KEY, INITIAL_SESSION);
+    return { ...saved, view: (saved.view as string) === "review" ? "read" as const : saved.view };
+  });
   const restored = useRef(initialSession);
+  const histories = useRef(new Map<string, DraftHistory>());
+  const writingSession = useRef(crypto.randomUUID());
+  const [historyVersion, setHistoryVersion] = useState(0);
+  const initialHistory = useRef(false);
+  if (!initialHistory.current) {
+    if (initialSession.draftId) histories.current.set(initialSession.draftId, initialSession.history ?? historyOf(readStorage<Draft[]>(DRAFTS_KEY, []).find(d => d.id === initialSession.draftId)));
+    initialHistory.current = true;
+  }
   const [draftId, setDraftId] = useState(() => initialSession.draftId || crypto.randomUUID());
   const [guideChecks, setGuideChecks] = useState<string[]>(() => initialSession.guideChecks ?? []);
   const [ghost, setGhost] = useState(() => initialSession.ghost ?? initialGhost(Boolean(initialSession.selectedTopic)));
@@ -399,7 +413,7 @@ export default function Ghostwriter() {
   }, [loadTopics, view]);
 
   useEffect(() => {
-    const session: Session = { guideChecks, ghost, draftId, view, mode, tone, selectedTopic, pathways, pathwayIndex, reflectionAnswers, title, paragraphs, activeParagraph, review };
+    const session: Session = { history: histories.current.get(draftId), guideChecks, ghost, draftId, view, mode, tone, selectedTopic, pathways, pathwayIndex, reflectionAnswers, title, paragraphs, activeParagraph, review };
     const serialized = JSON.stringify(session);
     if (serialized === lastSavedSession.current) return;
     setSaveStatus("unsaved");
@@ -409,12 +423,14 @@ export default function Ghostwriter() {
       try {
         const timestamp = new Date().toISOString();
         if (title.trim() || manuscript.trim() || Object.values(reflectionAnswers).some((answer) => answer?.trim()) || readStorage<Draft[]>(DRAFTS_KEY, []).some((draft) => draft.id === draftId)) {
-          const draft = retainDraftTimestamp({ guideChecks, ghost, id: draftId, title: title || "Untitled manuscript", content: manuscript, paragraphs: [...paragraphs], activeParagraph, topic: selectedTopic, notes: reflectionAnswers, updatedAt: new Date().toISOString() }, readStorage<Draft[]>(DRAFTS_KEY, []).find(d => d.id === draftId));
+          const previous = readStorage<Draft[]>(DRAFTS_KEY, []).find(d => d.id === draftId);
+          const draft = currentDraft(previous);
+          histories.current.set(draftId, historyOf(draft));
           const updated = [draft, ...readStorage<Draft[]>(DRAFTS_KEY, []).filter((item) => item.id !== draftId)];
           writeStorage(DRAFTS_KEY, updated);
           setDrafts(updated);
         }
-        writeStorage(SESSION_KEY, { ...session, savedAt: timestamp });
+        writeStorage(SESSION_KEY, { ...session, history: histories.current.get(draftId), savedAt: timestamp });
         setSavedAt(timestamp);
         lastSavedSession.current = serialized;
         setSaveStatus("saved");
@@ -437,7 +453,7 @@ export default function Ghostwriter() {
       document.removeEventListener("visibilitychange", flush);
       window.removeEventListener("pagehide", persist);
     };
-  }, [guideChecks, ghost, draftId, view, mode, tone, selectedTopic, pathways, pathwayIndex, reflectionAnswers, title, paragraphs, activeParagraph, review, manuscript]);
+  }, [guideChecks, ghost, draftId, view, mode, tone, selectedTopic, pathways, pathwayIndex, reflectionAnswers, title, paragraphs, activeParagraph, review, manuscript, historyVersion]);
 
   useLayoutEffect(() => {
     const previous = lastPageView.current;
@@ -449,7 +465,7 @@ export default function Ghostwriter() {
     }
     if (view === "today" && previous !== null) todayHeadingRef.current?.focus({ preventScroll: true });
     if (view === "reflect") reflectHeadingRef.current?.focus({ preventScroll: true });
-    if (view === "review") reviewHeadingRef.current?.focus({ preventScroll: true });
+    if (view === "read") reviewHeadingRef.current?.focus({ preventScroll: true });
   }, [view]);
 
   // The caret follows the active paragraph in either view; the writing position
@@ -536,15 +552,44 @@ export default function Ghostwriter() {
     return () => cancelAnimationFrame(frame);
   }, [showDrafts, activeParagraph, draftId]);
 
+  function currentDraft(previous?: Draft): Draft {
+    const now = new Date().toISOString();
+    const draft: Draft = {
+      guideChecks, ghost, id: draftId, title: title || "Untitled manuscript",
+      content: manuscript, paragraphs: [...paragraphs], activeParagraph,
+      topic: selectedTopic, notes: reflectionAnswers, updatedAt: now,
+    };
+    return retainDraftTimestamp(draftWithHistory(draft, previous,
+      histories.current.get(draftId), now, writingSession.current), previous);
+  }
+
   function preserveDraft() {
     if (deletedDraftIds.current.has(draftId)) return true;
     if (!title.trim() && !manuscript.trim() && !Object.values(reflectionAnswers).some((answer) => answer?.trim())) return true;
     try {
-      const draft = retainDraftTimestamp({ guideChecks, ghost, id: draftId, title: title || "Untitled manuscript", content: manuscript, paragraphs: [...paragraphs], activeParagraph, topic: selectedTopic, notes: reflectionAnswers, updatedAt: new Date().toISOString() }, readStorage<Draft[]>(DRAFTS_KEY, []).find(d => d.id === draftId));
-      const updated = [draft, ...drafts.filter((item) => item.id !== draftId)];
+      const previous = readStorage<Draft[]>(DRAFTS_KEY, []).find(d => d.id === draftId);
+      const draft = currentDraft(previous);
+      histories.current.set(draftId, historyOf(draft));
+      const updated = [draft, ...readStorage<Draft[]>(DRAFTS_KEY, []).filter((item) => item.id !== draftId)];
       writeStorage(DRAFTS_KEY, updated); setDrafts(updated);
       return true;
     } catch { setSaveStatus("error"); return false; }
+  }
+
+  function recordHistory(id: string, change: (history: DraftHistory) => DraftHistory) {
+    try {
+      const local = readStorage<Draft[]>(DRAFTS_KEY, []);
+      const prior = local.find(d => d.id === id);
+      if (!prior || deletedDraftIds.current.has(id)) return;
+      const history = change(historyOf(prior));
+      const updated = local.map(d => d.id === id ? { ...d, ...history, updatedAt: new Date().toISOString() } : d);
+      writeStorage(DRAFTS_KEY, updated);
+      histories.current.set(id, history); setDrafts(updated); setHistoryVersion(v => v + 1);
+    } catch { setSaveStatus("error"); }
+  }
+
+  function recordExport(id: string, via: PublishVia) {
+    recordHistory(id, history => recordHandoff(history, via, new Date().toISOString()));
   }
 
   function backUpDrafts() {
@@ -570,6 +615,7 @@ export default function Ghostwriter() {
       const priorActive = local.find(d => d.id === draftId);
       writeStorage(DRAFTS_KEY, result.drafts);
       incoming.forEach(d => deletedDraftIds.current.delete(d.id));
+      result.drafts.forEach(d => histories.current.set(d.id, historyOf(d)));
       setDrafts(result.drafts);
       if (importedActive && (!priorActive || Date.parse(importedActive.updatedAt) > Date.parse(priorActive.updatedAt))) {
         const restored = restoreParagraphs(importedActive);
@@ -596,7 +642,8 @@ export default function Ghostwriter() {
   function chooseTopic(topic: Topic) {
     if (!preserveDraft()) return;
     savedSelection.current = null;
-    setGuideChecks([]); setGhost(initialGhost(true)); setDraftId(crypto.randomUUID()); setSelectedTopic(topic); setTitle(topic.title);
+    const id = crypto.randomUUID(); histories.current.set(id, { createdAt: new Date().toISOString(), ghostReadings: 0 });
+    setGuideChecks([]); setGhost(initialGhost(true)); setDraftId(id); setSelectedTopic(topic); setTitle(topic.title);
     setParagraphs([""]); setActiveParagraph(0); setPathwayIndex(0);
     setReflectionAnswers({}); setReview(""); setPathways(fallbackReflection(topic)); setView("reflect");
     requestAnimationFrame(() => pathwayEnter(reflectionRef.current));
@@ -616,6 +663,10 @@ export default function Ghostwriter() {
 
   function updateParagraph(index: number, value: string) {
     stopWritingScroll();
+    const history = histories.current.get(draftId);
+    if (value.trim() && !manuscript.trim() && history?.createdAt && !history.firstWordAt) {
+      histories.current.set(draftId, { ...history, firstWordAt: new Date().toISOString() });
+    }
     // The text model is authoritative: commit first, then let the surface react.
     setParagraphs((current) => current.map((paragraph, paragraphIndex) => paragraphIndex === index ? value : paragraph));
   }
@@ -656,13 +707,14 @@ export default function Ghostwriter() {
     const parts = [extension === "md" ? `# ${heading}` : heading, manuscript];
     if (notes.length) {
       parts.push(extension === "md"
-        ? `## Reflection notes\n\n${notes.map(([label, answer]) => `### ${label}\n\n${answer}`).join("\n\n")}`
-        : `Reflection notes\n\n${notes.map(([label, answer]) => `${label}\n${answer}`).join("\n\n")}`);
+        ? `## Guide notes\n\n${notes.map(([label, answer]) => `### ${label}\n\n${answer}`).join("\n\n")}`
+        : `Guide notes\n\n${notes.map(([label, answer]) => `${label}\n${answer}`).join("\n\n")}`);
     }
     return parts.filter(Boolean).join("\n\n");
   }
 
   function download(extension: "txt" | "md") {
+    preserveDraft();
     const heading = title || "Untitled manuscript";
     const content = exportContent(extension);
     const blob = new Blob([content], { type: "text/plain;charset=utf-8" });
@@ -670,20 +722,41 @@ export default function Ghostwriter() {
     anchor.href = URL.createObjectURL(blob);
     anchor.download = `${heading.replace(/[^a-z0-9]+/gi, "-").replace(/^-|-$/g, "").toLowerCase() || "manuscript"}.${extension}`;
     anchor.click(); URL.revokeObjectURL(anchor.href);
+    recordExport(draftId, "file");
   }
 
   async function copyMarkdown() {
+    preserveDraft();
+    const id = draftId;
     try {
       await navigator.clipboard.writeText(exportContent("md"));
+      recordExport(id, "clipboard");
       setCopyMessage("Markdown copied");
       setExportOpen(false);
     } catch { setCopyMessage("Could not copy Markdown. Check clipboard access."); }
   }
 
+  function readThrough() {
+    if (!preserveDraft()) return;
+    recordHistory(draftId, history => ({ ...history, readThroughAt: history.readThroughAt ?? new Date().toISOString() }));
+    setExportOpen(false); setCopyMessage(null); setView("read");
+  }
+
+  async function copyFor(platform: "medium" | "linkedin") {
+    preserveDraft();
+    const id = draftId;
+    try {
+      await navigator.clipboard.writeText(publishingContent(title, paragraphs, platform));
+      recordExport(id, platform);
+      setCopyMessage(platform === "medium" ? "Markdown copied for Medium. Paste it into your story and check formatting." : "Plain text copied for LinkedIn.");
+    } catch { setCopyMessage("Could not copy. Check clipboard access or download a file."); }
+  }
+
   function startBlank() {
     if (!preserveDraft()) return;
     savedSelection.current = null;
-    setGuideChecks([]); setGhost(initialGhost(false)); setDraftId(crypto.randomUUID()); setPathways(null); setReflectionAnswers({}); setPathwayIndex(0); setReview("");
+    const id = crypto.randomUUID(); histories.current.set(id, { createdAt: new Date().toISOString(), ghostReadings: 0 });
+    setGuideChecks([]); setGhost(initialGhost(false)); setDraftId(id); setPathways(null); setReflectionAnswers({}); setPathwayIndex(0); setReview("");
     setSelectedTopic(null); setTitle(""); setParagraphs([""]); setActiveParagraph(0); setView("write");
     requestAnimationFrame(() => enterWritingMode(writingRef.current));
   }
@@ -722,18 +795,6 @@ export default function Ghostwriter() {
   const saveTimeLabel = savedAt ? `Saved on this device at ${new Date(savedAt).toLocaleTimeString()}` : "Saved on this device";
   const soundControl = <button className="sound-toggle" type="button" aria-pressed={soundOn} disabled={soundPending} onClick={() => void toggleSound()}>{soundOn ? "Sound on" : "Sound off"}</button>;
 
-  const utility = <div className="utility-bar" aria-label="Writing settings">
-    <div className="segmented">
-      <button className={mode === "article" ? "selected" : ""} onClick={() => setMode("article")}>Article</button>
-      <button className={mode === "linkedin" ? "selected" : ""} onClick={() => setMode("linkedin")}>LinkedIn</button>
-    </div>
-    <div className="segmented">
-      <button className={tone === "reflective" ? "selected" : ""} onClick={() => setTone("reflective")}>Reflective</button>
-      <button className={tone === "editorial" ? "selected" : ""} onClick={() => setTone("editorial")}>Editorial</button>
-    </div>
-    <span className={`save-state ${saveStatus}`} title={saveTimeLabel}>{saveLabel}</span>
-  </div>;
-
   return <div className={`app view-${view}`} data-theme="typewriter">
     <a className="skip-link" href="#main-content">Skip to main content</a>
     <header className="app-header">
@@ -766,9 +827,10 @@ export default function Ghostwriter() {
           openingDraft.current = true;
           draft = readStorage<Draft[]>(DRAFTS_KEY, []).find(item => item.id === draft.id) ?? draft;
           savedSelection.current = null;
+          histories.current.set(draft.id, historyOf(draft));
           setDraftId(draft.id); setSelectedTopic(draft.topic || null); setPathways(null); setReflectionAnswers(draft.notes || {}); setPathwayIndex(0); setReview("");
           setGuideChecks(draft.guideChecks ?? []); setGhost(draft.ghost ?? initialGhost(Boolean(draft.topic))); setTitle(draft.title); setParagraphs(restoreParagraphs(draft).paragraphs); setActiveParagraph(restoreParagraphs(draft).activeParagraph); setShowDrafts(false); setView("write");
-        }} aria-label={`Open draft: ${draft.title}`}><strong>{draft.title}</strong><time dateTime={draft.updatedAt}>{new Date(draft.updatedAt).toLocaleDateString()}</time></button>
+        }} aria-label={`Open draft: ${draft.title}`}><strong>{draft.title}</strong><small>{draftState(draft)}</small><time dateTime={draft.updatedAt}>{new Date(draft.updatedAt).toLocaleDateString()}</time></button>
         <button className="draft-delete" type="button" aria-label={`Delete draft: ${draft.title}`} title={`Delete ${draft.title}`} onClick={() => deleteDraft(draft)}>
           <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3m3 0-1 13H7L6 7m4 4v5m4-5v5" /></svg>
         </button>
@@ -837,7 +899,7 @@ export default function Ghostwriter() {
           </ul>}
         </div> : null}
         {Object.values(reflectionAnswers).some((answer) => answer?.trim()) ? <details className="writing-context">
-          <summary>Your earlier reflection notes</summary>
+          <summary>Your earlier guide notes</summary>
           {Object.entries(reflectionAnswers).map(([label, answer]) => answer?.trim() ? <div key={label}><strong>{label}</strong><p>{answer}</p></div> : null)}
           <button className="text-action" onClick={() => {
             const notes = Object.values(reflectionAnswers).filter((answer): answer is string => Boolean(answer?.trim()));
@@ -854,16 +916,18 @@ export default function Ghostwriter() {
         <span className="document-status" title={saveTimeLabel}>{saveLabel}</span>
         <div>
           <span>{wordCount} {wordCount === 1 ? "word" : "words"}</span>
-          {selectedTopic ? <button onClick={() => void openReflection()}>Writing guides</button> : null}
+          {selectedTopic ? <button onClick={() => void openReflection()}>Guides</button> : null}
 
           <div className="export-control" ref={exportRef}>
             <button className="export-trigger" type="button" aria-haspopup="true" aria-expanded={exportOpen} aria-controls={exportOpen ? "export-options" : undefined} onClick={() => { setCopyMessage(null); setExportOpen((open) => !open); }}>Export ▾</button>
             {exportOpen ? <div className="export-popover" id="export-options" aria-label="Export options">
               <button type="button" onClick={() => { download("md"); setExportOpen(false); }}>Download Markdown</button>
               <button type="button" onClick={() => void copyMarkdown()}>Copy Markdown</button>
+              <button type="button" onClick={readThrough}>Read through and publish →</button>
             </div> : null}
             {copyMessage ? <span className="export-feedback" role="status">{copyMessage}</span> : null}
           </div>
+          <button onClick={readThrough}>Read through</button>
           <button onClick={startBlank}>New draft</button>
         </div>
       </div>
@@ -873,23 +937,31 @@ export default function Ghostwriter() {
         <input name="title" autoComplete="off" className="manuscript-title" value={title} onChange={(event) => setTitle(event.target.value)} onKeyDown={(event) => { if (event.key === "Enter") { event.preventDefault(); paragraphRefs.current.get(0)?.focus(); } }} placeholder="Untitled" aria-label="Manuscript title" />
         <time className="manuscript-date" dateTime={savedAt ?? undefined}>{manuscriptDateLabel}</time>
         {selectedTopic ? <details className="writing-context"><summary>Writing from · {editorialLens(selectedTopic)}</summary><p>{topicPrompt(selectedTopic)}</p><TopicProvenance topic={selectedTopic} /></details> : null}
-        {Object.values(reflectionAnswers).some((answer) => answer?.trim()) ? <details className="writing-context"><summary>Your reflection notes</summary>{Object.entries(reflectionAnswers).map(([label, answer]) => answer?.trim() ? <div key={label}><strong>{label}</strong><p>{answer}</p></div> : null)}</details> : null}
+        {Object.values(reflectionAnswers).some((answer) => answer?.trim()) ? <details className="writing-context"><summary>Your guide notes</summary>{Object.entries(reflectionAnswers).map(([label, answer]) => answer?.trim() ? <div key={label}><strong>{label}</strong><p>{answer}</p></div> : null)}</details> : null}
         <div className="paragraphs" role="group" aria-label="Manuscript">{paragraphs.map((paragraph, index) => <ParagraphEditor key={index} value={paragraph} index={index} activeIndex={activeParagraph} paragraphCount={paragraphs.length} soundOn={soundOn} register={registerParagraph} onActivate={setActiveParagraph} onChange={updateParagraph} onEnter={addParagraph} onMergeBackward={mergeBackward} onMergeForward={mergeForward} onMoveCaret={moveCaret} onSelection={rememberSelection} />)}</div>
       </section>
     </main>
-      <Suspense fallback={null}><Ghost key={draftId} drafts={drafts} draftId={draftId} state={ghost} onChange={setGhost} title={title} paragraphs={paragraphs} guides={guides} prompted={Boolean(selectedTopic)} mode={mode} tone={tone} onMode={setMode} onTone={setTone} configured={__GHOST_CONFIGURED__} request={requestGhost} /></Suspense>
+      <Suspense fallback={null}><Ghost key={draftId} drafts={drafts} draftId={draftId} state={ghost} onChange={setGhost} onReading={() => { if (preserveDraft()) recordHistory(draftId, history => ({ ...history, ghostReadings: (history.ghostReadings ?? 0) + 1 })); }} title={title} paragraphs={paragraphs} guides={guides} prompted={Boolean(selectedTopic)} mode={mode} tone={tone} onMode={setMode} onTone={setTone} configured={__GHOST_CONFIGURED__} request={requestGhost} /></Suspense>
     </> : null}
 
-    {view === "review" ? <main className="review-shell" id="main-content" tabIndex={-1}>
-      <div className="review-toolbar">{utility}<button className="primary-action" onClick={() => setView("write")}>Return to manuscript</button></div>
-      <div className="review-columns">
-        <article className="review-manuscript"><p className="eyebrow">Manuscript · {wordCount} words</p><h1 ref={reviewHeadingRef} tabIndex={-1}>{title || "Untitled manuscript"}</h1>{paragraphs.map((paragraph, index) => <p key={index}>{paragraph}</p>)}</article>
-        <aside className="editorial-notes">
-          <div className="notes-heading"><span>Ghostwriter review</span><button onClick={() => setView("write")}>Open Ghost in manuscript</button></div>
-          <div className="review-copy">{review}</div>
-          {review ? <div className="export-actions"><button onClick={() => download("md")}>Download Markdown</button><button onClick={() => download("txt")}>Download text</button><button onClick={() => void copyMarkdown()}>Copy Markdown</button><button onClick={() => window.open("https://medium.com/new-story", "_blank", "noopener,noreferrer")}>Open Medium</button>{copyMessage ? <span role="status">{copyMessage}</span> : null}</div> : null}
-        </aside>
-      </div>
+    {view === "read" ? <main className="read-shell" id="main-content" tabIndex={-1}>
+      <div className="read-toolbar"><span>Read through</span><button onClick={() => setView("write")}>Return to manuscript</button></div>
+      <article className="read-manuscript" aria-label="Read through manuscript">
+        <p className="eyebrow">Manuscript · {wordCount} {wordCount === 1 ? "word" : "words"}</p>
+        <h1 ref={reviewHeadingRef} tabIndex={-1}>{title || "Untitled manuscript"}</h1>
+        {paragraphs.map((paragraph, index) => <p className="read-paragraph" key={index}>{paragraph || "\u00a0"}</p>)}
+        {review ? <details className="earlier-review"><summary>Earlier review</summary><div>{review}</div></details> : null}
+        <section className="publish-group" aria-labelledby="publish-heading">
+          <h2 id="publish-heading">Publish</h2>
+          <p>Copy your manuscript, then finish publishing on your chosen platform.</p>
+          <div className="publish-actions"><button onClick={() => void copyFor("medium")}>Copy for Medium</button><a href="https://medium.com/new-story" target="_blank" rel="noopener noreferrer">Open Medium <span className="visually-hidden">(opens in a new tab)</span>↗</a></div>
+          <p className="publish-caption">Copies Markdown. Check the formatting after pasting into Medium.</p>
+          <div className="publish-actions"><button onClick={() => void copyFor("linkedin")}>Copy for LinkedIn</button></div>
+          <p className="publish-caption">{linkedInCount(publishingContent(title, paragraphs, "linkedin"))}. Plain text; paragraph breaks included.</p>
+          <div className="publish-actions"><button onClick={() => download("md")}>Download Markdown</button><button onClick={() => download("txt")}>Download text</button></div>
+          {copyMessage ? <p role="status">{copyMessage}</p> : null}
+        </section>
+      </article>
     </main> : null}
   </div>;
 }

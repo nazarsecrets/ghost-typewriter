@@ -1,3 +1,4 @@
+import { whyNow } from "./sourceEvidence.ts";
 // Deterministic source -> signal -> provocation layer.
 // Sources establish that a subject is current; human-authored frames turn that
 // signal into an original question. No hosted model or copied source prose.
@@ -193,7 +194,7 @@ function overlapsSource(prompt: string, cluster: Cluster): boolean {
   return cluster.items.some((item) => jaccard(normalizedPrompt, normalizeTitle(item.title)) >= 0.55);
 }
 
-export function editorialize(cluster: Cluster, forcedTheme?: string): {
+export function editorialize(cluster: Cluster, forcedTheme?: string, now = Date.now()): {
   title: string;
   provocation: string;
   whyNow: string;
@@ -205,13 +206,12 @@ export function editorialize(cluster: Cluster, forcedTheme?: string): {
   const candidates = theme?.provocations ?? fallback.provocations;
   const selected = candidates[pickIndex(cluster.id, candidates.length)];
   const provocation = overlapsSource(selected, cluster) ? fallback.provocations[0] : selected;
-  const sourceSignal = cluster.items.length > 1 ? "Several recent sources are" : "A recent source is";
   const title = theme?.title ?? fallback.title;
 
   return {
     title,
     provocation,
-    whyNow: `${sourceSignal} raising questions about ${title.toLowerCase()} across product and design work.`,
+    whyNow: whyNow(cluster.items, now),
     lens: theme?.lens ?? LENS_BY_TAG[cluster.tag],
     match,
   };

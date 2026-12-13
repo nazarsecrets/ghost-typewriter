@@ -1,3 +1,4 @@
+import { independentPublishers, engagementSignal } from "./sourceEvidence.ts";
 // Ranking (FR-2.5) and deterministic category assignment (FR-1.2).
 // Every number here is inspectable; categories carry a human-readable reason.
 
@@ -21,7 +22,7 @@ export function rank(clusters: Cluster[], now = Date.now(), seenIds: Set<string>
 
   for (const c of clusters) {
     const recency = clamp01(1 - daysAgo(c.publishedAt, now) / WINDOW_DAYS);
-    const sourceDiversity = clamp01(new Set(c.items.map((i) => i.source)).size / 3);
+    const sourceDiversity = clamp01(independentPublishers(c.items) / 3);
     const novelty = seenIds.has(c.id) ? 0 : 1;
     c.score =
       WEIGHTS.relevance * c.relevanceScore +
@@ -37,19 +38,15 @@ export function rank(clusters: Cluster[], now = Date.now(), seenIds: Set<string>
 // Deterministic category rule, in priority order. Returns category + reason.
 function categorize(c: Cluster, now: number): { category: Category; reason: string } {
   const age = Math.round(daysAgo(c.publishedAt, now));
-  const sources = new Set(c.items.map((i) => i.source)).size;
+  const sources = independentPublishers(c.items);
 
-  // Trending: recent, and corroborated by multiple sources or surfaced by a
-  // ranked community feed. DEV's `top` endpoint already ranks material within
-  // the requested period, which is a useful momentum signal for a niche desk.
-  const rankedCommunitySignal = c.items.some((item) => item.source.startsWith("devto-"));
-  if (age <= CATEGORY_DAYS.trending && (sources >= 2 || rankedCommunitySignal)) {
-    return {
-      category: "Trending",
-      reason: sources >= 2
-        ? `Covered by ${sources} sources within ${age} days`
-        : `Ranked in a design community feed within ${age} days`,
-    };
+  // Trending needs corroboration from distinct publisher hosts, or a measured
+  // community response. Merely appearing in a ranked feed is insufficient.
+  const engagement = engagementSignal(c.items);
+  if (age <= CATEGORY_DAYS.trending && (sources >= 2 || engagement)) {
+    return { category: "Trending", reason: sources >= 2
+      ? `Covered by ${sources} independent publisher hosts within ${age} days`
+      : `${engagement}; published ${age} days ago` };
   }
   // Latest: very recent single-source coverage.
   if (age <= CATEGORY_DAYS.latest) {

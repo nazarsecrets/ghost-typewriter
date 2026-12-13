@@ -2,7 +2,7 @@
 
 An intentional writing environment with an optional AI collaborator for turning current UX ideas into grounded, reflective articles.
 
-The product loop is: **Discover → Choose → Write → Reflect → Ghost → Refine → Draft**.
+The product loop is: **Discover → Choose → Guides or blank page → Write → Read through → Publish**.
 
 World supplies things worth noticing. You remain the author. Ghost questions and refines only when invited.
 
@@ -12,9 +12,12 @@ Open [Ghostwriter](https://nazarsecrets.github.io/ghost-typewriter/). Writing ne
 
 1. Choose an idea from Today, or select **Start with a blank page →** if you already know what to write.
 2. With a topic, write directly beneath its prompt. **Memory, Tension, Outcome, System, and People are angles, not steps**—use any, in any order. You can leave the others alone. The empty first paragraph carries the topic's Memory cue to help you begin; typing replaces the placeholder.
-3. Select **Focus on manuscript →** when you want more space. This is the same manuscript, so your writing carries across. Use **Writing guides** to return to the topic's angles.
-4. When you return to the guided view with words already in your draft, the angles fold to their labels. Select a label to reveal its guide, **Show all angles** to expand them, or **Fold to labels** to put them away. Mark any angle you have explored using its checkbox; its overstrike is optional, reversible, and saved with that draft. Guides fade to a quieter level once the draft has words, without moving the manuscript. Hover over them or focus a control to read them at full strength.
-5. Drafts save in this browser on this device. Check the save status, reopen work through **Drafts**, and use **Export ▾** to copy Markdown or download a copy you can keep elsewhere.
+3. Select **Focus on manuscript →** when you want more space. This is the same manuscript, so your writing carries across. Use **Guides** to return to the topic's angles.
+4. When you return to the Guides view with words already in your draft, the angles fold to their labels. Select a label to reveal its guide, **Show all angles** to expand them, or **Fold to labels** to put them away. Mark any angle you have explored using its checkbox; its overstrike is optional, reversible, and saved with that draft. Guides fade to a quieter level once the draft has words, without moving the manuscript. Hover over them or focus a control to read them at full strength.
+5. **Read through** opens a calm reading view with **Copy for Medium**, **Open Medium**, **Copy for LinkedIn**, **Download Markdown** and **Download text**. LinkedIn copy is plain text with a factual 3,000-character line; over-limit drafts can still be copied. Medium copy is Markdown: check formatting after pasting. These actions hand off your words; publishing happens on the external platform.
+6. Drafts save in this browser on this device. Check the save status, reopen work through **Drafts**, and use **Export ▾** to copy Markdown or download a copy you can keep elsewhere.
+
+**Drafts** also offers **Back up all drafts** and **Restore from backup**. Keep a backup elsewhere; storage is local to this browser.
 
 Sound is optional and starts off. Use **Sound on/off** in the header to choose what feels comfortable.
 
@@ -55,3 +58,30 @@ npm run build
 See [IMPLEMENTATION_PLAN.md](./IMPLEMENTATION_PLAN.md) for the interaction model, design system, and hosting details.
 
 See [PRD.md](./PRD.md) for the complete product requirements, inspiration-intelligence logic, acceptance criteria, risks, and release plan.
+
+
+## Private outcome ledger
+
+New drafts retain creation and first-word dates, successful copy/download
+handoffs, successful Ghost reading counts, and later-session prose edits.
+Each drawer row describes that draft in words. No analytics leaves the device.
+A handoff is not confirmation that a piece was published.
+
+Download **Back up all drafts**, then run:
+
+```sh
+npm run ledger -- path/to/ghostwriter-drafts-YYYY-MM-DD.json
+```
+
+The command prints distinct manuscripts handed off per Monday-start UTC week,
+topic versus blank-page entry, median entry-to-first-word time, and the share
+continued after a new app load. Earlier drafts' missing history stays unknown;
+deleted drafts and Today visits cannot be recovered from the backup. Use two
+weeks of real writing before judging outcomes.
+
+Desk selection never repeats a question within one desk. A category may have
+fewer than two ideas when distinct questions or supporting evidence run out.
+Why now names source feeds and counts with recency relative to the edition.
+Trending requires at least two original publisher hosts, or measured community
+engagement: 50 HN points plus comments or 10 DEV reactions plus comments.
+Different tags from one publisher do not count as independent sources.

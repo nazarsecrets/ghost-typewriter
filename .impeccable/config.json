@@ -11,6 +11,15 @@
         ],
         "createdAt": "2026-12-13T21:26:01.458Z",
         "reason": "agent triage: flagged lines are full-bleed dark .band sections whose text is inset by padding-inline max(5vw,16px) and clamp(28px,4vw,56px) block padding; not cramped"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "docs/research-award-writing-tools-2026-12-13.html"
+        ],
+        "createdAt": "2026-12-13T21:59:25.771Z",
+        "reason": "agent triage: flagged lines are full-bleed dark .band sections inset by padding-inline max(5vw,16px) and clamp(28px,4vw,56px) block padding; same pattern as the critique page"
       }
     ]
   }

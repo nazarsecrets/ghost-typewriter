@@ -94,3 +94,14 @@ The distinctive element is the fixed writing line: a subtle margin marker and vi
 3. Run `npm run dev`.
 
 Topic discovery and writing work without an API key. When configured, the key is injected only by the local Vite proxy; it is never referenced in browser code.
+
+
+## Publishing and private evidence — December 13, 2026
+
+The shipped sequence now reaches Write → Read through → Publish. Pre-writing
+reference prompts are called Guides. Read through is a no-AI, full-ink reading
+surface; copies for Medium/LinkedIn and Markdown/text downloads live together.
+Draft history is local, additive and included in validated backups. The ledger
+command reports handoffs and later-session writing; it does not infer external
+publication or historical events for legacy drafts. Desk questions are unique
+within a selection; currency and Trending claims use inspectable source facts.

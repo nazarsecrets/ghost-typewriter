@@ -178,7 +178,7 @@ Guided Memory, Tension, Outcome, System, and People pathways remain an optional 
 | Today | Provider-independent topic pool | Static source-backed manifest integrated with an honest Evergreen fallback; no Claude topic request |
 | Topic categories | 2 Latest, 2 Trending, 2 Under the Radar | Implemented when the manifest can fill all three categories |
 | Local topic desk | Honest evergreen fallback and optional inspiration mode | Integrated fallback with stable rotation and explicit no-live-source labeling |
-| Reflect | Guided writing with a manuscript bypass | Compact prompts, larger response area, free question navigation, explicit note transfer |
+| Guides | Guided writing with a manuscript bypass | Compact prompts, larger response area, free question navigation, explicit note transfer |
 | Write | Paragraph-based immersive manuscript | Implemented |
 | Fixed writing position | Live line held near 30% viewport height | Implemented with Anime.js |
 | Review | Intentionally invoked Ghost annotations beside untouched manuscript | Separate review surface implemented; visible button, unstructured response, Claude-dependent |
@@ -190,7 +190,7 @@ Guided Memory, Tension, Outcome, System, and People pathways remain an optional 
 
 ### POC findings and product implications
 
-The working interface validates its individual Today, Reflect, Write, and Review surfaces. The focused paper POC and product doctrine refine their target order to Discover → Choose → Write, with Guided Reflect optional and post-writing Ghost intentionally invoked.
+The working interface validates its individual Today, Guides, Write, and Read through surfaces. The focused paper POC and product doctrine refine their target order to Discover → Choose → Write, with Guides optional and post-writing Ghost intentionally invoked.
 
 #### Validated by the working interface
 
@@ -275,7 +275,7 @@ The primary clickable copy is the provocation, never a source headline. Source t
 **Trending** topics:
 
 - Contain material published within the last 21 days.
-- Appear across multiple independent sources, show increasing engagement, or are marked fresh/rising by a source.
+- Have at least two distinct original publisher hosts, or measured engagement of at least 50 HN points/comments or 10 DEV reactions/comments. Feed rank alone does not qualify.
 - Are ranked by momentum, source diversity, relevance, and recency.
 
 **Under the Radar** topics:
@@ -387,13 +387,13 @@ The curated desk is an offline fallback and may also become a deliberate inspira
 - Generated “since” labels are not displayed for curated content.
 - Updating the pool is a lightweight editorial task and does not require rebuilding product logic.
 
-### FR-3: Reflect
+### FR-3: Guides
 
 Guided reflection is optional. The default POC path is Choose → Write; the author may invoke guided reflection before writing when a topic feels interesting but still abstract.
 
 #### FR-3.1 Writing angles
 
-Memory, Tension, Outcome, System, and People are optional, topic-specific reference guides above one continuous manuscript. They may be used in any order. The topic's editorial lens belongs in the Reflect toolbar, outside the manuscript column. The first empty paragraph uses the Memory guide as a placeholder.
+Memory, Tension, Outcome, System, and People are optional, topic-specific reference guides above one continuous manuscript. They may be used in any order. The topic's editorial lens belongs in the Guides toolbar, outside the manuscript column. The first empty paragraph uses the Memory guide as a placeholder.
 
 #### FR-3.2 Guide behavior
 
@@ -409,7 +409,7 @@ Memory, Tension, Outcome, System, and People are optional, topic-specific refere
 - Prompts should ask for concrete memories, assumptions, decisions, people, systems, and outcomes.
 - Prompts must not write article prose for the user.
 - Hosted AI may personalize prompts to the selected topic.
-- Five deterministic fallback prompts ensure Reflect remains usable without AI.
+- Five deterministic fallback prompts ensure Guides remains usable without AI.
 - A future provider adapter should allow hosted Claude, another provider, or a local open model without changing the view logic.
 
 ### FR-4: Immersive manuscript
@@ -495,7 +495,7 @@ wired into the application.
 - Reflection → manuscript: the plume travels from the chosen question down to the first writing baseline, the nib drawing one thin curved stroke that connects the two; the stroke fades shortly after, the quill rotates into its writing angle, and focus follows. Thought, then ink, then writing.
 - Entering a writing session: the inkwell appears in the left margin, the plume lifts out of it, rotates upright and travels to the caret. Leaving: the nib lifts, the plume travels back and settles into the well, which then fades.
 - The well is anchored to the bottom-left margin (`bottom: 14vh`, `left: max(12px, calc(50% - 476px))`), which holds a 34px gap from the text column at every width and keeps it below the writing line on short viewports. It is hidden under 980px, where the lift is skipped.
-- A writing session spans Reflect, Write and Review — only Today is outside it. The inkwell is used for entering and leaving a session, never for Review, where the pen is handed back to the caret it left.
+- A writing session spans Guides, Write and Read through — only Today is outside it. The inkwell is used for entering and leaving a session, never for Review, where the pen is handed back to the caret it left.
 
 **Contract.** The Plume is a visual layer only: native editing, selection, IME
 composition, and accessibility behavior stay with the textarea.
@@ -534,7 +534,7 @@ Typing feedback may use restrained character landing, caret movement, or minute 
 
 #### FR-5.0 Intentional Ghost invocation
 
-Ghost is represented in the focused manuscript by a static plume plus **Ghost**, fixed low in the right margin. It is the editor's pen, not the author's cursor. It opens by click or Cmd/Ctrl+Shift+Enter; nothing appears unsolicited. Ghost stays out of Guided Reflect.
+Ghost is represented in the focused manuscript by a static plume plus **Ghost**, fixed low in the right margin. It is the editor's pen, not the author's cursor. It opens by click or Cmd/Ctrl+Shift+Enter; nothing appears unsolicited. Ghost stays out of Guides.
 
 - Reading is saved per draft: on by default for original drafts, off for prompted drafts. Turning it on sends nothing; only an explicit lens, frame check or review sends text.
 - Setup explains this boundary, offers all six optional frames and four optional habits, and can be skipped. Completion is remembered on-device.
@@ -601,7 +601,7 @@ The active session contains view, mode, tone, selected topic, pathways, pathway 
 
 - Recent drafts are stored under `svr-ghostwriter-drafts`.
 - Drafts are unbounded; no draft is automatically dropped. If device storage fills, show the storage warning and offer export.
-- Draft records include a stable ID, title, timestamp, manuscript content, exact paragraph array, and last active paragraph. Older records fall back to splitting content on blank lines.
+- Draft records include a stable ID, title, timestamp, manuscript content, exact paragraph array, and last active paragraph. New records also track `createdAt`, `firstWordAt`, `exportedAt`, `publishedVia`, and `ghostReadings`; handoff events retain dates and destinations, while `continuedAt` records a prose edit after a new app load. Copy Markdown uses the factual `clipboard` destination alongside `medium`, `linkedin`, and `file`. These are handoff destinations, not verified publications. Older records fall back to splitting content on blank lines.
 - Selecting a draft restores its title, exact paragraphs (including Shift+Enter blank lines), and last active paragraph into Write.
 - **Back up all drafts** downloads `ghostwriter-drafts-YYYY-MM-DD.json` with `{ version: 1, exportedAt, drafts }`, including the latest current draft.
 - **Restore from backup** validates the complete file before merging by ID. Newer `updatedAt` wins; equal timestamps keep the local copy. Explain this policy before restore and report restored and kept counts. Invalid files change no drafts.
@@ -611,27 +611,16 @@ The active session contains view, mode, tone, selected topic, pathways, pathway 
 
 Future consideration: explicit Save snapshot and Rename actions. These are not required for initial V1 acceptance.
 
-### FR-7: Export
+### FR-7: Read through and publish
 
-- Markdown export includes the manuscript title as an H1.
-- Copy Markdown places that same export content on the clipboard without creating a file, preserving paragraph breaks and reflection notes under H2/H3 headings. The UI reports clipboard success or failure.
-- Text export contains title followed by manuscript content.
-- Filenames are generated safely from the manuscript title.
-- Medium opens in a new protected tab for manual paste.
-- Export remains available whenever manuscript content exists, even if review fails.
-
-#### FR-8.1 Paper and surface
-
-Changed 2026-11-04 by author direction, from a OneNote-style reference: the Write
-view is one open white canvas with no sheet, edges, or shadow. This supersedes the
-earlier sheet-on-a-desk model (`typewriting-feel.md` §10). Text starts at the upper
-left, in line with the header, and the right side stays empty. The title comes first,
-with the last-saved date and time beneath it (today's date before the first save).
-
-- The text column stays capped at 672px to protect line length. Free-position containers, sideways canvas growth, and ruled lines from the reference are not adopted: they would require replacing the paragraph editor.
-- The surface reacts to a keystroke only on the active line, never the application.
-- The page is never animated continuously. Stillness is the default, and movement reads because the page is otherwise calm.
-- Adopted 2026-10-18 by author request: subtle static paper grain on Typewriter surfaces, behind native text controls; removed in forced colors and print. Since 2026-11-04 it applies to Reflect only; the Write canvas is smooth white.
+- **Read through** is reachable directly from the Write toolbar and through Export → Read through and publish. It shows the manuscript at full ink, without anchoring, fading, or an AI request. Return to manuscript restores the active paragraph.
+- The Publish group offers Copy for Medium (Markdown), Open Medium (new tab), Copy for LinkedIn (plain text), Download Markdown, and Download text. Each is at most two actions from Write.
+- Publishing copy includes title and manuscript only. Private guide notes stay out of platform copies. File exports and Copy Markdown retain optional guide notes under H2/H3 headings.
+- LinkedIn copy removes common Markdown formatting and preserves paragraph and soft line breaks. Its factual line reports Unicode character count including breaks out of 3,000, states overflow, and never blocks or truncates copy. Limit source: [LinkedIn Help](https://www.linkedin.com/help/linkedin/answer/a528176).
+- Medium copy is explicitly labeled Markdown; the writer checks formatting after pasting. Open Medium opens the composer without sending manuscript text or publishing automatically.
+- Legacy session `review` views map to Read through. Nonempty earlier review text stays available in a collapsed Earlier review section.
+- The pre-writing screen is called **Guides** in UI copy. The stored `reflect` identifier remains compatible with old sessions.
+- Clipboard success/failure is reported. Failed clipboard actions do not record a handoff; files remain exportable when local saving fails.
 
 ### FR-8: Motion system
 
@@ -671,7 +660,7 @@ Sound in the current prototype:
 Optional future immersion:
 
 - ~~A softer custom caret.~~ Built as the Plume (FR-4.6).
-- Subtle static paper grain is adopted for Typewriter's Reflect surface.
+- Subtle static paper grain is adopted for Typewriter's Guides surface.
 - Optional monospaced manuscript type.
 - Native View Transitions for large mode changes.
 
@@ -896,17 +885,19 @@ Because this is initially a private single-user product, success is measured thr
 
 ### Primary outcome
 
-Number of manuscripts reaching Review or Export per week.
+Distinct manuscripts copied or downloaded per week, grouped by topic versus blank-page entry. A successful handoff is measurable; external publication is not confirmed.
+
+The private `npm run ledger -- <backup.json>` command reads a validated all-drafts backup locally. It reports Monday-start UTC weeks, deduplicates each draft within a week, and reports median entry-to-first-word time and continued-writing share. Continuation requires a prose edit after a new app load; reopening alone does not count. Missing legacy dates remain unknown, and deleted drafts are outside the backup. Assess two weeks of real writing before claiming an outcome improvement.
 
 ### Supporting measures
 
-- Time from opening Today to entering the first manuscript paragraph.
-- Percentage of sessions that progress from topic selection to Write.
+- Time from draft entry (topic selection or blank-page creation) to the first manuscript word. Today browsing time is not recorded.
+- Share of topic-started drafts reaching a first manuscript word; browsing sessions are not recorded.
 - Percentage of started manuscripts restored and continued in a later session.
 - Number of distinct inspiration topics opened before pool repetition.
 - Percentage of generated topics with valid sources and dates.
 - Percentage of topic refreshes completed without a hosted LLM.
-- Frequency of review requests and return-to-manuscript actions.
+- Successful Ghost readings per draft; failed and cancelled requests do not count. Read through retains its first visit date; return-to-manuscript actions are not counted.
 
 ### Initial quality targets
 
@@ -1031,7 +1022,7 @@ The target V1 is accepted when:
 8. When should a manuscript become a durable draft snapshot: review, explicit save, navigation away, or a time interval?
 9. Sound was approved on 2026-10-18, with the on/off control retained for Typewriter only. Would optional monospaced typography help?
 10. Should the curated desk remain a fallback only, or appear as a user-selectable Evergreen mode beside current topics?
-11. Should Guided Reflect remain a visible optional route, or appear only when the author asks for help getting started?
+11. Should Guides remain a visible optional route, or appear only when the author asks for help getting started?
 12. What invokes Ghost after writing: a dormant mark, keyboard command, command palette, or combination?
 13. Which typing response adds tactility without delaying input? The first silent trial found the existing sub-pixel paper movement imperceptible and the surface dull. The active-line motion and Return response have been made more visible beside the recorded sounds; the author approved keeping them for now on 2026-10-18. Character landing remains unimplemented.
 14. Do the visible Design, Technology, Industry, Ways of Working, and Self lenses improve scanning enough to keep?
@@ -1059,3 +1050,15 @@ The target V1 is accepted when:
 - Writing itself—not streaks, XP, or productivity scoring—is the reward.
 - Today gives the highest-ranked topic dominant editorial weight and presents the remaining five as quieter signals.
 - Existing product tags map to visible editorial lenses for evaluation without changing source-backed category logic.
+
+
+### Desk evidence clarification — 2026-12-13
+
+One displayed desk never repeats a normalized provocation, including within a
+category. Category shortfalls are reported rather than filled with duplicates.
+Why now states actual source names, item counts and publication recency relative
+to the generated edition. Trending requires two distinct original publisher
+hosts, or a measured signal of at least 50 HN points plus comments or 10 DEV
+reactions plus comments within the existing Trending window. A ranked feed
+alone is insufficient; feeds for two tags on the same publisher count once.
+Frames and editorial verdicts remain author-owned.

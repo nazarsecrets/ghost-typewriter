@@ -5,7 +5,7 @@ import { recallPassages, type MemoryDraft, type Recollection } from './draftMemo
 import './ghost.css';
 import { stopWritingScroll } from './motion';
 
-type Props = { drafts: MemoryDraft[]; draftId: string; state: GhostState; onChange: (state: GhostState) => void; title: string; paragraphs: string[]; guides: WritingGuide[]; prompted: boolean; mode: string; tone: string; onMode: (mode: 'article' | 'linkedin') => void; onTone: (tone: 'reflective' | 'editorial') => void; configured: boolean; request: (system: string, content: string, signal: AbortSignal) => Promise<string> };
+type Props = { onReading?: () => void; drafts: MemoryDraft[]; draftId: string; state: GhostState; onChange: (state: GhostState) => void; title: string; paragraphs: string[]; guides: WritingGuide[]; prompted: boolean; mode: string; tone: string; onMode: (mode: 'article' | 'linkedin') => void; onTone: (tone: 'reflective' | 'editorial') => void; configured: boolean; request: (system: string, content: string, signal: AbortSignal) => Promise<string> };
 const SETUP_KEY = 'svr-ghostwriter-ghost-setup';
 function setupSeen() { try { return localStorage.getItem(SETUP_KEY) === '1'; } catch { return false; } }
 function Plume() { return <svg aria-hidden="true" viewBox="0 0 32 32" fill="none"><path d="M5 28 22 8M10 23C5 13 19 2 28 3c1 9-5 21-18 20Z" stroke="currentColor" strokeWidth="1.3"/><path d="m12 20 9-1m-5-4 8-1m-5-3 6-1M12 20l-1-6" stroke="currentColor" strokeWidth="1.1"/></svg>; }
@@ -160,6 +160,7 @@ export default function Ghost(props: Props) {
       const raw = await props.request(GHOST_SYSTEM, JSON.stringify({ action, scope: requestScope, title, mode: props.mode, tone: props.tone, reader: state.habits.reader ? state.reader : '', northStar: state.habits.northStar ? state.northStar : '', beats: action === 'Check my frame' ? beats : [], paragraphs: fullScope ? paragraphs.map((text, i) => ({ number: i + 1, text })) : [{ number: 1, text }] }), controller.signal);
       if (controller.signal.aborted || !latest.current.state.reading) return;
       const result = parseSlip(raw, text, action, beats.map(b => b.label), paragraphs.length);
+      latest.current.onReading?.();
       latest.current.onChange({ ...latest.current.state, slip: { result, source: snapshot.paragraphs.join('\n\n'), title: snapshot.title, action, scope: requestScope } });
     } catch (error) {
       if (!controller.signal.aborted || controller.signal.reason === 'timeout') { setMessage(error instanceof Error && error.message === "reading-limit" ? "Ghost has reached its reading limit. Try again later. Your draft is safe." : "Ghost couldn't read this just now. Your draft is safe."); setError(true); }

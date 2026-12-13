@@ -1,3 +1,4 @@
+import { selectBalanced } from "./topicSelection";
 // Client topic source (PRD FR-1.3, §10). Fetches the source-backed manifest,
 // validates it, and selects a balanced set preferring unseen topics. Falls back
 // to the honest Evergreen curated desk when no valid manifest is available.
@@ -75,27 +76,6 @@ function rememberSeen(ids: string[]) {
   } catch {
     /* storage full or unavailable — rotation degrades gracefully */
   }
-}
-
-// Balanced 2/2/2 selection, preferring unseen topics within each category.
-function selectBalanced(topics: SourceBackedTopic[], seen: Set<string>): SourceBackedTopic[] {
-  const categories: Category[] = ["Latest", "Trending", "Under the Radar"];
-  const chosen: SourceBackedTopic[] = [];
-  const usedProvocations = new Set<string>();
-
-  for (const category of categories) {
-    const inCategory = topics.filter((t) => t.category === category);
-    const unseen = inCategory.filter((t) => !seen.has(t.id));
-    const seenPool = inCategory.filter((t) => seen.has(t.id));
-    const pool = [...unseen, ...seenPool]; // already rank-ordered
-    const diverse = pool.filter((topic) => !usedProvocations.has(topic.provocation)).slice(0, 2);
-    const categoryChoice = diverse.length === 2
-      ? diverse
-      : [...diverse, ...pool.filter((topic) => !diverse.includes(topic))].slice(0, 2);
-    categoryChoice.forEach((topic) => usedProvocations.add(topic.provocation));
-    chosen.push(...categoryChoice);
-  }
-  return chosen;
 }
 
 // Sync cadence. Must match the cron in .github/workflows/topics.yml

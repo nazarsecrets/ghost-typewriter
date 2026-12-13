@@ -29,13 +29,13 @@ done-when check.
 
 ## 🎯 Next action (do this next)
 
-**[UX+Dev] P1-2: Read through and publish.** Build the no-AI Read through view and publishing/export actions described below. P0-1 and P0-2 are shipped and verified. Start future theme work from `main` after its existing priority gates.
+**[UX+Dev] P1-5: Keep this question and validate Ghost.** Implement explicit question retention, then run the author-owned real-draft quality rubric. In parallel, the author can begin P1-4 comfort sessions, collect two weeks of P1-3 ledger evidence, and review P1-1 editorial verdicts. The three requested P1 implementations are complete locally; commits and deployment are not part of this task.
 
 ---
 
 ## 🔄 In progress
 
-_Nothing in progress. Both requested P0 items are shipped; Enchanted Diary remains on hold._
+_Nothing in progress. P1-2, P1-3 implementation, and P1-1 desk logic are complete locally; author evidence and calibration remain pending._
 
 ---
 
@@ -49,12 +49,26 @@ _Nothing in progress. Both requested P0 items are shipped; Enchanted Diary remai
 
 ### P1 — ends of the loop
 
-- ⬜ **[UX+Dev] P1-2** Read through and publish: turn the unreachable legacy `review` view into a no-AI **Read through** view reachable from Write, holding Copy for Medium + Open Medium, Copy for LinkedIn (plain text, factual 3,000-character line), Download Markdown and Download text; rename the pre-writing "Reflect" to "Guides" in UI copy. Critique §5 P1-2.
-- ⬜ **[UX+Dev] P1-3** Private outcome ledger: add `createdAt`, `firstWordAt`, `exportedAt`, `publishedVia`, `ghostReadings` to drafts; show each draft's state in words in the drawer (no totals, scores or streaks); add `npm run ledger` over a backup file for the PRD §15 measures. Critique §5 P1-3.
-- ⬜ **[UX+Dev] P1-1** Desk quality: never show the same provocation twice in one desk (`selectBalanced`); build Why now from source names, counts and recency in `pipeline/editorialize.ts` instead of the two fixed templates; label Trending only with ≥2 independent sources or a real engagement signal. On the 2026-12-13 live manifest one question carried 8 of 36 topics and 35 of 36 topics had one source. Critique §5 P1-1.
+- ⬜ **[UX] P1-3 (author)** Collect two weeks of real writing and run `npm run ledger -- <backup.json>` to assess exported pieces, topic versus blank entry, first-word latency and later-session continuation. Implementation is complete; no real-use outcome improvement is claimed.
+
 - ⬜ **[UX] P1-1 (author)** Frames and verdicts: an agent may draft candidate frames into `data/frame-candidates.md` for the author to accept or strike (frames stay author-owned); the author runs `npm run topics:review` weekly and records ~3 verdicts in `data/editorial-verdicts.json` (still empty). Every accepted provocation needs five guide lines in `src/writingGuideCopy.json`. Replaces the earlier separate frames and verdicts items.
 - ⬜ **[UX] P1-4 (author; was on hold since 2026-11-11)** Long-session comfort on the open white canvas: three ≥25-minute real writing sessions (one with sound, one in the evening), five questions logged per session in `docs/comfort-log.md`; cut or halve any motion named distracting twice, otherwise close. Run before any theme work. Critique §5 P1-4.
 - ⬜ **[UX+Dev] P1-5** Ghost live quality and carried questions: 18-reading sampling rubric (5 lenses + Editor's slip × 3 real drafts) recorded in `GHOST_VALIDATION.md`, tightening `GHOST_SYSTEM` where under 75% pass; add **Keep this question** on slip questions, appending to the Park note without touching prose. Critique §5 P1-5.
+
+### P1 — from the 2026-12-13 competitive research ([page](./docs/research-award-writing-tools-2026-12-13.html))
+
+- ⬜ **[UX+Dev] Research idea 3 → P1-2** Add **Listen** to Read through with the browser's built-in `speechSynthesis`: current paragraph highlighted, Space pauses, hidden when no voices exist, nothing sent. (Speechify, Apple Design Award 2025, Inclusivity.)
+- ⬜ **[UX+Dev] Research idea 1 → P1-2/P1-3** After a copy-for-Medium or copy-for-LinkedIn, ask once whether it was published; save the destination and an optional post link on the draft and show it in the drawer and Read through. Keep the copy-and-open handoff; Medium API access is unconfirmed. (Ulysses, Apple Design Award 2016.)
+- ⬜ **[UX+Dev] Research idea 2 → P1-5** When building Keep this question, store kept questions as `from: "ghost"`, render them with the plume and "Ghost asked", and leave them out of exports by default. (iA Writer Authorship.)
+
+### P2 — from the 2026-12-13 competitive research
+
+- ⬜ **[Dev] Research idea 6** Installable and offline: web app manifest, icons, and a small service worker caching the app shell (topics and Ghost stay online-only); test the writing line on iPad and Android tablet with a hardware keyboard. (Goodnotes and Notability, Google Play Best of 2025/2026.)
+- ⬜ **[Dev] Research idea 5** Optional "Keep a copy in a folder" via the File System Access API where supported: one Markdown file per draft on each save, synced by the writer's own cloud app; manual backup remains the fallback. (Freewrite cloud backup.)
+- ⬜ **[UX+Dev] Research idea 4** When a topic is chosen, show at most one related earlier passage from `recallPassages` under the guides, and nothing without a strong match. Pairs with Draft memory Phase 2. (Day One On This Day.)
+
+- ⬜ **[UX] Theme decision (author)** Decide the product name against Ghost's rule ("Ghostwriter" means someone who writes for you): keep it with an inverting line such as "Ghost reads. You write.", or rename. Adopt one metaphor per actor in the PRD (typewriter = Me, editor's pen = Ghost, editorial desk = World; any Diary is a skin, not a fourth metaphor) and call the signature "the writing line" in copy. See the Theme section of the research page.
+- ⬜ **[UX+Dev] Make the novelty visible** Show each source-backed question's origin on Today ("From NN/g, 2 days ago"), add "Ghost reads when you ask. It never writes." to Ghost's first-run screen, and lead the README with World, Me and Ghost before the typewriter. Pairs with P1-1.
 
 ### P2 — health that unblocks later work
 
@@ -78,6 +92,66 @@ _Nothing in progress. Both requested P0 items are shipped; Enchanted Diary remai
 ---
 
 ## ✅ Completed
+
+- ✅ **2026-12-13 [UX+Dev] P1-2**
+  ```text
+  Add a no-AI read-through view and publishing handoffs
+
+  Reach Read through from Write and its Export menu. Group Medium and
+  LinkedIn copies with Markdown and text downloads. Preserve private
+  notes outside platform copies and recover earlier review text.
+  Rename pre-writing UI and current documentation to Guides.
+  ```
+  Build and 8/8 P1 unit checks pass; repeatable browser checks verify every handoff, plain-text paragraph breaks and overflow copy, private-note exclusion, legacy review recovery, active-paragraph return, no reading/publishing AI request, and 320px/1440px layouts. Screenshots: `output/playwright/p1-read-through-{mobile,desktop}.png`. Implemented locally, uncommitted and not deployed.
+
+- ✅ **2026-12-13 [UX+Dev] P1-3 implementation**
+  ```text
+  Record private draft outcomes and report them from backups
+
+  Retain creation, first-word, handoff and successful-reading history.
+  Describe each draft in words and validate history on backup restore.
+  Add a local ledger command with weekly distinct handoffs and known
+  entry-time and later-session writing measures.
+  ```
+  `npm run ledger -- /tmp/typewriter-p1-backup.json` reports the disposable browser fixture correctly. Browser checks verify successful versus failed clipboard/Ghost events, metadata after restore, real continuation after reload, no continuation on reopen alone, and export despite storage failure. All 24 unit checks pass; unknown legacy history stays unknown. Two weeks of real-use evidence remain pending above; no actual external publication is inferred.
+
+- ✅ **2026-12-13 [UX+Dev] P1-1 desk implementation**
+  ```text
+  Ground desk variety and Trending in source evidence
+
+  Select distinct questions within and across categories. Build Why now
+  from source names, item counts and edition-relative publication age.
+  Require distinct publisher hosts or measured community engagement for
+  Trending and retain truthful category shortfalls.
+  ```
+  Regenerated 37 topics: 24 Latest, 1 Trending and 12 Under the Radar; 37/37 Why now lines name source feeds and item counts. Build covers 37 provocations, pipeline typecheck passes, fixtures reject same-publisher corroboration and feed-rank-only Trending, and the browser displays unique questions with an honest 5-of-6 shortfall. Author frames/verdicts remain pending; no verdict was fabricated. P1 unit checks are wired into Pages; targeted browser checks are documented under `tests/browser/`.
+
+- ✅ **2026-12-13 [UX]**
+  ```text
+  Add theme and novelty analysis to the competitive research
+
+  The research page now assesses the typewriter theme against award
+  winners (for: behaviour over decoration, typographic restraint;
+  against: typewriter scrolling is common, the name contradicts Ghost's
+  rule, competing metaphors, keyboard dependence) and places each
+  feature on a common-to-novel spectrum. The source-backed question
+  desk, Ghost's no-prose contract and the whole loop are the novel
+  parts.
+  ```
+  Added Theme and Your novelty sections with sources (Hanx Writer coverage, typewriter-scrolling forum posts, marked as secondhand). Two new pending items: the author's name/metaphor decision and making the novelty visible. Next action unchanged. No runtime code changed.
+
+- ✅ **2026-12-13 [UX]**
+  ```text
+  Add competitive research on award-winning writing tools
+
+  docs/research-award-writing-tools-2026-12-13.html reviews 14 awards
+  across 13 writing, journaling and focus products (Apple Design
+  Awards, App Store Awards, Google Play Best of, Webby, Core77) and
+  maps them to Ghostwriter: a capability scorecard, shared patterns,
+  seven ideas to borrow with plans and done-when checks, and patterns
+  to avoid. Adds six research-derived items to the tracker.
+  ```
+  Desk research from web sources listed on the page; vendor-only claims (iA Writer awards) and unconfirmed details (Ulysses' current Medium support) are marked. Ideas 1–3 feed P1-2/P1-5, ideas 4–6 are new pending items, idea 7 informs the deferred companion. Next action unchanged. No runtime code changed.
 
 - ✅ **2026-12-13 [Dev] P0-1**
   ```text

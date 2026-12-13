@@ -1,7 +1,8 @@
+import type { DraftHistory } from "./draftHistory";
 import type { GhostState } from './ghostModel';
 import type { DisplayTopic } from './topicSource';
 
-export type Draft = {
+export type Draft = DraftHistory & {
   id: string; title: string; updatedAt: string; content: string;
   paragraphs?: string[]; activeParagraph?: number;
   guideChecks?: string[]; ghost?: GhostState; topic?: DisplayTopic | null;
@@ -46,6 +47,11 @@ export function parseBackup(raw: string): Draft[] {
     if (!record(d) || !fields(d, ['id', 'title', 'content', 'updatedAt']) || !String(d.id).trim() || !date(d.updatedAt) || ids.has(String(d.id))
       || (d.paragraphs !== undefined && (!strings(d.paragraphs) || !d.paragraphs.length || d.paragraphs.join('\n\n') !== d.content))
       || (d.activeParagraph !== undefined && (!Number.isInteger(d.activeParagraph) || Number(d.activeParagraph) < 0))
+      || ['createdAt', 'firstWordAt', 'exportedAt', 'readThroughAt', 'continuedAt'].some(k => d[k] !== undefined && !date(d[k]))
+      || (d.ghostReadings !== undefined && (!Number.isInteger(d.ghostReadings) || Number(d.ghostReadings) < 0))
+      || (d.lastWritingSession !== undefined && typeof d.lastWritingSession !== 'string')
+      || (d.publishedVia !== undefined && (!strings(d.publishedVia) || !d.publishedVia.every(v => ['medium', 'linkedin', 'file', 'clipboard'].includes(v))))
+      || (d.handoffs !== undefined && (!Array.isArray(d.handoffs) || !d.handoffs.every(h => record(h) && date(h.at) && ['medium', 'linkedin', 'file', 'clipboard'].includes(String(h.via)))))
       || (d.guideChecks !== undefined && !strings(d.guideChecks))
       || (d.notes !== undefined && (!record(d.notes) || !Object.values(d.notes).every(n => typeof n === 'string')))
       || (d.topic !== undefined && !validTopic(d.topic)) || (d.ghost !== undefined && !validGhost(d.ghost))) {

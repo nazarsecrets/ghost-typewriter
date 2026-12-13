@@ -29,7 +29,7 @@ function sinceLabel(iso: string, now: number): string {
 }
 
 function toTopic(c: Cluster, now: number, forcedTheme?: string): { topic: SourceBackedTopic; match: ThemeMatch } {
-  const { match, ...editorial } = editorialize(c, forcedTheme);
+  const { match, ...editorial } = editorialize(c, forcedTheme, now);
   const topic: SourceBackedTopic = {
     id: c.id,
     ...editorial,

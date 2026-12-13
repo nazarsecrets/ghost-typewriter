@@ -186,3 +186,11 @@ Before adding anything back, ask of every element: *does this protect the writin
 The product should almost look boring in a screenshot. It comes alive only when someone starts typing.
 
 If the silent paper feels inevitable, we reattach the ghostwriter around it — as a presence, not a service. If it doesn't, we fix the paper first.
+
+
+## December 13, 2026 scope update
+
+The original entry-only experiment remains documented above. The current app
+also provides a no-AI Read through view and explicit publishing handoffs, with
+optional private outcome history in backups. Pre-writing reference prompts are
+called Guides. These additions do not invoke Ghost while reading or publishing.
