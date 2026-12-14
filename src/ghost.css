@@ -79,3 +79,4 @@
 @media (max-width: 1239px) { .ghost-leader { display: none; } }
 @media (forced-colors: active) { .ghost-leader { border-top-color: CanvasText; } .manuscript-paragraph.is-queried { background: none; box-shadow: none; outline: 1px dotted Highlight; outline-offset: 6px; } }
 @media print { .manuscript-paragraph.is-queried { background: none; box-shadow: none; } }
+.kept-query svg { width: 24px; height: 24px; vertical-align: middle; }

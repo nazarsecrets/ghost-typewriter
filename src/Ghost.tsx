@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
-import { FRAMES, LENSES, ghostBeats, GHOST_SYSTEM, parseSlip, type GhostState, type GhostAction } from './ghostModel';
+import { keepQuestion, FRAMES, LENSES, ghostBeats, GHOST_SYSTEM, parseSlip, type GhostState, type GhostAction } from './ghostModel';
 import type { WritingGuide } from './writingGuides';
 import { recallPassages, type MemoryDraft, type Recollection } from './draftMemory';
 import './ghost.css';
@@ -238,6 +238,7 @@ export default function Ghost(props: Props) {
   const reading = <label className="ghost-row ghost-reading"><input type="checkbox" checked={state.reading} onChange={e => update({ reading: e.target.checked })}/>Let Query read this draft <span>{state.reading ? 'On' : 'Off'}</span></label>;
   return <div className={`ghost-root ${panel ? 'is-open' : ''} ${panel === 'slip' ? 'has-slip' : ''}`} ref={root}>
     <aside className="ghost-anchors" aria-label="Writing anchors">
+      {state.keptQuestions?.map(q => <p className="kept-query" key={q.question}><span><QueryMark/> Query asked</span>{q.question}</p>)}
       {state.habits.northStar && state.northStar ? <p><span>North star</span>{state.northStar}</p> : null}
       {state.habits.park && state.park ? <p><span>Pick up here</span>{state.park}</p> : null}
       {locked ? <p>Drafting first. My questions wait until you mark First draft done. <button onClick={() => { update({ firstDraftDone: true }); setMessage('First draft done. Lenses are open.'); }}>Mark done</button></p> : null}
@@ -267,7 +268,7 @@ export default function Ghost(props: Props) {
         <h2>{busy ? lastAction.current : slip?.action ?? lastAction.current}</h2>
         <button className="ghost-back" onClick={() => { request.current?.abort(); setBusy(false); setMessage(''); setError(false); setPanel('menu'); }}>← Anchors and lenses</button>
         {busy ? <p role="status">Reading closely…</p> : null}
-        {slip ? <article className="ghost-result"><p className="ghost-caption">{slip.action} · {slip.scope}{read >= 0 ? ` · ¶${read + 1}` : ''}</p>{slip.source !== source || slip.title !== title ? <p className="ghost-stale">Written for an earlier version of this draft</p> : null}<p>{slip.result.understanding}</p><h3>What's working</h3><blockquote>“{slip.result.strength.quote}”</blockquote><p>{slip.result.strength.note}</p><h3>The one move</h3><p>{slip.result.move.question}</p><p>{slip.result.move.reason}</p>{slip.result.questions.length ? <><h3>Questions to carry</h3><ul>{slip.result.questions.map(q => <li key={q}>{q}</li>)}</ul></> : null}{slip.result.frame ? <><h3>Your frame</h3>{slip.result.frame.map(b => <p key={b.beat}><strong>{b.beat} · {b.status}</strong><small>{b.paragraphs.length ? `Paragraphs ${b.paragraphs.join(', ')}` : 'No paragraph yet'}</small>{b.question}</p>)}</> : null}{slip.result.mechanics.length ? <details><summary>Small things ({slip.result.mechanics.length})</summary><ul>{slip.result.mechanics.map(m => <li key={m}>{m}</li>)}</ul></details> : null}</article> : null}
+        {slip ? <article className="ghost-result"><p className="ghost-caption">{slip.action} · {slip.scope}{read >= 0 ? ` · ¶${read + 1}` : ''}</p>{slip.source !== source || slip.title !== title ? <p className="ghost-stale">Written for an earlier version of this draft</p> : null}<p>{slip.result.understanding}</p><h3>What's working</h3><blockquote>“{slip.result.strength.quote}”</blockquote><p>{slip.result.strength.note}</p><h3>The one move</h3><p>{slip.result.move.question} <button disabled={state.keptQuestions?.some(k => k.question === slip.result.move.question)} onClick={() => onChange(keepQuestion(state, slip.result.move.question))}>{state.keptQuestions?.some(k => k.question === slip.result.move.question) ? "Kept" : "Keep this question"}</button></p><p>{slip.result.move.reason}</p>{slip.result.questions.length ? <><h3>Questions to carry</h3><ul>{slip.result.questions.map(q => <li key={q}>{q} <button disabled={state.keptQuestions?.some(k => k.question === q)} onClick={() => onChange(keepQuestion(state, q))}>{state.keptQuestions?.some(k => k.question === q) ? "Kept" : "Keep this question"}</button></li>)}</ul></> : null}{slip.result.frame ? <><h3>Your frame</h3>{slip.result.frame.map(b => <p key={b.beat}><strong>{b.beat} · {b.status}</strong><small>{b.paragraphs.length ? `Paragraphs ${b.paragraphs.join(', ')}` : 'No paragraph yet'}</small>{b.question}</p>)}</> : null}{slip.result.mechanics.length ? <details><summary>Small things ({slip.result.mechanics.length})</summary><ul>{slip.result.mechanics.map(m => <li key={m}>{m}</li>)}</ul></details> : null}</article> : null}
       </> : null}
       {panel === 'recall' ? <>
         <h2>You've written near this before.</h2>

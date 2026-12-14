@@ -1072,3 +1072,28 @@ hosts, or a measured signal of at least 50 HN points plus comments or 10 DEV
 reactions plus comments within the existing Trending window. A ranked feed
 alone is insufficient; feeds for two tags on the same publisher count once.
 Frames and editorial verdicts remain author-owned.
+
+### P1 loop additions — December 14, 2026
+
+- Empty new drafts are retained for recovery. Local history records the first
+  departure to Today, another draft, or page exit before any non-whitespace body
+  text. The ledger counts unique drafts with that event, including later
+  continued drafts. It is not a count of every attempt or a time-on-page measure;
+  browser/process crashes may omit exits. Legacy departures are unknown. No
+  telemetry or on-screen performance totals are added; metadata travels only in
+  the author's manual backup.
+- Read through offers Listen only with browser-declared local synthesis voices.
+  It highlights the spoken paragraph; Space pauses/resumes outside controls.
+  Leaving the view cancels speech. No remote voice fallback is permitted.
+- After the first successful platform copy per draft, ask once for publication
+  confirmation, with an optional HTTP(S) post link. “Not yet” records no
+  publication. Manual recording remains available later for either destination.
+  Confirmed publications appear in the drawer and Read through; copying alone
+  remains a handoff. Reconfirming the same destination updates its record.
+- Kept Query questions are private Park notes with explicit Query provenance,
+  never inserted into body text or manuscript exports. The real 18-reading
+  quality study remains pending under `GHOST_VALIDATION.md`.
+
+Speech implementation reference: [MDN localService](https://developer.mozilla.org/en-US/docs/Web/API/SpeechSynthesisVoice/localService)
+distinguishes browser-declared local and remote voices; Listen filters for local
+voices and responds to `voiceschanged` as installed voices become available.

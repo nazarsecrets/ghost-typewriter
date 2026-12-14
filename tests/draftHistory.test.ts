@@ -46,3 +46,13 @@ test('ledger splits first-word time by week and entry, and counts continuation o
   assert.match(report(s), /too few to compare \(3 each needed\)/);
   assert.match(report(s), /2026-12-21: 75\.0 seconds \(2 samples\)/);
 });
+
+test('local departures and confirmed publications survive validated backup', () => {
+  const d = { ...base, createdAt, leftBeforeWordAt: now, publicationAskedAt: now, publications: [{ via: 'medium' as const, at: now, url: 'https://medium.com/example' }] };
+  const restored = parseBackup(JSON.stringify({ version: 1, exportedAt: now, drafts: [d] }));
+  assert.deepEqual(restored, [d]);
+  const stats = summarize(restored);
+  assert.equal(stats.failedStarts, 1); assert.equal(stats.observedStarts, 1); assert.equal(stats.confirmedPublications, 1);
+  assert.match(draftState(d), /Published on Medium/);
+  assert.throws(() => parseBackup(JSON.stringify({ version: 1, exportedAt: now, drafts: [{ ...d, publications: [{ via: 'medium', at: now, url: 'javascript:alert(1)' }] }] })));
+});

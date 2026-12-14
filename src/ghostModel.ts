@@ -11,7 +11,7 @@ export const FRAMES = [
 export const LENSES = ['Question my argument', "Find what's missing", 'Help me go deeper', 'Challenge an assumption', 'Help me structure this'] as const;
 export type GhostAction = typeof LENSES[number] | 'Check my frame' | "Editor's slip";
 export type Slip = { understanding: string; strength: { quote: string; note: string }; move: { question: string; reason: string }; questions: string[]; mechanics: string[]; frame?: { beat: string; status: 'strong' | 'thin' | 'missing'; paragraphs: number[]; question: string }[] };
-export type GhostState = { reading: boolean; frame: string; completed: string[]; northStar: string; reader: string; park: string; habits: { northStar: boolean; reader: boolean; draftFirst: boolean; park: boolean }; firstDraftDone: boolean; slip?: { result: Slip; source: string; title: string; action: GhostAction; scope: string } };
+export type GhostState = { keptQuestions?: { from: "ghost"; question: string; keptAt: string }[]; reading: boolean; frame: string; completed: string[]; northStar: string; reader: string; park: string; habits: { northStar: boolean; reader: boolean; draftFirst: boolean; park: boolean }; firstDraftDone: boolean; slip?: { result: Slip; source: string; title: string; action: GhostAction; scope: string } };
 export function initialGhost(prompted: boolean): GhostState {
   return { reading: !prompted, frame: prompted ? 'guides' : '', completed: [], northStar: '', reader: '', park: '', habits: { northStar: false, reader: false, draftFirst: false, park: false }, firstDraftDone: false };
 }
@@ -32,4 +32,9 @@ export function parseSlip(raw: string, text: string, action: GhostAction, beats:
   const prose = [result.understanding, result.strength.quote, result.strength.note, result.move.question, result.move.reason, ...result.questions, ...result.mechanics, ...(result.frame?.map(f => f.question) ?? [])].join(' ');
   if (prose.trim().split(/\s+/).length > 180) throw new Error('Editorial slip is too long');
   return result;
+}
+
+export function keepQuestion(state: GhostState, question: string, at = new Date().toISOString()): GhostState {
+  if (state.keptQuestions?.some(q => q.question === question)) return state;
+  return { ...state, park: [state.park, question].filter(Boolean).join('\n\n'), habits: { ...state.habits, park: true }, keptQuestions: [...(state.keptQuestions ?? []), { from: 'ghost', question, keptAt: at }] };
 }

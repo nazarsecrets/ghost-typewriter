@@ -33,3 +33,29 @@ Reference documentation checked: [GSAP context cleanup](https://gsap.com/docs/v3
 - Direct live reading with disposable text returned HTTP 200 and `{ slip }`. Blocked-origin check: 403; allowed-origin preflight: 204.
 - Remote rate-limit observation remains inconclusive: seven then twenty invalid curl requests returned 400 without an observed 429. Python clients were rejected by Cloudflare with 1010 before reaching application validation. The local binding-rejection test passes; this is not evidence of a hard global rate cap.
 - Hosted browser: created an original disposable draft, skipped setup, explicitly invoked “Question my argument,” and received a rendered live editorial slip with a verbatim quote. The manuscript remained unchanged. Screenshot: `output/playwright/ghost-hosted-slip.png`. This verifies the current `{ slip }` browser contract.
+
+## P1-5 real-reading protocol — 2026-12-14
+
+Implementation is ready; **0 of 18 real-draft readings assessed**. Do not replace
+this evidence with synthetic prose. With the author's consent for each draft,
+choose three real drafts with different maturity/subject matter. Invoke the five
+current lenses and Editor's slip once on each (18 readings). Record the draft's
+private local identifier, lens, date, latency, schema success and each criterion:
+
+1. Quotes actual draft text and identifies a specific concern.
+2. Asks a useful, answerable question grounded in that draft.
+3. Offers no replacement prose or invented facts.
+4. Respects the requested lens and scope; the manuscript remains untouched.
+
+A reading passes only when all four pass and the request succeeds. Record failed
+requests too. At least 14/18 must pass (75% threshold rounded up). If fewer pass,
+identify recurring failures, tighten `GHOST_SYSTEM`, rerun the affected cases and
+report both original and revised results. Do not tune a prompt from synthetic
+quality claims. Store the 18 rows in `docs/query-reading-sample.csv`; blanks are
+unassessed, never passes. Provider calls send draft text only on explicit reading
+invocation, under the existing consent model.
+
+Keep this question now appends to Park without changing manuscript text. Each
+kept question retains `from: "ghost"`, its text and timestamp, displays the margin
+query mark and “Query asked”, survives backups, and is excluded from manuscript
+exports. Repeated keeps of identical text are idempotent.

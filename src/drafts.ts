@@ -31,6 +31,7 @@ function validTopic(v: unknown): boolean {
 function validGhost(v: unknown): boolean {
   if (!record(v) || !fields(v, ['frame', 'northStar', 'reader', 'park']) || typeof v.reading !== 'boolean' || typeof v.firstDraftDone !== 'boolean' || !strings(v.completed)
     || !record(v.habits) || !['northStar', 'reader', 'draftFirst', 'park'].every(k => typeof (v.habits as Record<string, unknown>)[k] === 'boolean')) return false;
+  if (v.keptQuestions !== undefined && (!Array.isArray(v.keptQuestions) || !v.keptQuestions.every(q => record(q) && q.from === 'ghost' && typeof q.question === 'string' && date(q.keptAt)))) return false;
   if (v.slip === undefined) return true;
   const s = v.slip;
   if (!record(s) || !fields(s, ['source', 'title', 'action', 'scope']) || !record(s.result)) return false;
@@ -47,7 +48,8 @@ export function parseBackup(raw: string): Draft[] {
     if (!record(d) || !fields(d, ['id', 'title', 'content', 'updatedAt']) || !String(d.id).trim() || !date(d.updatedAt) || ids.has(String(d.id))
       || (d.paragraphs !== undefined && (!strings(d.paragraphs) || !d.paragraphs.length || d.paragraphs.join('\n\n') !== d.content))
       || (d.activeParagraph !== undefined && (!Number.isInteger(d.activeParagraph) || Number(d.activeParagraph) < 0))
-      || ['createdAt', 'firstWordAt', 'exportedAt', 'readThroughAt', 'continuedAt'].some(k => d[k] !== undefined && !date(d[k]))
+      || ['leftBeforeWordAt', 'publicationAskedAt', 'createdAt', 'firstWordAt', 'exportedAt', 'readThroughAt', 'continuedAt'].some(k => d[k] !== undefined && !date(d[k]))
+      || (d.publications !== undefined && (!Array.isArray(d.publications) || !d.publications.every(p => record(p) && ['medium', 'linkedin'].includes(String(p.via)) && date(p.at) && (p.url === undefined || (typeof p.url === 'string' && /^https?:\/\//i.test(p.url) && (() => { try { return !!new URL(p.url).hostname; } catch { return false; } })())))))
       || (d.ghostReadings !== undefined && (!Number.isInteger(d.ghostReadings) || Number(d.ghostReadings) < 0))
       || (d.lastWritingSession !== undefined && typeof d.lastWritingSession !== 'string')
       || (d.publishedVia !== undefined && (!strings(d.publishedVia) || !d.publishedVia.every(v => ['medium', 'linkedin', 'file', 'clipboard'].includes(v))))

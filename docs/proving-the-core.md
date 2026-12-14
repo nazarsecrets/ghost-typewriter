@@ -93,3 +93,13 @@ the evidence cannot support a decision.
 - Comfort answers are self-report taken right after writing; an element can tire
   you without you noticing. If something feels off but nobody can name it, try a
   week with that element halved.
+
+### Newly observed departures (2026-12-14)
+
+The ledger now reports unique new drafts left before any body word, alongside
+observed starts. The first such departure stays recorded if writing resumes.
+Empty new drafts are retained in backups. This begins prospectively: earlier
+missing starts cannot be reconstructed. It is not a count of repeated attempts;
+page/process crashes may lose an exit. Record a fresh dated baseline when using
+this addition. Confirmed publication counts are author statements, separately
+reported from copy/download handoffs; they are not verified by a platform API.

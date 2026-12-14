@@ -483,3 +483,8 @@ html:has(.app[data-theme="typewriter"].view-reflect) { background: #f3f5f2; }
 /* Preview needs no feed room below the last line: without it, scrolling to the
    end shows a screen of blank paper with the text under the toolbar. */
 .app.view-write:not(.at-platen) .manuscript { padding-bottom: 24vh; }
+
+.listen-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; margin-block: 1rem 2rem; }
+.listen-controls span { font: .85rem var(--font-ui, sans-serif); color: var(--graphite); }
+.read-paragraph.is-listening { background: #315b4914; box-shadow: -3px 0 #315b49; }
+.publish-group input { display: block; max-width: 100%; margin-block: .5rem; }

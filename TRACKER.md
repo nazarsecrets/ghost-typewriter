@@ -27,7 +27,7 @@ it is evidence (T4), not more theme. Each P item cites its critique section,
 which has the step-by-step plan and the done-when check.
 
 **Where things stand (2026-12-14):** P0 shipped. P1-2 and P1-3 built; P1-1 desk
-logic built. Theme: Carriage + Query names, margin-query mark, the writing line,
+logic built. Listen, publication confirmation, kept Query questions and prospective local failed-start tracking are built. Theme: Carriage + Query names, margin-query mark, the writing line,
 sustained-flow quieting and the desk (platen, ratchet feed, carriage-return cue,
 copy holder, labelled frame) are built locally and uncommitted. Author evidence
 (P1-3 ledger and P1-4/T4 comfort) remains pending. The first author-approved
@@ -37,7 +37,7 @@ P1-1 frame/verdict review is complete (2026-12-14).
 
 ## 🎯 Next action (do this next)
 
-**[UX] Author: try the desk, then start the two-week evidence run.** Write one real session on the desk (desktop with Sound on, and on a phone) and note anything that feels off; then commit the desk (T5) and begin the T4 protocol, which now judges the desk rather than the old canvas. Next build after that: **[UX+Dev] P1-5** (Keep this question and the Query quality rubric); Query's slip already opens beside the paragraph it read (T5b), so Keep this question can live on that slip.
+**[UX] Author: try the desk, then start the two-week evidence run.** Write one real session on the desk (desktop with Sound on, and on a phone) and note anything that feels off; then commit the desk (T5) and begin the T4 protocol, which now judges the desk rather than the old canvas. Also assess the 18 real Query readings using `GHOST_VALIDATION.md`; Keep this question and the remaining approved P1 development controls are now built.
 
 ---
 
@@ -47,7 +47,7 @@ P1-1 frame/verdict review is complete (2026-12-14).
 
 
 
-_Nothing in progress. P1-2, P1-3 implementation, and P1-1 desk logic are complete locally; author evidence and calibration remain pending._
+_Nothing in progress. The approved P1 development additions are complete locally; real-use and live Query quality evidence remains pending._
 
 
 
@@ -65,17 +65,13 @@ _Nothing in progress. P1-2, P1-3 implementation, and P1-1 desk logic are complet
 ### P1 — ends of the loop
 
 - ⬜ **[UX] P1-3 (author; awaiting real evidence)** Collect and assess two weeks of real writing using a dated baseline, day-7/day-14 backups and the revised `docs/proving-the-core.md` protocol. The author confirmed no two-week backups are available (2026-12-14). Synthetic validation and protocol review are complete in `docs/p1-3-evidence-review.md`; they establish no real-use improvement. Topic/blank comparisons remain inconclusive until each has enough observed starts, regardless of weeks elapsed.
-- ⬜ **[UX+Dev] Count failed starts (author decision first)** On this device only, count drafts opened and left before any word; the ledger cannot see them today (5% of starts for seasoned personas, 20–30% for novices in the synthetic study).
 
 - ⬜ **[UX] P1-1 weekly maintenance (author)** First review completed 2026-12-14: 12 frames and three verdicts explicitly accepted and applied. On the next weekly review, run `npm run topics:review`, inspect remaining reuse (currently 5/4/4 topics on three questions), and record ~3 source-grounded verdicts as warranted. `data/frame-candidates.md` retains the accepted packet and evidence; frames remain author-owned.
 - ⬜ **[UX] P1-4 (author; was on hold since 2026-11-11)** Long-session comfort on the desk (T5 replaced the open white canvas on 2026-12-14, so earlier impressions no longer count): three ≥25-minute real writing sessions (one with sound, one in the evening), five questions logged per session in `docs/comfort-log.md`; cut or halve any motion named distracting twice, otherwise close. Run before any theme work. Critique §5 P1-4.
-- ⬜ **[UX+Dev] P1-5** Ghost live quality and carried questions: 18-reading sampling rubric (5 lenses + Editor's slip × 3 real drafts) recorded in `GHOST_VALIDATION.md`, tightening `GHOST_SYSTEM` where under 75% pass; add **Keep this question** on slip questions, appending to the Park note without touching prose. Critique §5 P1-5.
+- ⬜ **[UX+Dev] P1-5 real Query quality (author evidence needed)** Assess 18 readings (5 lenses + Editor's slip × 3 real drafts) using `GHOST_VALIDATION.md` and `docs/query-reading-sample.csv`; 0/18 assessed. Tighten `GHOST_SYSTEM` only for observed failures when fewer than 14/18 pass. Keep this question and provenance are implemented; live quality is unclaimed. Critique §5 P1-5.
 
 ### P1 — from the 2026-12-13 competitive research ([page](./docs/research-award-writing-tools-2026-12-13.html))
 
-- ⬜ **[UX+Dev] Research idea 3 → P1-2** Add **Listen** to Read through with the browser's built-in `speechSynthesis`: current paragraph highlighted, Space pauses, hidden when no voices exist, nothing sent. (Speechify, Apple Design Award 2025, Inclusivity.)
-- ⬜ **[UX+Dev] Research idea 1 → P1-2/P1-3** After a copy-for-Medium or copy-for-LinkedIn, ask once whether it was published; save the destination and an optional post link on the draft and show it in the drawer and Read through. Keep the copy-and-open handoff; Medium API access is unconfirmed. (Ulysses, Apple Design Award 2016.)
-- ⬜ **[UX+Dev] Research idea 2 → P1-5** When building Keep this question, store kept questions as `from: "ghost"`, render them with the margin-query mark and "Query asked", and leave them out of exports by default. (iA Writer Authorship.)
 
 ### P2 — from the 2026-12-13 competitive research
 
@@ -115,6 +111,16 @@ Root cause: the theme was defined by props (typewriter, plume, diary), not one s
 ---
 
 ## ✅ Completed
+
+- ✅ **2026-12-14 [UX+Dev] Remaining approved P1 development**
+  ```text
+  Complete private publishing and read-through controls
+
+  Retain empty starts and record departures in the local draft ledger.
+  Add local-voice Listen, publication confirmation and kept Query notes.
+  Preserve metadata in backups and prepare the real-reading rubric.
+  ```
+  Empty blank starts survive recovery; unique pre-word departures and author-confirmed publications are reported by the ledger. Listen uses local voices only, highlights paragraphs, pauses with Space and cancels on exit. Publication is asked once per draft, with later manual recording and optional links in Read through and the drawer. Kept questions append Park, retain Query provenance and stay out of manuscript exports. Build, 11 P1, 6 draft and 12 Query tests pass; disposable browser checks cover controls, persistence, unchanged prose, local-only voice hiding and 320px overflow. Existing synthetic backup still runs through the ledger; this is compatibility evidence only. Mock speech does not establish audible voice quality. Real 18-reading sampling and author evidence remain pending. Local changes, uncommitted.
 
 - ✅ **2026-12-14 [UX] P1-1 first author-approved editorial review**
   ```text

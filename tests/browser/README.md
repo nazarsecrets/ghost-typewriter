@@ -20,3 +20,10 @@ successful events only, no-AI reading, preserved focus, legacy view recovery,
 backup metadata, later-session writing, overflow copy and 320px layout.
 These targeted checks supplement the unit checks run in Pages. The broader
 P2 editor smoke suite remains separate work.
+
+Remaining P1 controls (disposable profile, mocked local speech, no provider call):
+`playwright_cli.sh -s=p1remaining run-code --filename tests/browser/p1-remaining.js`
+with the local app at port 5173. Covers empty departure, publication confirmation
+and reload, local speech/highlight/Space/cleanup, remote-only hiding, kept Query
+provenance with untouched prose, and 320px overflow. Mocked speech establishes
+control behavior, not audible OS voice quality.

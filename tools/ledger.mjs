@@ -52,7 +52,7 @@ export function summarize(drafts) {
       if (!week.ids.has(d.id)) { week.ids.add(d.id); week[entry]++; }
     }
   }
-  return { drafts: drafts.length, entries, weeks: [...weeks].sort(([a], [b]) => a.localeCompare(b)).map(([week, row]) => ({ week, pieces: row.ids.size, topic: row.topic, blank: row.blank, unknown: row.unknown })), firstWordSamples: latencies.length,
+  return { failedStarts: drafts.filter(d => d.leftBeforeWordAt).length, observedStarts: drafts.filter(d => d.createdAt).length, confirmedPublications: drafts.reduce((n, d) => n + (d.publications?.length ?? 0), 0), drafts: drafts.length, entries, weeks: [...weeks].sort(([a], [b]) => a.localeCompare(b)).map(([week, row]) => ({ week, pieces: row.ids.size, topic: row.topic, blank: row.blank, unknown: row.unknown })), firstWordSamples: latencies.length,
     medianFirstWordSeconds: median(latencies),
     firstWordByWeek: [...byWeek].sort(([a], [b]) => a.localeCompare(b)).map(([week, xs]) => ({ week, samples: xs.length, medianSeconds: median(xs) })),
     firstWordByEntry: { topic: { samples: byEntry.topic.length, medianSeconds: median(byEntry.topic) }, blank: { samples: byEntry.blank.length, medianSeconds: median(byEntry.blank) } },
@@ -63,7 +63,7 @@ export function report(result) {
   const rows = ['Private draft ledger (this backup only; weeks start Monday, UTC)', '', 'Distinct manuscripts copied or downloaded per week:'];
   if (!result.weeks.length) rows.push('No recorded handoffs.');
   for (const row of result.weeks) rows.push(`${row.week}: ${row.pieces} (topic ${row.topic}, blank ${row.blank}, unknown ${row.unknown})`);
-  rows.push('', `Draft entry: topic ${result.entries.topic}, blank ${result.entries.blank}, unknown ${result.entries.unknown}`,
+  rows.push('', `Observed starts left before any body word: ${result.failedStarts} of ${result.observedStarts} (unique drafts; later writing does not erase an earlier departure)`, `Author-confirmed publications: ${result.confirmedPublications}`, `Draft entry: topic ${result.entries.topic}, blank ${result.entries.blank}, unknown ${result.entries.unknown}`,
     `Median entry to first word: ${result.medianFirstWordSeconds === null ? 'unknown' : `${result.medianFirstWordSeconds.toFixed(1)} seconds`} (${result.firstWordSamples} known samples)`,
     `Continued in a later writing session: ${result.continued} of ${result.eligible}${result.continuedPercent === null ? '' : ` (${result.continuedPercent.toFixed(1)}%)`}`,
     `  of drafts begun ${MATURE_DAYS}+ days before the latest activity: ${result.matureContinued} of ${result.matureEligible}`,
@@ -72,6 +72,7 @@ export function report(result) {
     `Successful Ghost readings: ${result.readings} across ${result.knownReadings} drafts with recorded counts`, '',
     'Handoffs are not confirmed publications. Repeat handoffs count once per draft per week.',
     'Earlier drafts have unknown creation/first-word/session history. No dates are inferred.',
+    'Departure tracking starts with this version; missing historical departures are unknown, not evidence of successful starts.',
     'A later writing session means a new app load followed by a prose edit, not just reopening a draft.',
     'Deleted drafts and activity outside this backup are unavailable. Today visits and topic rotations are not recorded.');
   return rows.join('\n');
