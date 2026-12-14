@@ -30,7 +30,7 @@ wrong (questions in `docs/comfort-log.md`).
 
 | Element | Where | Default | Evidence | Keep-or-cut rule |
 | --- | --- | --- | --- | --- |
-| The writing line (caret held at 30%, settles on pause) | `focusParagraph` | On | Comfort Q4 (high, right or low) | **Core, not theme.** Never cut; retune the 30% if it's called high or low twice. |
+| The writing line (caret held at 50%, 34% on phones; ratchet feed on wraps) | `focusParagraph` | On | Comfort Q4 (high, right or low) | **Core, not theme.** Never cut; retune the 30% if it's called high or low twice. |
 | Paragraph quieting (1 / 0.82 / 0.68) | `quietParagraph` | On | Comfort Q1, Q5 | Named twice: raise the floor to 0.82. |
 | Line guide notch following the typing point (`typingPoint`) | `src/motion.ts`, `.platen-guide` | On | Comfort Q1, Q5 | Named once: stop it moving per key (it jumps on pause). Named twice: remove the guide. |
 | Carriage-return cue: guide slides to the margin, margin stop glows (`carriageReturn`) | `src/motion.ts` | On; eases during flow | Comfort Q2 | Named once: drop the glow. Named twice: guide jumps instead of sliding. |

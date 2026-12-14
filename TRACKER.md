@@ -83,6 +83,7 @@ _Nothing in progress. P1-2, P1-3 implementation, and P1-1 desk logic are complet
 Root cause: the theme was defined by props (typewriter, plume, diary), not one scene. T1, T2, T3 and T5 are built; T4 (evidence) runs in the background and now judges the desk. Guardrail for every step: never rename storage keys (`svr-ghostwriter-session`, `svr-ghostwriter-drafts`, other `svr-ghostwriter-*`); a rename changes display text only. Use `impeccable`/`unslop` on this app, not `hallmark` (new sites only).
 
 - ⬜ **[UX] T2 follow-up (author)** Review the proposed Enchanted Diary recast as a paper stock of the same machine (note at the top of `ENCHANTED_DIARY_PLAN.md`) before Diary Phase 1 resumes. Optionally run `/impeccable document` to generate a full `DESIGN.md` that links `docs/metaphor-system.md`.
+- ⬜ **[UX] T5d Re-record the README clip** `docs/media/writing-line.webm` still shows the 30% line and the white canvas; re-record it on the desk with the centred line and a Preview step.
 - ⬜ **[UX+Dev] T5b Query's slip beside the paragraph** Open the editor's slip in the right margin beside the paragraph it read, tied by a dotted leader, with that paragraph faintly highlighted (proposal artboard "Query's slip in the margin"); today it still opens as a card above the trigger. Build with P1-5, GSAP rules unchanged.
 - ⬜ **[UX+Dev] T5c Reflect and Read through on the desk** Reflect (Guides) still uses the old full-width page with browser bullets and checkboxes; bring its angles into the same typed-bracket style and decide whether Reflect keeps its own paper grain. Read through stays a clean reading page.
 - ⬜ **[UX+Dev] V1 Voice input (author decision first)** OS dictation already works in every theme because the sheet is plain text fields (macOS: press Fn twice or the Dictation key; Windows: Win+H; iOS and Android: the keyboard's microphone). A built-in **Dictate** key would use the browser's Web Speech API: Chrome sends audio to Google's servers, Safari to Apple's, Firefox has no support. Decide whether to add it, opt-in with that disclosure, inserting through the same paragraph model so any theme gets it.
@@ -112,6 +113,68 @@ Root cause: the theme was defined by props (typewriter, plume, diary), not one s
 ---
 
 ## ✅ Completed
+
+- ✅ **2026-12-14 [UX+Dev] T5 Drop the blank lead-in in Preview**
+  ```text
+  Collapse the blank paper above the title while previewing
+
+  The lead-in above the title exists only so a short draft's first line
+  can reach the platen. In Preview it left a wide empty band between
+  the toolbar and the title. Apply it only while writing, and scroll
+  by the change in padding so the text being read holds still.
+  ```
+  Chromium at 1288×727 and 1288×1100: in Preview the title sits 36–55px below the sheet's top edge instead of 90–276px; reading the third paragraph, its position is unchanged on entering Preview (or moves up at most 34px when the page is already near the top); Esc returns every paragraph to its exact writing position. `npm run build` passes, `npm run ghost:check` 12/12, `tests/browser/p1-publishing.js` and `p1-recovery.js` pass.
+
+- ✅ **2026-12-14 [UX+Dev] T5 Even spacing around Preview**
+  ```text
+  Keep one Preview label and show previewing as a pressed state
+
+  The toggle flipped between Preview and Keep writing, so it carried a
+  fixed width that left a gap before it. It now always reads Preview,
+  is underlined and aria-pressed while the paper is off the platen, and
+  takes only the width of its label. Only the word is underlined, not
+  the Esc key cap.
+  ```
+  Chromium at 1440px: 24px between Export and Preview and between Preview and Read through, in both states; width stays 73px, so nothing shifts under a click; at 1288px every toolbar item and the sheet (284–1004px) measure identical in writing and preview. Pressing it again returns focus to the paragraph. `npm run build` passes, `npm run ghost:check` 12/12, `tests/browser/p1-publishing.js` and `p1-recovery.js` pass.
+
+- ✅ **2026-12-14 [UX+Dev] T5 Paper reaches the pinned toolbar**
+  ```text
+  Let the sheet run up to the pinned toolbar without a fade
+
+  Remove the desk's top fade and turn the space that lets a new draft
+  begin near the writing line into blank paper at the top of the sheet,
+  so the paper always meets the pinned toolbar instead of leaving a
+  strip of desk and a washed-out title above the text.
+  ```
+  Chromium at 1440px and 390px: on a new draft the sheet's top edge sits exactly at the toolbar's bottom (124px and 129px) with the first line still on the platen; editing the first paragraph of a long draft keeps the title at full ink up to the toolbar; at the last paragraph the sheet runs under the toolbar. `npm run build` passes, `npm run ghost:check` 12/12, `tests/browser/p1-publishing.js` and `p1-recovery.js` pass. Older paragraphs still quiet (0.82 / 0.68); only the fade is gone.
+
+- ✅ **2026-12-14 [UX+Dev] T5 Pin the document toolbar on the desk**
+  ```text
+  Keep the document toolbar pinned and readable while writing
+
+  The save state, word count, Export and Preview row scrolled with the
+  page and sat under the desk's top fade, so it vanished whenever a
+  paragraph had focus. Pin it under the header at full strength, start
+  the fade at its measured bottom edge, give the header the desk colour
+  so no text shows behind it, and fit the row into two short lines on
+  phones.
+  ```
+  Chromium at 1440px and 390px while writing: toolbar pinned (desktop 64–124px; phone 108–173px under the copy slug line), "All changes saved" at full opacity and topmost at its position; 4 paragraphs remain visible above the platen on desktop. `npm run build` passes, `npm run ghost:check` 12/12, `tests/browser/p1-publishing.js` and `p1-recovery.js` pass. The header itself still rests while typing; only the toolbar is held at full strength.
+
+- ✅ **2026-12-14 [UX+Dev] T5 Centred writing line and Preview (Esc)**
+  ```text
+  Centre the writing line and add a Preview mode on Esc
+
+  Hold the line being typed at the middle of the screen (34% on phones,
+  clear of the keyboard) so three or four paragraphs stay visible above
+  the platen, and start a new sheet at the writing line so the paper
+  lengthens upward as it is typed. Esc, or the toolbar's Preview
+  button, takes the paper off the platen to read the whole sheet at
+  full ink with free scrolling; Esc again, Keep writing, or a click on
+  the text returns to the same paragraph and caret. The toggle keeps a
+  fixed width so the toolbar never shifts under a click.
+  ```
+  Chromium checks at 1440px and 390px: a new draft opens with the sheet starting at the platen; after five paragraphs 4–5 are visible above it (2 on a phone); Esc previews with focus off the paper and the label reading Keep writing; Esc again restores caret 77/77 with the line 8px above the scale on both sizes (the phone needed the return feed deferred one frame and longer trailing paper, both fixed). `npm run build` passes, `npm run ghost:check` 12/12, `tests/browser/p1-publishing.js` and `p1-recovery.js` pass (publishing first caught the toggle shifting Export mid-click, now fixed). Judgement on distraction is in the session notes: centring is the common choice in focus editors and the desk covers the lower half, so the cost is low; phones stay higher for the keyboard. Long-session comfort is still T4's to judge (comfort Q4 asks high, right or low).
 
 - ✅ **2026-12-14 [UX+Dev] T5 The desk**
   ```text

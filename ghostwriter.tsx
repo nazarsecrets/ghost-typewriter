@@ -583,8 +583,22 @@ export default function Ghostwriter() {
     element.focus({ preventScroll: true });
     const selection = savedSelection.current;
     if (selection?.index === activeParagraph) element.setSelectionRange(selection.start, selection.end);
-    focusParagraph(element, caretOffset(element));
+    // Measure after the browser has settled focus and selection, or its own
+    // caret-into-view scroll leaves the line short of the platen.
+    requestAnimationFrame(() => focusParagraph(element, caretOffset(element)));
   }
+
+  // The blank lead-in above the title exists only so a short draft's first line
+  // can reach the platen; preview drops it. Hold the page still while it
+  // collapses or returns, so the text being read does not jump.
+  const leadIn = useRef<number | null>(null);
+  useLayoutEffect(() => {
+    const sheet = appRef.current?.querySelector<HTMLElement>(".manuscript");
+    if (view !== "write" || !sheet) { leadIn.current = null; return; }
+    const pad = parseFloat(getComputedStyle(sheet).paddingTop) || 0;
+    if (leadIn.current !== null && pad !== leadIn.current) window.scrollBy(0, pad - leadIn.current);
+    leadIn.current = pad;
+  }, [atPlaten, view]);
 
   useLayoutEffect(() => {
     if (view !== "write") return;
@@ -606,7 +620,12 @@ export default function Ghostwriter() {
 
   useEffect(() => {
     if (view !== "write") { setAtPlaten(false); setTyping(false); return; }
-    const atPaper = () => setAtPlaten(document.activeElement?.classList.contains("manuscript-paragraph") ?? false);
+    const atPaper = () => {
+      const writing = document.activeElement?.classList.contains("manuscript-paragraph") ?? false;
+      setAtPlaten(writing);
+      // Off the platen (preview, a menu, Query) the header is fully present.
+      if (!writing) setTyping(false);
+    };
     const leave = () => requestAnimationFrame(atPaper);
     const sync = () => { if (document.activeElement?.classList.contains("manuscript-paragraph")) alignDesk(); };
     const strike = (event: globalThis.KeyboardEvent) => {
@@ -1062,7 +1081,7 @@ export default function Ghostwriter() {
             </div> : null}
             {copyMessage ? <span className="export-feedback" role="status">{copyMessage}</span> : null}
           </div>
-          <button type="button" className="preview-toggle" aria-keyshortcuts="Escape" onPointerDown={event => event.preventDefault()} onClick={() => atPlaten ? (document.activeElement as HTMLElement | null)?.blur() : keepWriting()}>{atPlaten ? "Preview" : "Keep writing"} <kbd>Esc</kbd></button>
+          <button type="button" className="preview-toggle" aria-pressed={!atPlaten} aria-keyshortcuts="Escape" title={atPlaten ? "Preview the whole sheet (Esc)" : "Back to writing (Esc)"} onPointerDown={event => event.preventDefault()} onClick={() => atPlaten ? (document.activeElement as HTMLElement | null)?.blur() : keepWriting()}><span>Preview</span> <kbd>Esc</kbd></button>
           <button onClick={readThrough}>Read through</button>
           <button onClick={startBlank}>New draft</button>
         </div>
@@ -1077,7 +1096,6 @@ export default function Ghostwriter() {
         <div className="paragraphs" role="group" aria-label="Manuscript">{paragraphs.map((paragraph, index) => <ParagraphEditor key={index} value={paragraph} index={index} activeIndex={activeParagraph} paragraphCount={paragraphs.length} soundOn={soundOn} register={registerParagraph} onActivate={setActiveParagraph} onChange={updateParagraph} onEnter={addParagraph} onMergeBackward={mergeBackward} onMergeForward={mergeForward} onMoveCaret={moveCaret} onSelection={rememberSelection} />)}</div>
       </section>
     </main>
-      <div className="desk-feed" aria-hidden="true" />
       <div className="desk-platen" aria-hidden="true">
         <div className="platen-scale"><span className="platen-stop" /></div>
         <div className="platen-guide" ref={guidePointRef}><i /></div>

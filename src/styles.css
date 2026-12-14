@@ -140,7 +140,7 @@ html:has(.app[data-theme="typewriter"].view-write) { background: #f3f5f2; }
   width: min(720px, calc(100% - 48px));
   min-height: 130vh;
   margin-inline: auto;
-  padding: clamp(28px, 5vh, 56px) var(--sheet-pad, 64px) 72vh;
+  padding: clamp(28px, 5vh, 56px) var(--sheet-pad, 64px) 90vh;
   box-sizing: border-box;
   background: var(--sheet);
   box-shadow: 0 0 0 1px var(--rule);
@@ -373,13 +373,12 @@ html:has(.app[data-theme="typewriter"].view-write) { background: #f3f5f2; }
    The line being typed sits on the platen at the writing line; everything
    written has been fed up past it. Decoration only: never focusable, never in
    the way of a pointer, and measured from the text (alignDesk). */
-.app.view-write .app-header { background: transparent; backdrop-filter: none; border-bottom-color: transparent; }
+.app.view-write .app-header { background: var(--paper); backdrop-filter: none; border-bottom-color: transparent; }
 .app.view-write .app-header > * { transition: opacity .4s ease; }
 .app.is-typing .app-header > * { opacity: .16; }
 .app.is-typing .app-header:focus-within > * { opacity: 1; }
-.desk-feed, .desk-platen, .desk-apron { position: fixed; pointer-events: none; opacity: 0; transition: opacity .3s ease; }
-.at-platen .desk-feed, .at-platen .desk-platen, .at-platen .desk-apron { opacity: 1; }
-.desk-feed { inset: 0 0 auto; z-index: 25; height: calc(var(--platen-top, 30vh) * .5); background: linear-gradient(var(--paper) 30%, color-mix(in srgb, var(--paper) 0%, transparent)); }
+.desk-platen, .desk-apron { position: fixed; pointer-events: none; opacity: 0; transition: opacity .3s ease; }
+.at-platen .desk-platen, .at-platen .desk-apron { opacity: 1; }
 .desk-platen { z-index: 25; top: var(--platen-top, 30vh); left: calc(var(--text-left, 0px) - var(--sheet-pad)); width: calc(var(--text-width, 600px) + 2 * var(--sheet-pad)); }
 .platen-scale { position: relative; height: 12px; background: linear-gradient(#e9ebe7, #c4c8c0); box-shadow: 0 1px 0 #9aa096; }
 .platen-scale::before, .platen-scale::after { content: ""; position: absolute; left: var(--sheet-pad); right: var(--sheet-pad); top: 2px; }
@@ -419,13 +418,38 @@ html:has(.app[data-theme="typewriter"].view-write) { background: #f3f5f2; }
   .platen-roller span { display: none; }
 }
 @media (max-width: 760px) { .platen-roller { height: 34px; border-radius: 6px; } .desk-apron { top: calc(var(--platen-top, 30vh) + 46px); } }
-@media (forced-colors: active) { .desk-feed, .desk-apron, .platen-guide { display: none; } }
-@media print { .desk-feed, .desk-platen, .desk-apron, .copy-holder { display: none; } .manuscript { box-shadow: none; } }
-/* The sheet is fed in from the platen: a new draft begins at the writing line
-   and the paper lengthens upward as it is typed, like an A4 sheet unrolling. */
-.app.view-write .manuscript { margin-top: max(0px, calc(var(--writing-anchor, 50vh) - 330px)); }
+@media (forced-colors: active) { .desk-apron, .platen-guide { display: none; } }
+@media print { .desk-platen, .desk-apron, .copy-holder { display: none; } .manuscript { box-shadow: none; } }
+/* The paper always reaches the pinned toolbar: no desk gap and no fade above it.
+   A new draft still begins near the writing line, because the room above the
+   title is blank paper rather than desk. */
+.app.view-write .writing-shell { padding-top: 64px; }
+.app.view-write.at-platen .manuscript { padding-top: max(clamp(28px, 5vh, 56px), calc(var(--writing-anchor, 50vh) - 274px)); }
 /* Preview (Esc): the paper is off the platen, so every paragraph reads at full ink
    and the page scrolls freely. */
 .app.view-write:not(.at-platen) .manuscript-paragraph { opacity: 1 !important; }
+/* One label in both states, so nothing beside it shifts under a click; pressed
+   (underlined) while the paper is off the platen. */
+.preview-toggle { white-space: nowrap; }
+.preview-toggle[aria-pressed="true"] > span { text-decoration: underline; text-underline-offset: 4px; }
 .preview-toggle kbd { margin-left: 4px; padding: 0 4px; border: 1px solid var(--rule); border-radius: 3px; color: var(--graphite); font: 10px "IBM Plex Mono", ui-monospace, monospace; }
 @media (hover: none) { .preview-toggle kbd { display: none; } }
+/* The document toolbar (save state, words, Export, Preview) stays pinned under
+   the header at full strength: the save state matters most while writing, so
+   the top fade and the resting header never cover it. */
+.app.view-write .document-toolbar { position: sticky; top: 64px; z-index: 28; background: var(--paper); }
+@media (max-width: 1239px) { .app.view-write:has(.copy-holder) .document-toolbar { top: 108px; } }
+@media (max-width: 760px) {
+  .app.view-write .document-toolbar { padding: 8px 16px; gap: 4px 16px; }
+  .app.view-write .document-toolbar > div { gap: 4px 16px; }
+}
+@media (max-width: 760px) {
+  /* Little sheet shows above the platen on a phone: keep the fade to a lip and
+     the toolbar to two short rows. */
+  .preview-toggle kbd { display: none; }
+}
+@media (max-width: 760px) {
+  .app.view-write .document-toolbar { justify-content: flex-start; gap: 2px 14px; }
+  .app.view-write .document-toolbar > div { display: contents; }
+}
+@media (max-width: 760px) { .app.view-write .document-toolbar > span, .app.view-write .document-toolbar > div > span { align-self: center; } }
