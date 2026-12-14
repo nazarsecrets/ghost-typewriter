@@ -626,8 +626,9 @@ export default function Ghostwriter() {
       focusParagraph(element, offset, true);
     } else if (offset > previous.offset) {
       const line = parseFloat(getComputedStyle(element).lineHeight) || 36;
-      const lines = focusParagraph(element, offset, offset - previous.offset > line * 4);
-      if (lines && soundOn) playRatchet(lines);
+      const largeJump = offset - previous.offset > line * 4;
+      const lines = focusParagraph(element, offset, largeJump);
+      if (lines && soundOn && !largeJump) playRatchet(lines);
     }
     lastCaret.current = { index: activeParagraph, offset };
   }, [paragraphs, activeParagraph, view, atPlaten, alignDesk, soundOn]);

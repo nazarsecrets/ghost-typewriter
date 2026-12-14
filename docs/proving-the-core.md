@@ -12,15 +12,30 @@ element the evidence doesn't support. It combines two tasks that already exist:
 
 These come from `npm run ledger -- <backup.json>` at the end of each week:
 
-| Signal | Ledger line | Healthy after two weeks |
+| Signal | Ledger line | Provisional interpretation after two real weeks |
 | --- | --- | --- |
-| Pieces handed off | Distinct manuscripts copied or downloaded per week | At least one in **week 2** (the week-2 return) |
-| Coming back | Continued in a later writing session | Half or more of eligible drafts |
-| Getting started | Median entry to first word | Under 60 seconds, and no worse in week 2 than week 1 |
+| Pieces handed off | Distinct manuscripts copied or downloaded per week | At least one across the observed two-week window; retain the weekly breakdown |
+| Coming back | Continuation cohort with first words 3+ days before latest activity | Report numerator and denominator; ≥50% is a working target, not reliable evidence with a small cohort |
+| Getting started | Median entry to first word | Working target under 60 seconds; show sample count. Week-to-week comparison is descriptive and needs at least three starts in each week |
+| Topic versus blank | Entry-to-first-word split | Exploratory only once each route has at least three timed starts; otherwise inconclusive |
 
-These are the author's own targets for a personal tool, not benchmarks. A synthetic rehearsal (`docs/synthetic-ledger-study.md`, 2026-12-14) found the week-2-only hand-off and the week-to-week start comparison too noisy for two weeks of one writer, and proposes amendments for the author to accept or reject before day 14. If the
-core fails, fix the core first (topics, Read through, Query) before touching the
-theme: a theme can't rescue a tool you don't return to.
+These are provisional targets for a personal tool, not benchmarks or claims of
+improvement. The [synthetic review](./p1-3-evidence-review.md) completed on
+2026-12-14 replaces the week-2-only handoff rule and the mandatory no-worse-in-
+week-2 clause. It validates the measurement procedure, not Carriage's outcomes.
+Six to eight weeks is a checkpoint for the topic/blank split, not a guarantee of
+enough observations. Three samples per route does not establish a causal effect.
+
+The author confirmed no real two-week backups are available as of 2026-12-14;
+the real run has not been completed. If the observed core appears weak, examine
+the actual drafts and missing data before attributing it to a feature or theme.
+A sparse sample is inconclusive, not automatically a product failure.
+
+The ledger summarizes all retained history, in Monday-start UTC weeks. Record
+the run's actual start/end timestamps beside its baseline. Exclude baseline
+activity and inspect event dates in partial boundary weeks; a fourteen-day run
+can span three calendar weeks. Lifetime medians are not automatically study-
+window medians. Keep raw backups so the observed-window assessment is auditable.
 
 ## 2. Theme inventory and keep-or-cut rule
 
@@ -30,7 +45,7 @@ wrong (questions in `docs/comfort-log.md`).
 
 | Element | Where | Default | Evidence | Keep-or-cut rule |
 | --- | --- | --- | --- | --- |
-| The writing line (caret held at 50%, 34% on phones; ratchet feed on wraps) | `focusParagraph` | On | Comfort Q4 (high, right or low) | **Core, not theme.** Never cut; retune the 30% if it's called high or low twice. |
+| The writing line (caret held at 50%, 34% on phones; ratchet feed on wraps) | `focusParagraph` | On | Comfort Q4 (high, right or low) | **Core, not theme.** Never cut; retune the current anchor if it's called high or low twice. |
 | Paragraph quieting (1 / 0.82 / 0.68) | `quietParagraph` | On | Comfort Q1, Q5 | Named twice: raise the floor to 0.82. |
 | Line guide notch following the typing point (`typingPoint`) | `src/motion.ts`, `.platen-guide` | On | Comfort Q1, Q5 | Named once: stop it moving per key (it jumps on pause). Named twice: remove the guide. |
 | Carriage-return cue: guide slides to the margin, margin stop glows (`carriageReturn`) | `src/motion.ts` | On; eases during flow | Comfort Q2 | Named once: drop the glow. Named twice: guide jumps instead of sliding. |
@@ -63,8 +78,11 @@ Two rules hold for every element:
 | Day 7 | Back up, run the ledger, paste the summary into the log's ledger section. | 5 min |
 | Day 14 | Back up, run the ledger, paste the summary. Apply the keep-or-cut rules above. | 15 min |
 
-After day 14, record each decision in `TRACKER.md` (one line per element: kept,
-halved or cut, and why), then close P1-3, P1-4 and T4 together.
+After day 14, record the observed-window assessment and each supported decision
+in `TRACKER.md` (kept, halved, cut or inconclusive, and why). Close P1-3 only
+after real ledger evidence has been assessed. P1-4 and T4 also require the real
+comfort sessions; synthetic results close neither item. Extend collection when
+the evidence cannot support a decision.
 
 ## 4. Limits of this evidence
 

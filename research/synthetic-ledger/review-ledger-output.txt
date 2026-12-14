@@ -1,0 +1,130 @@
+SYNTHETIC BACKUPS ONLY — no real-use outcomes or publications established.
+
+=== Seasoned · steady (synthetic) ===
+
+> svr-ghostwriter@0.1.0 ledger
+> node --import tsx tools/ledger.mjs research/synthetic-ledger/backups/seasoned-steady.json
+
+Private draft ledger (this backup only; weeks start Monday, UTC)
+
+Distinct manuscripts copied or downloaded per week:
+2026-12-14: 2 (topic 1, blank 1, unknown 0)
+2026-12-21: 1 (topic 1, blank 0, unknown 0)
+
+Draft entry: topic 2, blank 2, unknown 0
+Median entry to first word: 33.3 seconds (4 known samples)
+Continued in a later writing session: 4 of 4 (100.0%)
+  of drafts begun 3+ days before the latest activity: 4 of 4
+Entry to first word by week begun:
+  2026-12-14: 34.3 seconds (3 samples)
+  2026-12-21: 32.4 seconds (1 sample)
+Entry to first word, topic vs blank: topic 33.3 s (2), blank 70.3 s (2) - too few to compare (3 each needed)
+Successful Ghost readings: 2 across 4 drafts with recorded counts
+
+Handoffs are not confirmed publications. Repeat handoffs count once per draft per week.
+Earlier drafts have unknown creation/first-word/session history. No dates are inferred.
+A later writing session means a new app load followed by a prose edit, not just reopening a draft.
+Deleted drafts and activity outside this backup are unavailable. Today visits and topic rotations are not recorded.
+
+
+=== Seasoned · blank page (synthetic) ===
+
+> svr-ghostwriter@0.1.0 ledger
+> node --import tsx tools/ledger.mjs research/synthetic-ledger/backups/seasoned-blank.json
+
+Private draft ledger (this backup only; weeks start Monday, UTC)
+
+Distinct manuscripts copied or downloaded per week:
+No recorded handoffs.
+
+Draft entry: topic 0, blank 4, unknown 0
+Median entry to first word: 19.6 seconds (4 known samples)
+Continued in a later writing session: 1 of 4 (25.0%)
+  of drafts begun 3+ days before the latest activity: 1 of 3
+Entry to first word by week begun:
+  2026-12-14: 29.8 seconds (3 samples)
+  2026-12-21: 9.5 seconds (1 sample)
+Entry to first word, topic vs blank: topic unknown (0), blank 19.6 s (4) - too few to compare (3 each needed)
+Successful Ghost readings: 0 across 4 drafts with recorded counts
+
+Handoffs are not confirmed publications. Repeat handoffs count once per draft per week.
+Earlier drafts have unknown creation/first-word/session history. No dates are inferred.
+A later writing session means a new app load followed by a prose edit, not just reopening a draft.
+Deleted drafts and activity outside this backup are unavailable. Today visits and topic rotations are not recorded.
+
+
+=== Novice · topic-led (synthetic) ===
+
+> svr-ghostwriter@0.1.0 ledger
+> node --import tsx tools/ledger.mjs research/synthetic-ledger/backups/novice-topic.json
+
+Private draft ledger (this backup only; weeks start Monday, UTC)
+
+Distinct manuscripts copied or downloaded per week:
+No recorded handoffs.
+
+Draft entry: topic 5, blank 0, unknown 0
+Median entry to first word: 22.8 seconds (5 known samples)
+Continued in a later writing session: 2 of 5 (40.0%)
+  of drafts begun 3+ days before the latest activity: 1 of 4
+Entry to first word by week begun:
+  2026-12-14: 25.7 seconds (3 samples)
+  2026-12-21: 20.7 seconds (2 samples)
+Entry to first word, topic vs blank: topic 22.8 s (5), blank unknown (0) - too few to compare (3 each needed)
+Successful Ghost readings: 2 across 5 drafts with recorded counts
+
+Handoffs are not confirmed publications. Repeat handoffs count once per draft per week.
+Earlier drafts have unknown creation/first-word/session history. No dates are inferred.
+A later writing session means a new app load followed by a prose edit, not just reopening a draft.
+Deleted drafts and activity outside this backup are unavailable. Today visits and topic rotations are not recorded.
+
+
+=== Novice · sporadic (synthetic) ===
+
+> svr-ghostwriter@0.1.0 ledger
+> node --import tsx tools/ledger.mjs research/synthetic-ledger/backups/novice-sporadic.json
+
+Private draft ledger (this backup only; weeks start Monday, UTC)
+
+Distinct manuscripts copied or downloaded per week:
+No recorded handoffs.
+
+Draft entry: topic 0, blank 1, unknown 0
+Median entry to first word: 89.1 seconds (1 known samples)
+Continued in a later writing session: 1 of 1 (100.0%)
+  of drafts begun 3+ days before the latest activity: 1 of 1
+Entry to first word by week begun:
+  2026-12-21: 89.1 seconds (1 sample)
+Entry to first word, topic vs blank: topic unknown (0), blank 89.1 s (1) - too few to compare (3 each needed)
+Successful Ghost readings: 0 across 1 drafts with recorded counts
+
+Handoffs are not confirmed publications. Repeat handoffs count once per draft per week.
+Earlier drafts have unknown creation/first-word/session history. No dates are inferred.
+A later writing session means a new app load followed by a prose edit, not just reopening a draft.
+Deleted drafts and activity outside this backup are unavailable. Today visits and topic rotations are not recorded.
+
+
+=== Returning · legacy drafts (synthetic) ===
+
+> svr-ghostwriter@0.1.0 ledger
+> node --import tsx tools/ledger.mjs research/synthetic-ledger/backups/returning-legacy.json
+
+Private draft ledger (this backup only; weeks start Monday, UTC)
+
+Distinct manuscripts copied or downloaded per week:
+No recorded handoffs.
+
+Draft entry: topic 0, blank 1, unknown 4
+Median entry to first word: 79.6 seconds (1 known samples)
+Continued in a later writing session: 1 of 1 (100.0%)
+  of drafts begun 3+ days before the latest activity: 1 of 1
+Entry to first word by week begun:
+  2026-12-14: 79.6 seconds (1 sample)
+Entry to first word, topic vs blank: topic unknown (0), blank 79.6 s (1) - too few to compare (3 each needed)
+Successful Ghost readings: 1 across 1 drafts with recorded counts
+
+Handoffs are not confirmed publications. Repeat handoffs count once per draft per week.
+Earlier drafts have unknown creation/first-word/session history. No dates are inferred.
+A later writing session means a new app load followed by a prose edit, not just reopening a draft.
+Deleted drafts and activity outside this backup are unavailable. Today visits and topic rotations are not recorded.
+

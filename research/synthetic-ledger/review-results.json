@@ -1,0 +1,300 @@
+{
+  "synthetic": true,
+  "reviewedAt": "2026-12-14",
+  "exactReproduction": true,
+  "runsPerPersonaPerHorizon": 2000,
+  "sampleBackups": [
+    {
+      "persona": "Seasoned · steady",
+      "file": "research/synthetic-ledger/backups/seasoned-steady.json",
+      "drafts": 4,
+      "entries": {
+        "topic": 2,
+        "blank": 2,
+        "unknown": 0
+      },
+      "weeks": [
+        {
+          "week": "2026-12-14",
+          "pieces": 2,
+          "topic": 1,
+          "blank": 1,
+          "unknown": 0
+        },
+        {
+          "week": "2026-12-21",
+          "pieces": 1,
+          "topic": 1,
+          "blank": 0,
+          "unknown": 0
+        }
+      ],
+      "firstWordSamples": 4,
+      "medianFirstWordSeconds": 33.318,
+      "firstWordByWeek": [
+        {
+          "week": "2026-12-14",
+          "samples": 3,
+          "medianSeconds": 34.268
+        },
+        {
+          "week": "2026-12-21",
+          "samples": 1,
+          "medianSeconds": 32.368
+        }
+      ],
+      "firstWordByEntry": {
+        "topic": {
+          "samples": 2,
+          "medianSeconds": 33.318
+        },
+        "blank": {
+          "samples": 2,
+          "medianSeconds": 70.316
+        }
+      },
+      "matureContinued": 4,
+      "matureEligible": 4,
+      "continued": 4,
+      "eligible": 4,
+      "continuedPercent": 100,
+      "readings": 2,
+      "knownReadings": 4
+    },
+    {
+      "persona": "Seasoned · blank page",
+      "file": "research/synthetic-ledger/backups/seasoned-blank.json",
+      "drafts": 4,
+      "entries": {
+        "topic": 0,
+        "blank": 4,
+        "unknown": 0
+      },
+      "weeks": [],
+      "firstWordSamples": 4,
+      "medianFirstWordSeconds": 19.627000000000002,
+      "firstWordByWeek": [
+        {
+          "week": "2026-12-14",
+          "samples": 3,
+          "medianSeconds": 29.762
+        },
+        {
+          "week": "2026-12-21",
+          "samples": 1,
+          "medianSeconds": 9.492
+        }
+      ],
+      "firstWordByEntry": {
+        "topic": {
+          "samples": 0,
+          "medianSeconds": null
+        },
+        "blank": {
+          "samples": 4,
+          "medianSeconds": 19.627000000000002
+        }
+      },
+      "matureContinued": 1,
+      "matureEligible": 3,
+      "continued": 1,
+      "eligible": 4,
+      "continuedPercent": 25,
+      "readings": 0,
+      "knownReadings": 4
+    },
+    {
+      "persona": "Novice · topic-led",
+      "file": "research/synthetic-ledger/backups/novice-topic.json",
+      "drafts": 5,
+      "entries": {
+        "topic": 5,
+        "blank": 0,
+        "unknown": 0
+      },
+      "weeks": [],
+      "firstWordSamples": 5,
+      "medianFirstWordSeconds": 22.806,
+      "firstWordByWeek": [
+        {
+          "week": "2026-12-14",
+          "samples": 3,
+          "medianSeconds": 25.656
+        },
+        {
+          "week": "2026-12-21",
+          "samples": 2,
+          "medianSeconds": 20.682000000000002
+        }
+      ],
+      "firstWordByEntry": {
+        "topic": {
+          "samples": 5,
+          "medianSeconds": 22.806
+        },
+        "blank": {
+          "samples": 0,
+          "medianSeconds": null
+        }
+      },
+      "matureContinued": 1,
+      "matureEligible": 4,
+      "continued": 2,
+      "eligible": 5,
+      "continuedPercent": 40,
+      "readings": 2,
+      "knownReadings": 5
+    },
+    {
+      "persona": "Novice · sporadic",
+      "file": "research/synthetic-ledger/backups/novice-sporadic.json",
+      "drafts": 1,
+      "entries": {
+        "topic": 0,
+        "blank": 1,
+        "unknown": 0
+      },
+      "weeks": [],
+      "firstWordSamples": 1,
+      "medianFirstWordSeconds": 89.052,
+      "firstWordByWeek": [
+        {
+          "week": "2026-12-21",
+          "samples": 1,
+          "medianSeconds": 89.052
+        }
+      ],
+      "firstWordByEntry": {
+        "topic": {
+          "samples": 0,
+          "medianSeconds": null
+        },
+        "blank": {
+          "samples": 1,
+          "medianSeconds": 89.052
+        }
+      },
+      "matureContinued": 1,
+      "matureEligible": 1,
+      "continued": 1,
+      "eligible": 1,
+      "continuedPercent": 100,
+      "readings": 0,
+      "knownReadings": 1
+    },
+    {
+      "persona": "Returning · legacy drafts",
+      "file": "research/synthetic-ledger/backups/returning-legacy.json",
+      "drafts": 5,
+      "entries": {
+        "topic": 0,
+        "blank": 1,
+        "unknown": 4
+      },
+      "weeks": [],
+      "firstWordSamples": 1,
+      "medianFirstWordSeconds": 79.595,
+      "firstWordByWeek": [
+        {
+          "week": "2026-12-14",
+          "samples": 1,
+          "medianSeconds": 79.595
+        }
+      ],
+      "firstWordByEntry": {
+        "topic": {
+          "samples": 0,
+          "medianSeconds": null
+        },
+        "blank": {
+          "samples": 1,
+          "medianSeconds": 79.595
+        }
+      },
+      "matureContinued": 1,
+      "matureEligible": 1,
+      "continued": 1,
+      "eligible": 1,
+      "continuedPercent": 100,
+      "readings": 1,
+      "knownReadings": 1
+    }
+  ],
+  "horizonCoverage": [
+    {
+      "persona": "Seasoned · steady",
+      "days": 14,
+      "runsWithThreeTimedStartsPerEntryPercent": 4
+    },
+    {
+      "persona": "Seasoned · steady",
+      "days": 42,
+      "runsWithThreeTimedStartsPerEntryPercent": 76
+    },
+    {
+      "persona": "Seasoned · steady",
+      "days": 56,
+      "runsWithThreeTimedStartsPerEntryPercent": 91
+    },
+    {
+      "persona": "Seasoned · blank page",
+      "days": 14,
+      "runsWithThreeTimedStartsPerEntryPercent": 0
+    },
+    {
+      "persona": "Seasoned · blank page",
+      "days": 42,
+      "runsWithThreeTimedStartsPerEntryPercent": 13
+    },
+    {
+      "persona": "Seasoned · blank page",
+      "days": 56,
+      "runsWithThreeTimedStartsPerEntryPercent": 24
+    },
+    {
+      "persona": "Novice · topic-led",
+      "days": 14,
+      "runsWithThreeTimedStartsPerEntryPercent": 0
+    },
+    {
+      "persona": "Novice · topic-led",
+      "days": 42,
+      "runsWithThreeTimedStartsPerEntryPercent": 9
+    },
+    {
+      "persona": "Novice · topic-led",
+      "days": 56,
+      "runsWithThreeTimedStartsPerEntryPercent": 17
+    },
+    {
+      "persona": "Novice · sporadic",
+      "days": 14,
+      "runsWithThreeTimedStartsPerEntryPercent": 0
+    },
+    {
+      "persona": "Novice · sporadic",
+      "days": 42,
+      "runsWithThreeTimedStartsPerEntryPercent": 8
+    },
+    {
+      "persona": "Novice · sporadic",
+      "days": 56,
+      "runsWithThreeTimedStartsPerEntryPercent": 19
+    },
+    {
+      "persona": "Returning · legacy drafts",
+      "days": 14,
+      "runsWithThreeTimedStartsPerEntryPercent": 0
+    },
+    {
+      "persona": "Returning · legacy drafts",
+      "days": 42,
+      "runsWithThreeTimedStartsPerEntryPercent": 26
+    },
+    {
+      "persona": "Returning · legacy drafts",
+      "days": 56,
+      "runsWithThreeTimedStartsPerEntryPercent": 50
+    }
+  ]
+}

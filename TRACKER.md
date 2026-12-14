@@ -42,7 +42,7 @@ copy holder, labelled frame) are built locally and uncommitted. Author evidence
 
 ## 🔄 In progress
 
-- 🔄 **2026-12-14 [Dev]** Diagnose and fix writing-line/caret misalignment while typing on the desk, including wrapping and paragraph changes.
+
 
 
 _Nothing in progress. P1-2, P1-3 implementation, and P1-1 desk logic are complete locally; author evidence and calibration remain pending._
@@ -62,8 +62,7 @@ _Nothing in progress. P1-2, P1-3 implementation, and P1-1 desk logic are complet
 
 ### P1 — ends of the loop
 
-- ⬜ **[UX] P1-3 (author)** Collect two weeks of real writing and run `npm run ledger -- <backup.json>` to assess exported pieces, topic versus blank entry, first-word latency and later-session continuation. Implementation is complete; no real-use outcome improvement is claimed. A synthetic rehearsal ran 2026-12-14 (`docs/synthetic-ledger-study.md`); it validates the ledger, not outcomes, so this real run remains.
-- ⬜ **[UX] P1-3 protocol amendments (author decision)** Accept or reject the synthetic study's proposals for `docs/proving-the-core.md` §1: hand-off across both weeks, start rule on the median only, coming back on drafts begun 3+ days earlier, topic versus blank moved to a six-to-eight-week window.
+- ⬜ **[UX] P1-3 (author; awaiting real evidence)** Collect and assess two weeks of real writing using a dated baseline, day-7/day-14 backups and the revised `docs/proving-the-core.md` protocol. The author confirmed no two-week backups are available (2026-12-14). Synthetic validation and protocol review are complete in `docs/p1-3-evidence-review.md`; they establish no real-use improvement. Topic/blank comparisons remain inconclusive until each has enough observed starts, regardless of weeks elapsed.
 - ⬜ **[UX+Dev] Count failed starts (author decision first)** On this device only, count drafts opened and left before any word; the ledger cannot see them today (5% of starts for seasoned personas, 20–30% for novices in the synthetic study).
 
 - ⬜ **[UX] P1-1 (author)** Frames and verdicts: an agent may draft candidate frames into `data/frame-candidates.md` for the author to accept or strike (frames stay author-owned); the author runs `npm run topics:review` weekly and records ~3 verdicts in `data/editorial-verdicts.json` (still empty). Every accepted provocation needs five guide lines in `src/writingGuideCopy.json`. Replaces the earlier separate frames and verdicts items.
@@ -115,6 +114,27 @@ Root cause: the theme was defined by props (typewriter, plume, diary), not one s
 ---
 
 ## ✅ Completed
+
+- ✅ **2026-12-14 [UX] P1-3 synthetic review and protocol**
+  ```text
+  Verify synthetic ledger findings and refine the real-use protocol
+
+  Reproduce stored simulations and run all five sample backup ledgers.
+  Check six- and eight-week sample coverage and document its limits.
+  Use both-week handoffs and sample-aware interpretation in the protocol.
+  Keep the real-use outcome item open until actual backups exist.
+  ```
+  `research/synthetic-ledger/review.mjs` exactly reproduces five personas × 2,000 original runs; every sample passes the real parser and ledger CLI. Extra horizon checks show only 17–50% of eight-week runs for four personas reach three starts per entry route (91% for the steady mixed-entry persona), so six-to-eight weeks is a checkpoint, not sufficiency. All 9 P1 tests pass. Results, CLI outputs and decisions are linked from `docs/p1-3-evidence-review.md`; protocol amendments applied, failed-start tracking still requires a separate decision. The author has no real two-week backups, so P1-3 real outcomes and comfort validation remain pending. Next action confirmed: author desk trial and dated real baseline.
+
+- ✅ **2026-12-14 [Dev]**
+  ```text
+  Align live typing with the desk writing line
+
+  Align new and resumed paragraphs after the sheet layout changes.
+  Correct native caret scrolling after paste without waiting for a pause.
+  Retain short ratchet feeds and keep large-paste corrections silent.
+  ```
+  Reproduced continuous typing at y=870 with a centre target of y=450; the corrected case stays at y=450 during typing. Build and 12 Ghost/motion checks pass. `tests/browser/writing-line.js` passes 16 scenarios: continuous typing, paragraph return, paste plus typing and Preview return at 1440px/390px with normal/reduced motion; settled caret positions are within 2px of the desktop/compact anchors before the 600ms pause. Screenshots: `output/playwright/writing-line-{1440,390}-{no-preference,reduce}.png`. Existing author desk trial remains the next action; no comfort claim is inferred.
 
 - ✅ **2026-12-14 [UX+Dev] P1-3 synthetic rehearsal and ledger splits**
   ```text

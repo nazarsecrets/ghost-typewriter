@@ -440,7 +440,7 @@ Memory, Tension, Outcome, System, and People are optional, topic-specific refere
 
 
 - The line being written returns to the middle of the viewport (50%; 34% on screens up to 760px, to stay clear of the on-screen keyboard). Changed from 30% on 2026-12-14 by author decision so 3–4 paragraphs stay visible above it, as on a long-form reading page.
-- The target position is `writingAnchor()` in `src/motion.ts` (`WRITING_ANCHOR` 0.5, `WRITING_ANCHOR_COMPACT` 0.34). A wrapped line feeds at once in ratchet steps; anything else settles on a ~600ms pause rather than on every keystroke.
+- The target position is `writingAnchor()` in `src/motion.ts` (`WRITING_ANCHOR` 0.5, `WRITING_ANCHOR_COMPACT` 0.34). Entering a paragraph or resuming writing aligns immediately after the sheet layout settles, so ongoing typing cannot cancel its initial position. A wrapped line feeds in brief ratchet steps; other small adjustments settle on a ~600ms pause. Large paste/native caret-scroll displacement is corrected immediately.
 - A new sheet begins at the writing line and lengthens upward as it is typed.
 - Editing inside an earlier paragraph rests that paragraph's **last** line on the writing line, so the text after the caret stays visible above the platen; a paragraph too tall for the space keeps the caret line in view instead.
 - **Preview:** Esc in the manuscript (or the toolbar's **Preview** button) takes the paper off the platen: the platen and desk cover hide, every paragraph is at full ink and the page scrolls freely. Esc again, pressing **Preview** again (it shows as pressed while previewing), or a click on the text returns to the same paragraph and caret.

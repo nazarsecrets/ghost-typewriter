@@ -113,3 +113,16 @@ These personas are guesses shaped to cover the audience, not fitted to anyone.
 The study can show that a rule is too noisy for two weeks; it cannot show what a
 real writer's numbers are, or whether Carriage changes them. A one-writer
 verdict stays provisional (protocol §4).
+
+
+## Review completed — 2026-12-14
+
+[The evidence review](./p1-3-evidence-review.md) exactly reproduced the stored
+results and ran the ledger against all five sample backups. Additional six- and
+eight-week simulations qualify the earlier horizon suggestion: only 17–50% of
+runs for four of the five assumed personas reach three starts per route after
+eight weeks (91% for the steady mixed-entry persona). Calendar duration alone
+is insufficient. The next real-run protocol now uses handoffs across both weeks,
+shows cohort/sample counts, makes weekly comparisons conditional, and treats
+sparse results as inconclusive. Failed-start instrumentation remains a separate
+decision. The author has no real two-week backups; real outcomes remain pending.
