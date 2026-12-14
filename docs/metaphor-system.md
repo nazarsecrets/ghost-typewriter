@@ -10,9 +10,9 @@ another era of writing (no quills, inkwells, scrolls or enchanted books).
 
 | Actor | Prop | What it means in the product | Where it shows |
 | --- | --- | --- | --- |
-| **Me** (the writer) | The typewriter: carriage, strike, return | Writing moves forward and the line you are typing stays still while the page moves past it | The writing line (caret held at 30%), `paperImpulse`, `carriageReturn`, opt-in key and carriage sounds |
+| **Me** (the writer) | The typewriter: sheet, platen, line guide, carriage return | The line you type rests on the platen; what you have written is fed up past it | The writing line (caret held at 30%), the desk's platen and ratchet feed, the line guide and margin stop (`typingPoint`, `carriageReturn`), opt-in key, ratchet and carriage sounds |
 | **Query** (the editor) | The margin query: a circled question tied to the text by a leader | Query asks questions in the margin and never writes in your text | The trigger mark, the editor's slip, frame checks, lenses |
-| **The World** | The morning edition on the desk | Current material arrives as an edition you read, then put down | Today: lead story, quieter signals, sync line, sources |
+| **The World** | The morning edition on the desk, and the copy you clip beside the machine | Current material arrives as an edition you read; the piece you chose sits in the copy holder while you type | Today: lead story, quieter signals, sync line, sources; Write: the copy holder (topic and angles) |
 
 ## Rules
 

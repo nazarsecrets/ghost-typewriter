@@ -1,6 +1,6 @@
 # Proving the core, not the theme (T4)
 
-_Set up 2026-12-14. Runs in the background for two weeks of real writing. Owner: the author._
+_Set up 2026-12-14; inventory updated the same day for the desk (T5). Runs in the background for two weeks of real writing. Owner: the author._
 
 Carriage stands or falls on its core: you start writing quickly, keep coming back,
 and hand finished pieces off to publish. The typewriter theme is there to serve
@@ -32,9 +32,12 @@ wrong (questions in `docs/comfort-log.md`).
 | --- | --- | --- | --- | --- |
 | The writing line (caret held at 30%, settles on pause) | `focusParagraph` | On | Comfort Q4 (high, right or low) | **Core, not theme.** Never cut; retune the 30% if it's called high or low twice. |
 | Paragraph quieting (1 / 0.82 / 0.68) | `quietParagraph` | On | Comfort Q1, Q5 | Named twice: raise the floor to 0.82. |
-| Key-strike step (`paperImpulse`) | `src/motion.ts` | On; eases during flow (T3) | Comfort Q1, Q5 | Named once: halve it. Named twice: remove it. |
-| Return carriage shift (8px, `carriageReturn`) | `src/motion.ts` | On | Comfort Q2 | Named once: halve to 4px. Named twice: remove it. |
-| Sheet lift on Return (`--sheet-lift`) | `src/styles.css` | On | Comfort Q2 | Goes with the carriage shift. |
+| Line guide notch following the typing point (`typingPoint`) | `src/motion.ts`, `.platen-guide` | On | Comfort Q1, Q5 | Named once: stop it moving per key (it jumps on pause). Named twice: remove the guide. |
+| Carriage-return cue: guide slides to the margin, margin stop glows (`carriageReturn`) | `src/motion.ts` | On; eases during flow | Comfort Q2 | Named once: drop the glow. Named twice: guide jumps instead of sliding. |
+| The desk: platen, paper scale, knobs and the cover below the platen | `src/styles.css` (`.desk-*`) | On while a paragraph has focus | Comfort Q4, Q5 | Named once: drop the knobs and soften the roller. Named twice: keep only the scale line at the writing line. |
+| Ratchet feed on wrapped lines (stepped scroll + tick) | `focusParagraph`, `playRatchet` | On (tick only with Sound) | Comfort Q1, Q3 | Named twice: feed glides instead of stepping. |
+| Header resting while typing | `.is-typing` | On | Comfort Q5 | Named once: keep the header at full strength. |
+| Copy holder (topic and angles beside the sheet; slug line on narrow screens) | `ghostwriter.tsx` | On for topic drafts | Comfort Q5; whether angles get marked | Named once on phones: hide the slug line until tapped. |
 | Key and Return sounds | `public/typewriter-*.wav` | **Off** (opt-in) | Comfort Q3; the sound session | Turned off mid-session twice: keep it opt-in and say so; never make it default. |
 | Guide overstrike (stepped strike-through) | `guideOverstrike` | On mark | Comfort Q5 | Named once: replace with a plain check. |
 | Reflect paper grain | `--paper-grain` | On in Reflect | Comfort Q5 | Named once: remove it (the only texture). |

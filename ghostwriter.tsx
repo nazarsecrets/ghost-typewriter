@@ -2,13 +2,13 @@ import { draftWithHistory, draftState, historyOf, recordHandoff, type DraftHisto
 import { publishingContent, linkedInCount } from "./src/publishing";
 import { mergeDrafts, parseBackup, restoreParagraphs, retainDraftTimestamp, type Draft } from "./src/drafts";
 import { lazy, Suspense, useCallback, useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent } from "react";
-import { carriageReturn, guideOverstrike, recedeGuides, enterWritingMode, focusParagraph, paperImpulse, pathwayEnter, pathwayExit, quietParagraph, strikeOf } from "./src/motion";
+import { carriageReturn, guideOverstrike, recedeGuides, enterWritingMode, focusParagraph, noteStrike, pathwayEnter, pathwayExit, quietParagraph, strikeOf, typingPoint, writingAnchor } from "./src/motion";
 import { advanceDeskOffset, loadTopics as loadTopicDesk, syncStatus, type DisplayTopic, type EditorialLens, type TopicResult } from "./src/topicSource";
 
 import { measureCaret } from "./src/caret";
-import { stopWritingScroll } from "./src/motion";
+import { stopWritingGlide, stopWritingScroll } from "./src/motion";
 import { writingGuides } from "./src/writingGuides";
-import { enableTypewriterSound, muteTypewriterSound, playTypewriterSound, prepareTypewriterSound } from "./src/typewriterAudio";
+import { enableTypewriterSound, muteTypewriterSound, playRatchet, playTypewriterSound, prepareTypewriterSound } from "./src/typewriterAudio";
 
 import { initialGhost, type GhostState } from "./src/ghostModel";
 const Ghost = lazy(() => import("./src/Ghost"));
@@ -169,6 +169,10 @@ function caretOffset(element: HTMLTextAreaElement) {
   return measureCaret(element).offsetY;
 }
 
+/** Set by a paragraph split so the next typing-point move is the carriage
+ * returning to the margin rather than a one-character step. */
+let carriagePending = false;
+
 type ParagraphEditorProps = {
   value: string; index: number; activeIndex: number; paragraphCount: number; soundOn: boolean;
   register: (index: number, element: HTMLTextAreaElement | null) => void;
@@ -236,12 +240,15 @@ function ParagraphEditor({ value, index, activeIndex, paragraphCount, soundOn, r
     const { key } = event;
     if (key.length !== 1 && key !== "Backspace" && key !== "Delete") return;
     const strike = strikeOf(key);
-    paperImpulse(localRef.current, strike);
+    noteStrike();
     if (soundOn) playTypewriterSound(strike);
   }
 
   function handleKeyDown(event: KeyboardEvent<HTMLTextAreaElement>) {
-    stopWritingScroll();
+    // Esc rolls the paper out to preview the whole sheet; Esc again, or a
+    // click on the text, puts it back on the platen where it was.
+    if (event.key === "Escape" && !event.nativeEvent.isComposing) { event.preventDefault(); event.currentTarget.blur(); return; }
+    stopWritingGlide();
     mechanicalResponse(event);
     const start = event.currentTarget.selectionStart;
     const end = event.currentTarget.selectionEnd;
@@ -251,7 +258,8 @@ function ParagraphEditor({ value, index, activeIndex, paragraphCount, soundOn, r
       // Only a real paragraph split earns the carriage cue, after committing
       // the edit. Soft line breaks, IME and title navigation stay silent.
       if (!event.ctrlKey && !event.metaKey && !event.altKey) {
-        carriageReturn(localRef.current?.closest(".manuscript") as HTMLElement | null);
+        carriagePending = true;
+        carriageReturn(document.querySelector<HTMLElement>(".platen-stop"));
         if (soundOn) playTypewriterSound("return");
       }
       return;
@@ -301,6 +309,14 @@ export default function Ghostwriter() {
   const [guidesFolded, setGuidesFolded] = useState(false);
   const guideSetRef = useRef<HTMLDivElement | null>(null);
   const [openGuide, setOpenGuide] = useState<string | null>(null);
+  // The desk (2026-12-14): the platen shows while a paragraph has focus, and the
+  // header rests while keys are being struck until the pointer moves.
+  const [atPlaten, setAtPlaten] = useState(false);
+  const [typing, setTyping] = useState(false);
+  const [copyOpen, setCopyOpen] = useState<string | null>(null);
+  const appRef = useRef<HTMLDivElement | null>(null);
+  const guidePointRef = useRef<HTMLDivElement | null>(null);
+  const lastCaret = useRef<{ index: number; offset: number } | null>(null);
   const openGuideRef = useRef<HTMLParagraphElement | null>(null);
   const [mode, setMode] = useState<Mode>(restored.current.mode);
   const [tone, setTone] = useState<Tone>(restored.current.tone);
@@ -543,6 +559,94 @@ export default function Ghostwriter() {
     return () => window.clearTimeout(timer);
   }, [view, activeParagraph, paragraphs]);
 
+  // The desk: the platen sits just under the writing line and the line guide's
+  // notch over the typing point. Both are measured from the text, which stays
+  // authoritative; nothing here delays a keystroke.
+  const alignDesk = useCallback((returning = false) => {
+    const app = appRef.current;
+    const element = paragraphRefs.current.get(activeParagraph);
+    if (!app || !element) return;
+    const caret = measureCaret(element);
+    const box = element.getBoundingClientRect();
+    const anchor = Math.round(window.innerHeight * writingAnchor());
+    app.style.setProperty("--writing-anchor", `${anchor}px`);
+    app.style.setProperty("--platen-top", `${Math.round(anchor + caret.lineHeight + 6)}px`);
+    app.style.setProperty("--text-left", `${Math.round(box.left)}px`);
+    app.style.setProperty("--text-width", `${Math.round(box.width)}px`);
+    typingPoint(guidePointRef.current, caret.x - box.left, returning);
+  }, [activeParagraph]);
+
+  /** Put the paper back on the platen at the paragraph and caret left off. */
+  function keepWriting() {
+    const element = paragraphRefs.current.get(activeParagraph);
+    if (!element) return;
+    element.focus({ preventScroll: true });
+    const selection = savedSelection.current;
+    if (selection?.index === activeParagraph) element.setSelectionRange(selection.start, selection.end);
+    focusParagraph(element, caretOffset(element));
+  }
+
+  useLayoutEffect(() => {
+    if (view !== "write") return;
+    const element = paragraphRefs.current.get(activeParagraph);
+    if (!element || document.activeElement !== element) { lastCaret.current = null; return; }
+    const offset = caretOffset(element);
+    const previous = lastCaret.current;
+    // A wrapped line feeds the sheet at once, so the new line is never typed
+    // under the platen; settling on a pause still handles everything else.
+    if (previous && previous.index === activeParagraph && offset > previous.offset) {
+      const lines = focusParagraph(element, offset);
+      if (lines && soundOn) playRatchet(lines);
+    }
+    lastCaret.current = { index: activeParagraph, offset };
+    const returning = carriagePending;
+    carriagePending = false;
+    alignDesk(returning);
+  }, [paragraphs, activeParagraph, view, alignDesk, soundOn]);
+
+  useEffect(() => {
+    if (view !== "write") { setAtPlaten(false); setTyping(false); return; }
+    const atPaper = () => setAtPlaten(document.activeElement?.classList.contains("manuscript-paragraph") ?? false);
+    const leave = () => requestAnimationFrame(atPaper);
+    const sync = () => { if (document.activeElement?.classList.contains("manuscript-paragraph")) alignDesk(); };
+    const strike = (event: globalThis.KeyboardEvent) => {
+      if ((event.target as HTMLElement | null)?.classList?.contains("manuscript-paragraph") && (event.key.length === 1 || event.key === "Enter")) setTyping(true);
+    };
+    let origin: { x: number; y: number } | null = null;
+    const pointer = (event: PointerEvent) => {
+      if (!origin) { origin = { x: event.clientX, y: event.clientY }; return; }
+      if (Math.hypot(event.clientX - origin.x, event.clientY - origin.y) > 6) { setTyping(false); origin = null; }
+    };
+    const resume = (event: globalThis.KeyboardEvent) => {
+      if (event.key !== "Escape" || event.defaultPrevented) return;
+      const active = document.activeElement;
+      if (active && active !== document.body && !active.closest(".writing-shell")) return;
+      if (document.querySelector(".draft-drawer, .ghost-paper, .export-popover")) return;
+      event.preventDefault();
+      keepWriting();
+    };
+    const wake = (event: FocusEvent) => { if (!(event.target as HTMLElement | null)?.classList?.contains("manuscript-paragraph")) setTyping(false); };
+    atPaper();
+    document.addEventListener("focusin", atPaper);
+    document.addEventListener("focusin", wake);
+    document.addEventListener("focusout", leave);
+    document.addEventListener("selectionchange", sync);
+    document.addEventListener("keydown", strike);
+    document.addEventListener("keydown", resume);
+    document.addEventListener("pointermove", pointer);
+    window.addEventListener("resize", sync);
+    return () => {
+      document.removeEventListener("focusin", atPaper);
+      document.removeEventListener("focusin", wake);
+      document.removeEventListener("focusout", leave);
+      document.removeEventListener("selectionchange", sync);
+      document.removeEventListener("keydown", strike);
+      document.removeEventListener("keydown", resume);
+      document.removeEventListener("pointermove", pointer);
+      window.removeEventListener("resize", sync);
+    };
+  }, [view, alignDesk]);
+
   // The drafts drawer is a modal dialog: focus enters it, stays inside while it is
   // open, and returns to the control that opened it.
   useEffect(() => {
@@ -693,7 +797,7 @@ export default function Ghostwriter() {
   }
 
   function updateParagraph(index: number, value: string) {
-    stopWritingScroll();
+    stopWritingGlide();
     const history = histories.current.get(draftId);
     if (value.trim() && !manuscript.trim() && history?.createdAt && !history.firstWordAt) {
       histories.current.set(draftId, { ...history, firstWordAt: new Date().toISOString() });
@@ -826,7 +930,7 @@ export default function Ghostwriter() {
   const saveTimeLabel = savedAt ? `Saved on this device at ${new Date(savedAt).toLocaleTimeString()}` : "Saved on this device";
   const soundControl = <button className="sound-toggle" type="button" aria-pressed={soundOn} disabled={soundPending} onClick={() => void toggleSound()}>{soundOn ? "Sound on" : "Sound off"}</button>;
 
-  return <div className={`app view-${view}`} data-theme="typewriter">
+  return <div ref={appRef} className={`app view-${view}${atPlaten ? " at-platen" : ""}${typing ? " is-typing" : ""}`} data-theme="typewriter">
     <a className="skip-link" href="#main-content">Skip to main content</a>
     <header className="app-header">
       <button className="wordmark" onClick={() => setView("today")}><span>SVR</span><i>/</i><span>Carriage</span></button>
@@ -958,6 +1062,7 @@ export default function Ghostwriter() {
             </div> : null}
             {copyMessage ? <span className="export-feedback" role="status">{copyMessage}</span> : null}
           </div>
+          <button type="button" className="preview-toggle" aria-keyshortcuts="Escape" onPointerDown={event => event.preventDefault()} onClick={() => atPlaten ? (document.activeElement as HTMLElement | null)?.blur() : keepWriting()}>{atPlaten ? "Preview" : "Keep writing"} <kbd>Esc</kbd></button>
           <button onClick={readThrough}>Read through</button>
           <button onClick={startBlank}>New draft</button>
         </div>
@@ -967,11 +1072,32 @@ export default function Ghostwriter() {
         <h1 className="visually-hidden">{title || "Untitled manuscript"}</h1>
         <ManuscriptTitle value={title} onChange={setTitle} onEnter={() => paragraphRefs.current.get(0)?.focus()} />
         <time className="manuscript-date" dateTime={savedAt ?? undefined}>{manuscriptDateLabel}</time>
-        {selectedTopic ? <details className="writing-context"><summary>Writing from · {editorialLens(selectedTopic)}</summary><p>{topicPrompt(selectedTopic)}</p><TopicProvenance topic={selectedTopic} /></details> : null}
+        {selectedTopic ? <details className="writing-context writing-from"><summary>Writing from · {editorialLens(selectedTopic)}</summary><p>{topicPrompt(selectedTopic)}</p><TopicProvenance topic={selectedTopic} /></details> : null}
         {Object.values(reflectionAnswers).some((answer) => answer?.trim()) ? <details className="writing-context"><summary>Your guide notes</summary>{Object.entries(reflectionAnswers).map(([label, answer]) => answer?.trim() ? <div key={label}><strong>{label}</strong><p>{answer}</p></div> : null)}</details> : null}
         <div className="paragraphs" role="group" aria-label="Manuscript">{paragraphs.map((paragraph, index) => <ParagraphEditor key={index} value={paragraph} index={index} activeIndex={activeParagraph} paragraphCount={paragraphs.length} soundOn={soundOn} register={registerParagraph} onActivate={setActiveParagraph} onChange={updateParagraph} onEnter={addParagraph} onMergeBackward={mergeBackward} onMergeForward={mergeForward} onMoveCaret={moveCaret} onSelection={rememberSelection} />)}</div>
       </section>
     </main>
+      <div className="desk-feed" aria-hidden="true" />
+      <div className="desk-platen" aria-hidden="true">
+        <div className="platen-scale"><span className="platen-stop" /></div>
+        <div className="platen-guide" ref={guidePointRef}><i /></div>
+        <div className="platen-roller"><span /><span /></div>
+      </div>
+      <div className="desk-apron" aria-hidden="true" />
+      {selectedTopic && guides.length ? <aside className="copy-holder" aria-label="Copy holder: this topic's angles">
+        <p className="copy-label">Copy · {editorialLens(selectedTopic)}</p>
+        <p className="copy-topic">{topicPrompt(selectedTopic)}</p>
+        <ul className="copy-angles">{guides.map(guide => {
+          const marked = guideChecks.includes(guide.label);
+          const open = copyOpen === guide.label;
+          return <li key={guide.label}>
+            <button type="button" className={`copy-angle${marked ? " is-marked" : ""}`} aria-expanded={open} onClick={() => setCopyOpen(open ? null : guide.label)}>
+              <span aria-hidden="true">[{marked ? "x" : "\u00a0"}]</span> {guide.label}{marked ? <span className="visually-hidden"> (explored)</span> : null}
+            </button>
+            {open ? <div className="copy-question"><p>{guide.text}</p><button type="button" onClick={() => setGuideChecks(current => marked ? current.filter(item => item !== guide.label) : [...current, guide.label])}>{marked ? "Unmark" : "Mark explored"}</button></div> : null}
+          </li>;
+        })}</ul>
+      </aside> : null}
       <Suspense fallback={null}><Ghost key={draftId} drafts={drafts} draftId={draftId} state={ghost} onChange={setGhost} onReading={() => { if (preserveDraft()) recordHistory(draftId, history => ({ ...history, ghostReadings: (history.ghostReadings ?? 0) + 1 })); }} title={title} paragraphs={paragraphs} guides={guides} prompted={Boolean(selectedTopic)} mode={mode} tone={tone} onMode={setMode} onTone={setTone} configured={__GHOST_CONFIGURED__} request={requestGhost} /></Suspense>
     </> : null}
 

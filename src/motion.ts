@@ -24,7 +24,12 @@ export function pathwayEnter(element: HTMLElement | null) {
 /** Tuning constants for the writing line, the product's signature rule: the
  * caret line holds at WRITING_ANCHOR of the viewport while the page moves, it
  * settles on a pause, and older paragraphs quiet (POC.md §2). */
-export const WRITING_ANCHOR = 0.3;
+export const WRITING_ANCHOR = 0.5;
+/** Phones keep the line higher so it stays clear of the on-screen keyboard. */
+export const WRITING_ANCHOR_COMPACT = 0.34;
+export function writingAnchor() {
+  return window.matchMedia("(max-width: 760px)").matches ? WRITING_ANCHOR_COMPACT : WRITING_ANCHOR;
+}
 export const OPACITY_ACTIVE = 1;
 export const OPACITY_PREVIOUS = 0.82;
 export const OPACITY_DISTANT = 0.68;
@@ -41,18 +46,33 @@ export function paragraphOpacity(distance: number) {
  * keeps the caret in place instead of pushing it toward the bottom.
  */
 let writingScroll: JSAnimation | null = null;
-export function stopWritingScroll() { writingScroll?.cancel(); writingScroll = null; }
+/** Up to this many lines, the sheet feeds in ratchet steps. */
+const RATCHET_LINES = 4;
+let ratcheting = false;
+export function stopWritingScroll() { writingScroll?.cancel(); writingScroll = null; ratcheting = false; }
+/** A keystroke cancels a long glide, but never a ratchet feed already under way:
+ * that feed is what keeps the next line off the platen. */
+export function stopWritingGlide() { if (!ratcheting) stopWritingScroll(); }
 
 export function focusParagraph(element: HTMLElement | null, caretOffset = 0) {
   stopWritingScroll();
-  if (!element) return;
+  if (!element) return 0;
   const scroller = document.scrollingElement as HTMLElement | null;
-  if (!scroller) return;
-  const target = Math.max(0, window.scrollY + element.getBoundingClientRect().top + caretOffset - window.innerHeight * WRITING_ANCHOR);
-  if (Math.abs(target - window.scrollY) < 1) return;
+  if (!scroller) return 0;
+  const target = Math.max(0, window.scrollY + element.getBoundingClientRect().top + caretOffset - window.innerHeight * writingAnchor());
+  const delta = target - window.scrollY;
+  if (Math.abs(delta) < 1) return 0;
+  const line = parseFloat(getComputedStyle(element).lineHeight) || 36;
+  const lines = Math.round(Math.abs(delta) / line);
   // The position is the rule; only the travel to it is motion.
-  if (reduceMotion()) { scroller.scrollTop = target; return; }
-  writingScroll = animate(scroller, { scrollTop: target, duration: 500, ease: "inOut(3)" });
+  if (reduceMotion()) { scroller.scrollTop = target; return delta > 0 ? lines : 0; }
+  // The desk feeds paper like a platen ratchet: a few lines step, notch by
+  // notch. A long jump (opening a draft, clicking far away) still glides.
+  ratcheting = lines >= 1 && lines <= RATCHET_LINES;
+  writingScroll = ratcheting
+    ? animate(scroller, { scrollTop: target, duration: 60 + lines * 55, ease: steps(lines * 2), onComplete: () => { ratcheting = false; } })
+    : animate(scroller, { scrollTop: target, duration: 500, ease: "inOut(3)" });
+  return delta > 0 && lines <= RATCHET_LINES ? lines : 0;
 }
 
 /**
@@ -72,28 +92,10 @@ export function enterWritingMode(element: HTMLElement | null) {
   animate(element, { opacity: [0, 1], scale: [0.985, 1], duration: 560, ease: "out(4)" });
 }
 
-/** How long a gap between keystrokes counts as deliberate rather than sustained
- * typing. A burst keeps a small pulse but never queues motion. */
-const DELIBERATE_GAP = 320;
-let impulse: JSAnimation | null = null;
-let lastStrike = 0;
 let flow: FlowState | null = null;
 
-/** Current sustained-flow scale; Return reads it without starting a stretch. */
-function currentFlow(now: number) {
-  return flow && now - flow.last < FLOW_BREAK ? flowScale(now - flow.start) : 1;
-}
-
-/** Different keys do different mechanical work (typewriting-feel.md §5). */
-export type Strike = "letter" | "punctuation" | "space" | "erase";
-const STRIKE: Record<Strike, { travel: number; dip: number; duration: number }> = {
-  letter: { travel: -1.4, dip: 0.7, duration: 120 },
-  punctuation: { travel: -1.8, dip: 1, duration: 105 },
-  space: { travel: -0.8, dip: 0.3, duration: 125 },
-  erase: { travel: 1.2, dip: 0.5, duration: 135 },
-};
-
 /** Classify a key the way the mechanism would, not the way the editor does. */
+export type Strike = "letter" | "punctuation" | "space" | "erase";
 export function strikeOf(key: string): Strike {
   if (key === "Backspace" || key === "Delete") return "erase";
   if (key === " " || key === "Spacebar") return "space";
@@ -101,46 +103,35 @@ export function strikeOf(key: string): Strike {
   return "letter";
 }
 
-/**
- * The active line takes a short horizontal step with a small downward impact.
- * Erase steps the other way. The larger sound-matched response stays local to
- * the line and fades down while typing quickly.
- *
- * Text is committed before this is called: the impulse observes typing, it
- * never gates it.
- */
-export function paperImpulse(element: HTMLElement | null, strike: Strike = "letter") {
-  if (!element || reduceMotion()) return;
-  const now = performance.now();
-  flow = strikeFlow(flow, now);
-  // Fast bursts soften the pulse; sustained writing eases it further (FR-4.5).
-  const weight = Math.max(0.45, Math.min(1, (now - lastStrike) / DELIBERATE_GAP)) * flowScale(now - flow.start);
-  lastStrike = now;
-  const { travel, dip, duration } = STRIKE[strike];
-  // Replace rather than queue, so fast typing cannot build a backlog.
-  impulse?.cancel();
-  impulse = animate(element, {
-    translateX: [0, travel * weight, 0],
-    translateY: [0, dip * weight, 0],
-    duration,
-    ease: "out(3)",
-  });
+/** Record a keystroke for sustained-flow quieting (FR-4.5). The text itself no
+ * longer moves on a strike: the line guide's notch follows the typing point. */
+export function noteStrike() { flow = strikeFlow(flow, performance.now()); }
+
+function currentFlow(now: number) {
+  return flow && now - flow.last < FLOW_BREAK ? flowScale(now - flow.start) : 1;
 }
 
-let carriage: JSAnimation | null = null;
-let surface: JSAnimation | null = null;
+/**
+ * Move the line guide's notch to the typing point. A strike steps it along the
+ * paper scale; a new paragraph sends it back to the margin like the carriage.
+ */
+export function typingPoint(guide: HTMLElement | null, x: number, returning = false) {
+  if (!guide) return;
+  guide.style.transition = reduceMotion() ? "none" : returning ? "transform 320ms cubic-bezier(.2,.8,.2,1)" : "transform 90ms steps(2, end)";
+  guide.style.transform = `translateX(${Math.round(x)}px)`;
+}
+
+let stopGlow: JSAnimation | null = null;
 
 /**
- * Return is the one keystroke that moves the sheet rather than the line. The
- * short rightward travel accompanies the recorded carriage sound while the
- * new paragraph and writing-position scroll remain native and immediate.
+ * A new paragraph is the one keystroke with its own visual: the margin stop on
+ * the paper scale glows once as the guide returns. It eases with sustained
+ * writing, and reduced motion shows nothing.
  */
-export function carriageReturn(paper: HTMLElement | null) {
-  if (!paper || reduceMotion()) return;
-  carriage?.cancel(); surface?.cancel();
-  const scale = currentFlow(performance.now());
-  carriage = animate(paper, { translateX: [0, 8 * scale, 0], duration: 340, ease: "out(3)" });
-  surface = animate(paper, { "--sheet-lift": [0, scale, 0], duration: 380, ease: "out(3)" });
+export function carriageReturn(marginStop: HTMLElement | null) {
+  if (!marginStop || reduceMotion()) return;
+  stopGlow?.cancel();
+  stopGlow = animate(marginStop, { opacity: [0, currentFlow(performance.now()), 0], duration: 420, ease: "out(2)" });
 }
 
 // Manual guide marks use a short stepped overstrike; text never moves.

@@ -6,7 +6,7 @@ block per comfort session (25 minutes or more of real writing), straight after._
 ## The five questions
 
 1. Did any motion pull your eye off the words? Which one?
-2. Did Return's shift ever feel like the page moved under you?
+2. Did the carriage-return cue (the guide sliding back, the margin stop) or the line-by-line feed ever pull at you?
 3. Did you turn sound off (or wish it were off) mid-session?
 4. By the end, did the writing line feel high, right or low?
 5. Would you remove anything? Name it.

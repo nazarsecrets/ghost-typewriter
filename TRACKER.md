@@ -19,17 +19,24 @@ date/label line and before the outcome (format in `CLAUDE.md` / `AGENTS.md`).
 
 _Last updated: 2026-12-14_
 
-**Priority order (from [the 2026-12-13 critique](./docs/critique-2026-12-13.md)):**
+**Priority order (from [the 2026-12-13 critique](./docs/critique-2026-12-13.md), re-ranked 2026-12-14):**
 P0 integrity → P1 the ends of the loop (curiosity in, published piece out,
-evidence it works) → P2 health that unblocks later work → P3 deferred. Each
-item below cites its critique section, which has the step-by-step plan and the
-done-when check.
+evidence it works) → P2 health that unblocks later work → P3 deferred. The theme
+track (T1–T5, one desk) is now built except the slip and Reflect; what remains of
+it is evidence (T4), not more theme. Each P item cites its critique section,
+which has the step-by-step plan and the done-when check.
+
+**Where things stand (2026-12-14):** P0 shipped. P1-2 and P1-3 built; P1-1 desk
+logic built. Theme: Carriage + Query names, margin-query mark, the writing line,
+sustained-flow quieting and the desk (platen, ratchet feed, carriage-return cue,
+copy holder, labelled frame) are built locally and uncommitted. Author evidence
+(P1-1 verdicts, P1-3 ledger, P1-4/T4 comfort) has not started.
 
 ---
 
 ## 🎯 Next action (do this next)
 
-**[UX+Dev] P1-5: Keep this question and validate Ghost.** Implement explicit question retention, then run the author-owned real-draft quality rubric. In parallel, the author can begin P1-4 comfort sessions, collect two weeks of P1-3 ledger evidence, and review P1-1 editorial verdicts. The three requested P1 implementations are complete locally; commits and deployment are not part of this task.
+**[UX] Author: try the desk, then start the two-week evidence run.** Write one real session on the desk (desktop with Sound on, and on a phone) and note anything that feels off; then commit the desk (T5) and begin the T4 protocol, which now judges the desk rather than the old canvas. Next build after that: **[UX+Dev] P1-5** (Keep this question and the Query quality rubric), which also brings Query's slip beside the paragraph (T5b).
 
 ---
 
@@ -56,14 +63,14 @@ _Nothing in progress. P1-2, P1-3 implementation, and P1-1 desk logic are complet
 - ⬜ **[UX] P1-3 (author)** Collect two weeks of real writing and run `npm run ledger -- <backup.json>` to assess exported pieces, topic versus blank entry, first-word latency and later-session continuation. Implementation is complete; no real-use outcome improvement is claimed.
 
 - ⬜ **[UX] P1-1 (author)** Frames and verdicts: an agent may draft candidate frames into `data/frame-candidates.md` for the author to accept or strike (frames stay author-owned); the author runs `npm run topics:review` weekly and records ~3 verdicts in `data/editorial-verdicts.json` (still empty). Every accepted provocation needs five guide lines in `src/writingGuideCopy.json`. Replaces the earlier separate frames and verdicts items.
-- ⬜ **[UX] P1-4 (author; was on hold since 2026-11-11)** Long-session comfort on the open white canvas: three ≥25-minute real writing sessions (one with sound, one in the evening), five questions logged per session in `docs/comfort-log.md`; cut or halve any motion named distracting twice, otherwise close. Run before any theme work. Critique §5 P1-4.
+- ⬜ **[UX] P1-4 (author; was on hold since 2026-11-11)** Long-session comfort on the desk (T5 replaced the open white canvas on 2026-12-14, so earlier impressions no longer count): three ≥25-minute real writing sessions (one with sound, one in the evening), five questions logged per session in `docs/comfort-log.md`; cut or halve any motion named distracting twice, otherwise close. Run before any theme work. Critique §5 P1-4.
 - ⬜ **[UX+Dev] P1-5** Ghost live quality and carried questions: 18-reading sampling rubric (5 lenses + Editor's slip × 3 real drafts) recorded in `GHOST_VALIDATION.md`, tightening `GHOST_SYSTEM` where under 75% pass; add **Keep this question** on slip questions, appending to the Park note without touching prose. Critique §5 P1-5.
 
 ### P1 — from the 2026-12-13 competitive research ([page](./docs/research-award-writing-tools-2026-12-13.html))
 
 - ⬜ **[UX+Dev] Research idea 3 → P1-2** Add **Listen** to Read through with the browser's built-in `speechSynthesis`: current paragraph highlighted, Space pauses, hidden when no voices exist, nothing sent. (Speechify, Apple Design Award 2025, Inclusivity.)
 - ⬜ **[UX+Dev] Research idea 1 → P1-2/P1-3** After a copy-for-Medium or copy-for-LinkedIn, ask once whether it was published; save the destination and an optional post link on the draft and show it in the drawer and Read through. Keep the copy-and-open handoff; Medium API access is unconfirmed. (Ulysses, Apple Design Award 2016.)
-- ⬜ **[UX+Dev] Research idea 2 → P1-5** When building Keep this question, store kept questions as `from: "ghost"`, render them with the plume and "Ghost asked", and leave them out of exports by default. (iA Writer Authorship.)
+- ⬜ **[UX+Dev] Research idea 2 → P1-5** When building Keep this question, store kept questions as `from: "ghost"`, render them with the margin-query mark and "Query asked", and leave them out of exports by default. (iA Writer Authorship.)
 
 ### P2 — from the 2026-12-13 competitive research
 
@@ -73,10 +80,12 @@ _Nothing in progress. P1-2, P1-3 implementation, and P1-1 desk logic are complet
 
 ### Theme strategy — one scene: a writer's desk with an editor on call (2026-12-14)
 
-Root cause: the theme is defined by props (typewriter, plume, diary), not one scene. Do T1–T3 in order; T4 runs in the background. Guardrail for every step: never rename storage keys (`svr-ghostwriter-session`, `svr-ghostwriter-drafts`, other `svr-ghostwriter-*`); a rename changes display text only. Use `impeccable`/`unslop` on this app, not `hallmark` (new sites only).
+Root cause: the theme was defined by props (typewriter, plume, diary), not one scene. T1, T2, T3 and T5 are built; T4 (evidence) runs in the background and now judges the desk. Guardrail for every step: never rename storage keys (`svr-ghostwriter-session`, `svr-ghostwriter-drafts`, other `svr-ghostwriter-*`); a rename changes display text only. Use `impeccable`/`unslop` on this app, not `hallmark` (new sites only).
 
 - ⬜ **[UX] T2 follow-up (author)** Review the proposed Enchanted Diary recast as a paper stock of the same machine (note at the top of `ENCHANTED_DIARY_PLAN.md`) before Diary Phase 1 resumes. Optionally run `/impeccable document` to generate a full `DESIGN.md` that links `docs/metaphor-system.md`.
-- ⬜ **[UX+Dev] T5 The desk (proposed 2026-12-14, awaiting author approval)** Writing view as one desk: the sheet centred and fed up behind a paper bail (no header for text to slide under), a stepped one-line feed on Return, header resting while typing, a copy holder in the left margin for the topic and angles, and Query's labelled frame and slip in the right margin. Proposal canvas: https://claude.ai/artifact/3JMBngh18rpAdrg3qLZBee. No code changed yet.
+- ⬜ **[UX+Dev] T5b Query's slip beside the paragraph** Open the editor's slip in the right margin beside the paragraph it read, tied by a dotted leader, with that paragraph faintly highlighted (proposal artboard "Query's slip in the margin"); today it still opens as a card above the trigger. Build with P1-5, GSAP rules unchanged.
+- ⬜ **[UX+Dev] T5c Reflect and Read through on the desk** Reflect (Guides) still uses the old full-width page with browser bullets and checkboxes; bring its angles into the same typed-bracket style and decide whether Reflect keeps its own paper grain. Read through stays a clean reading page.
+- ⬜ **[UX+Dev] V1 Voice input (author decision first)** OS dictation already works in every theme because the sheet is plain text fields (macOS: press Fn twice or the Dictation key; Windows: Win+H; iOS and Android: the keyboard's microphone). A built-in **Dictate** key would use the browser's Web Speech API: Chrome sends audio to Google's servers, Safari to Apple's, Firefox has no support. Decide whether to add it, opt-in with that disclosure, inserting through the same paragraph model so any theme gets it.
 - ⬜ **[UX] T4 (author, two weeks)** Run the protocol in `docs/proving-the-core.md`: baseline backup and ledger on day 1, three comfort sessions logged in `docs/comfort-log.md`, ledger on days 7 and 14, then apply the keep-or-cut rules and record one decision per theme element. Close together with P1-3 and P1-4.
 - ⬜ **[UX+Dev] T4 decision (author)** Delete the muted plume cursor (`src/PlumeCursor.tsx`, its CSS in `src/styles.css`, `tools/quill-geometry.py`)? It renders nothing and contradicts the metaphor system.
 - ⬜ **[UX+Dev] Make the novelty visible** Show each source-backed question's origin on Today ("From NN/g, 2 days ago"), add "Query reads when you ask. It never writes." (tagline: "You type. Query asks.") to Query's first-run screen, and lead the README with World, Me and Query before the typewriter. Pairs with P1-1.
@@ -103,6 +112,25 @@ Root cause: the theme is defined by props (typewriter, plume, diary), not one sc
 ---
 
 ## ✅ Completed
+
+- ✅ **2026-12-14 [UX+Dev] T5 The desk**
+  ```text
+  Turn the writing view into a desk with a platen at the writing line
+
+  Replace the open white canvas with a centred sheet fed up from a
+  platen (paper scale, line guide, roller) that sits just under the
+  writing line, covered below while a paragraph has focus. Wrapped
+  lines feed the sheet one ratchet notch at once instead of waiting
+  for a pause; a new paragraph slides the line guide back to the
+  margin and lights the margin stop. Split the carriage recording so
+  its lever plays at once and its stop lands with the slide, and reuse
+  its ratchet as the line-feed tick. The header rests while typing.
+  Topic angles move into a copy holder (a typed slug line below
+  1240px); Query's frame gets a label and count, and the duplicate
+  Writing guides list is dropped. Removes the per-key line jolt and
+  the 8px sheet shift.
+  ```
+  Built from the approved proposal canvas (author's feed-distance edit kept). Chromium checks: at 1440, 1024 and 390px the active line's bottom stays 8–9px above the scale after typing; at a human pace it never dips under, and at burst speed it dips for one feed (under 0.2s) and settles; reduced motion keeps it above with no animation. `npm run build` passes, `npm run ghost:check` 12/12, `tests/browser/p1-publishing.js` and `p1-recovery.js` pass. Desk layers are aria-hidden and pointer-transparent, hidden in forced colours and print. Not verified: sound timing by ear (the split points come from the recording's envelope: lever 0–0.26s, stop at 1.02s), iOS Safari with the on-screen keyboard, and long-session comfort (T4). Not built: Query's slip beside the paragraph (T5b) and Reflect on the desk (T5c). PRD §11, `CLAUDE.md`, `docs/metaphor-system.md` and the T4 inventory updated.
 
 - ✅ **2026-12-14 [UX+Dev]**
   ```text

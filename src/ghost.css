@@ -1,10 +1,10 @@
 /* Ghost uses the manuscript's existing ink, graphite and editorial type. */
-.ghost-root { --ghost-left: calc(max(28px, 4vw) + 672px + 56px); --ghost-keyboard: 0px; color: var(--ink); }
+.ghost-root { --ghost-left: calc(50% + 360px + 36px); --ghost-keyboard: 0px; color: var(--ink); }
 .ghost-trigger { position: fixed; z-index: 42; left: var(--ghost-left); bottom: 32px; display: flex; align-items: center; gap: 7px; min-height: 44px; padding: 4px 8px; color: var(--graphite); background: var(--sheet); font: 12px "Avenir Next", Avenir, sans-serif; border: 0; cursor: pointer; }
 .ghost-trigger svg { width: 26px; height: 30px; flex: none; }
 /* Reading on: the margin query's ring takes a faint signal tint. */
 .ghost-trigger.is-reading .query-mark-ring { fill: var(--signal); fill-opacity: .12; }
-.ghost-anchors { position: fixed; z-index: 10; left: var(--ghost-left); bottom: 92px; width: min(230px, calc(100vw - var(--ghost-left) - 28px)); max-height: 30vh; overflow-y: auto; color: var(--graphite); font-size: 12px; line-height: 1.6; overflow-wrap: anywhere; }
+.ghost-anchors { position: fixed; z-index: 26; left: var(--ghost-left); bottom: 92px; width: min(230px, calc(100vw - var(--ghost-left) - 28px)); max-height: 30vh; overflow-y: auto; color: var(--graphite); font-size: 12px; line-height: 1.6; overflow-wrap: anywhere; }
 .ghost-anchors:empty { display: none; }
 .ghost-anchors p { margin: 0 0 14px; }
 .ghost-anchors p > span { display: block; font-size: 10px; text-transform: uppercase; letter-spacing: .1em; }
@@ -47,9 +47,8 @@
 .ghost-root.is-open .ghost-anchors { visibility: hidden; }
 /* A 160px gutter is the minimum for the resting emblem. A reading slip needs
    280px; below that use a sheet and reserve its space, rather than cover text. */
-@media (max-width: 1110px) {
+@media (max-width: 1239px) {
   .ghost-root { --ghost-left: auto; }
-  .app:has(.ghost-root) .manuscript { padding-right: max(76px, calc(100% - 672px - max(28px, 4vw))); }
   .ghost-trigger { left: auto; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom) + var(--ghost-keyboard)); }
   .ghost-trigger > span { display: none; }
   .ghost-anchors { position: relative; left: auto; bottom: auto; width: auto; max-width: 672px; max-height: none; margin: 0 20px 100px; }
@@ -67,3 +66,9 @@
 @media (forced-colors: active) { .ghost-beat input { appearance: auto; } .ghost-tick { display: none; } }
 .ghost-recall section + section { margin-top: 8px; padding-top: 4px; border-top: 1px solid var(--rule); }
 .ghost-recall-row { text-align: left; } .ghost-recall-row small { display: block; font-size: 10px; color: var(--graphite); }
+/* Query's frame, labelled like the margin notes beside it (no browser marker). */
+.ghost-frame summary { list-style: none; cursor: pointer; color: var(--ink); font-size: 14px; }
+.ghost-frame summary::-webkit-details-marker { display: none; }
+.ghost-frame-label { display: block; color: var(--graphite); font-size: 10px; letter-spacing: .14em; text-transform: uppercase; }
+.ghost-frame-count { color: var(--graphite); }
+.ghost-frame[open] summary { margin-bottom: 6px; }

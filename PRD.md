@@ -780,7 +780,7 @@ The client must validate the manifest before replacing the last known valid pool
 
 - Paper: `#F3F5F2`
 - Sheet: `#FAFBF8`
-- Write view (Typewriter) overrides: `--paper` and `--sheet` `#FFFFFF`, `--rule` `#E6E8E3`
+- Write view (Typewriter), the desk since 2026-12-14: `--paper` (desk) `#F3F5F2`, `--sheet` `#FFFFFF`, `--rule` `#E6E8E3`
 - Ink: `#20231F`
 - Graphite: `#6E746C`
 - Rule: `#D9DDD6`
@@ -793,7 +793,7 @@ The client must validate the manifest before replacing the last known valid pool
 
 ### Signature element
 
-The fixed writing line is the product's signature. A subtle margin marker identifies the visual writing position while the active paragraph remains stable and the page moves.
+The fixed writing line is the product's signature. Since 2026-12-14 it is drawn as **the desk**: a centred white sheet fed up from a platen (rubber roller with a paper scale and a line guide) that sits just under the writing line. The line being typed rests on the platen; everything written has been fed up past it, and the paper below the platen is covered by the desk while a paragraph has focus. A wrapped line feeds the sheet one ratchet notch at once (stepped, under 300ms, with a ratchet tick if Sound is on); a new paragraph slides the line guide back to the margin and lights the margin stop once, with the carriage-return sound split so its stop lands with the slide. The header rests while keys are struck and returns when the pointer moves. The topic's angles sit in a copy holder in the left margin (a typed slug line below 1240px) and Query's labelled frame in the right margin. This supersedes the borderless white canvas of 2026-11-04 (FR-8.1 note) by author decision. Decorative layers are aria-hidden, pointer-transparent, hidden in forced colours and print, and still under reduced motion.
 
 ### Responsive behavior
 
