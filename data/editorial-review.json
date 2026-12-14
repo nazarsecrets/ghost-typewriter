@@ -1,22 +1,37 @@
 {
-  "generatedAt": "2026-12-13T22:05:56.236Z",
+  "generatedAt": "2026-12-14T06:15:39.996Z",
   "summary": {
-    "topics": 37,
-    "flagged": 14,
+    "topics": 38,
+    "flagged": 16,
     "byFlag": {
       "fallback-frame": 3,
-      "thin-match": 7,
+      "thin-match": 10,
       "ambiguous": 5
     },
     "weakKeywords": [
+      {
+        "keyword": "participant",
+        "theme": "Research that changes work",
+        "flagged": 3
+      },
+      {
+        "keyword": "usability",
+        "theme": "Research that changes work",
+        "flagged": 3
+      },
       {
         "keyword": "design system",
         "theme": "Design systems and judgment",
         "flagged": 3
       },
       {
-        "keyword": "interaction",
-        "theme": "Interfaces and attention",
+        "keyword": "research",
+        "theme": "Research that changes work",
+        "flagged": 2
+      },
+      {
+        "keyword": "interview",
+        "theme": "Research that changes work",
         "flagged": 2
       },
       {
@@ -35,23 +50,18 @@
         "flagged": 2
       },
       {
-        "keyword": "component",
-        "theme": "Design systems and judgment",
+        "keyword": "ai",
+        "theme": "Designing with uncertain systems",
         "flagged": 2
       },
       {
-        "keyword": "ui",
+        "keyword": "interaction",
         "theme": "Interfaces and attention",
         "flagged": 1
       },
       {
-        "keyword": "research",
-        "theme": "Research that changes work",
-        "flagged": 1
-      },
-      {
-        "keyword": "interview",
-        "theme": "Research that changes work",
+        "keyword": "ui",
+        "theme": "Interfaces and attention",
         "flagged": 1
       },
       {
@@ -60,8 +70,8 @@
         "flagged": 1
       },
       {
-        "keyword": "participant",
-        "theme": "Research that changes work",
+        "keyword": "component",
+        "theme": "Design systems and judgment",
         "flagged": 1
       },
       {
@@ -115,13 +125,13 @@
         "flagged": 1
       },
       {
-        "keyword": "mobile",
-        "theme": "Interfaces and attention",
+        "keyword": "model",
+        "theme": "Designing with uncertain systems",
         "flagged": 1
       },
       {
-        "keyword": "ai",
-        "theme": "Designing with uncertain systems",
+        "keyword": "mobile",
+        "theme": "Interfaces and attention",
         "flagged": 1
       }
     ],
@@ -129,7 +139,7 @@
       {
         "provocation": "Who gets to decide when the system should be broken?",
         "theme": "Design systems and judgment",
-        "topics": 8
+        "topics": 7
       },
       {
         "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
@@ -137,13 +147,13 @@
         "topics": 6
       },
       {
-        "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
-        "theme": "Designing with uncertain systems",
-        "topics": 4
-      },
-      {
         "provocation": "Which part of research work most often disappears between learning and deciding?",
         "theme": "Research that changes work",
+        "topics": 5
+      },
+      {
+        "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
+        "theme": "Designing with uncertain systems",
         "topics": 3
       },
       {
@@ -159,6 +169,45 @@
     }
   },
   "entries": [
+    {
+      "id": "8c3d3bc63203",
+      "theme": "Research that changes work",
+      "provocation": "Which part of research work most often disappears between learning and deciding?",
+      "tag": "Research",
+      "source": "arxiv-hci",
+      "sourceTitle": "\"I Know My Method, but Not How to Show It\": Human-AI Collaborative Progressive Intent Specification for Methodology Figure Authoring",
+      "sourceUrl": "https://arxiv.org/abs/2612.18193v1",
+      "match": {
+        "theme": "Research that changes work",
+        "score": 4,
+        "hits": [
+          {
+            "keyword": "research",
+            "where": "description"
+          },
+          {
+            "keyword": "interview",
+            "where": "description"
+          },
+          {
+            "keyword": "participant",
+            "where": "description"
+          },
+          {
+            "keyword": "usability",
+            "where": "description"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Designing with uncertain systems",
+          "score": 3
+        },
+        "forced": false
+      },
+      "flags": [
+        "thin-match"
+      ]
+    },
     {
       "id": "ecc901f7bd6d",
       "theme": "Interfaces and attention",
@@ -367,29 +416,65 @@
       ]
     },
     {
-      "id": "42e98b5ccff0",
-      "theme": "Interfaces and attention",
-      "provocation": "Which interface choice quietly determines how a person understands the whole product?",
-      "tag": "AI",
+      "id": "1d0f871230ae",
+      "theme": "Designing with uncertain systems",
+      "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
+      "tag": "Research",
       "source": "arxiv-hci",
-      "sourceTitle": "A Multimodal Interaction Design Agenda for Future Remote Patient Care Technologies",
-      "sourceUrl": "https://arxiv.org/abs/2612.15872v1",
+      "sourceTitle": "Mechanism Operations in Learned Representation Space Using Structured Natural Language: Preliminary Study on Context-Guided Operations and Design-Intent Injection",
+      "sourceUrl": "https://arxiv.org/abs/2612.18413v1",
       "match": {
-        "theme": "Interfaces and attention",
+        "theme": "Designing with uncertain systems",
         "score": 2,
         "hits": [
           {
-            "keyword": "interaction",
-            "where": "headline"
+            "keyword": "ai",
+            "where": "description"
+          },
+          {
+            "keyword": "model",
+            "where": "description"
           }
         ],
         "runnerUp": {
           "theme": "Research that changes work",
+          "score": 1
+        },
+        "forced": false
+      },
+      "flags": [
+        "thin-match"
+      ]
+    },
+    {
+      "id": "8dc83fdc6d69",
+      "theme": "Research that changes work",
+      "provocation": "What makes an insight powerful enough to change a team's direction?",
+      "tag": "Research",
+      "source": "arxiv-hci",
+      "sourceTitle": "Secure Spatiotemporal Authentication Through 3D-Printed Tangibles",
+      "sourceUrl": "https://arxiv.org/abs/2612.17580v1",
+      "match": {
+        "theme": "Research that changes work",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "participant",
+            "where": "description"
+          },
+          {
+            "keyword": "usability",
+            "where": "description"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Interfaces and attention",
           "score": 2
         },
         "forced": false
       },
       "flags": [
+        "thin-match",
         "ambiguous"
       ]
     },
@@ -413,24 +498,24 @@
       ]
     },
     {
-      "id": "490094fcfb85",
-      "theme": "Design systems and judgment",
-      "provocation": "Who gets to decide when the system should be broken?",
-      "tag": "Systems",
+      "id": "ca126f768d61",
+      "theme": "Research that changes work",
+      "provocation": "Which part of research work most often disappears between learning and deciding?",
+      "tag": "Research",
       "source": "arxiv-hci",
-      "sourceTitle": "Descript: Creating and Composing Reusable Image-Based Palettes from Hand-Crafted Material",
-      "sourceUrl": "https://arxiv.org/abs/2612.16453v1",
+      "sourceTitle": "R3Coach: Reconstruction, Recommendation, and Responsive Guidance for In-situ XR Fitness Training",
+      "sourceUrl": "https://arxiv.org/abs/2612.17565v1",
       "match": {
-        "theme": "Design systems and judgment",
+        "theme": "Research that changes work",
         "score": 1,
         "hits": [
           {
-            "keyword": "component",
+            "keyword": "usability",
             "where": "description"
           }
         ],
         "runnerUp": {
-          "theme": "Research that changes work",
+          "theme": "Designing with uncertain systems",
           "score": 1
         },
         "forced": false
@@ -589,6 +674,28 @@
       "flags": [
         "fallback-frame"
       ]
+    },
+    {
+      "id": "94a3a7990442",
+      "theme": "Research that changes work",
+      "provocation": "When does research create understanding, and when does it merely create evidence?",
+      "tag": "Research",
+      "source": "hn-ux",
+      "sourceTitle": "How to get interviews as a UX designer in 2027 (new portfolio rules) [video]",
+      "sourceUrl": "https://www.youtube.com/watch?v=jQNDOvz_lv4",
+      "match": {
+        "theme": "Research that changes work",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "interview",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": null,
+        "forced": false
+      },
+      "flags": []
     },
     {
       "id": "5b24e2a52969",
@@ -793,35 +900,6 @@
       "flags": []
     },
     {
-      "id": "40ec3aa63239",
-      "theme": "Designing with uncertain systems",
-      "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
-      "tag": "AI",
-      "source": "arxiv-hci",
-      "sourceTitle": "Constrained Integration of LLMs into Interactive Decision-Support Systems: A Case Study on African Sleeping Sickness",
-      "sourceUrl": "https://arxiv.org/abs/2612.14702v1",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 3,
-        "hits": [
-          {
-            "keyword": "model",
-            "where": "description"
-          },
-          {
-            "keyword": "llm",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Prototypes as decisions",
-          "score": 1
-        },
-        "forced": false
-      },
-      "flags": []
-    },
-    {
       "id": "d4af5abcd8bf",
       "theme": "Automation and control",
       "provocation": "Which part of the work should automation make more visible rather than remove?",
@@ -844,31 +922,6 @@
         ],
         "runnerUp": {
           "theme": "Design systems and judgment",
-          "score": 1
-        },
-        "forced": false
-      },
-      "flags": []
-    },
-    {
-      "id": "0093dc5683c7",
-      "theme": "Designing with uncertain systems",
-      "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
-      "tag": "AI",
-      "source": "arxiv-hci",
-      "sourceTitle": "Whose Efficiency Counts? Human References and Time Criteria in Comparing Computer-Use Agents",
-      "sourceUrl": "https://arxiv.org/abs/2612.14957v1",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "agent",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Research that changes work",
           "score": 1
         },
         "forced": false
