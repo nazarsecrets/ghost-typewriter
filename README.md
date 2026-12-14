@@ -12,9 +12,9 @@ World supplies things worth noticing. You remain the author. Query questions and
 
 The line you are typing stays still while the page moves past it, like paper through a typewriter carriage. It differs from the usual typewriter scrolling in three ways: it holds the line you are typing on a platen at the middle of the screen (higher on phones, above the keyboard), so three or four paragraphs stay in view above it; it settles after you pause instead of following every keystroke, and older paragraphs quiet rather than disappear. Press **Esc** (or **Preview**) to take the paper off the platen and read the whole sheet; Esc again returns to the same line. Typing and Return motion ease off after a long stretch of continuous writing, and are off entirely when your system asks for reduced motion.
 
-[![A plain editor's typing line sinks to the bottom of the screen, while Carriage's writing line holds still (recorded at the earlier 30% position)](docs/media/writing-line.png)](docs/media/writing-line.webm)
+[![A plain editor's typing line sinks to the bottom of the screen, while in Carriage the line rests on the platen at the middle of the screen and the sheet feeds up; Esc then previews the whole sheet](docs/media/writing-line.png)](docs/media/writing-line.webm)
 
-[Watch the 10-second comparison (WebM)](docs/media/writing-line.webm)
+[Watch the 15-second comparison, with a Preview step (WebM)](docs/media/writing-line.webm)
 
 ## Start writing
 

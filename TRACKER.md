@@ -86,7 +86,6 @@ _Nothing in progress. P1-2, P1-3 implementation, and P1-1 desk logic are complet
 Root cause: the theme was defined by props (typewriter, plume, diary), not one scene. T1, T2, T3 and T5 are built; T4 (evidence) runs in the background and now judges the desk. Guardrail for every step: never rename storage keys (`svr-ghostwriter-session`, `svr-ghostwriter-drafts`, other `svr-ghostwriter-*`); a rename changes display text only. Use `impeccable`/`unslop` on this app, not `hallmark` (new sites only).
 
 - ⬜ **[UX] T2 follow-up (author)** Review the proposed Enchanted Diary recast as a paper stock of the same machine (note at the top of `ENCHANTED_DIARY_PLAN.md`) before Diary Phase 1 resumes. Optionally run `/impeccable document` to generate a full `DESIGN.md` that links `docs/metaphor-system.md`.
-- ⬜ **[UX] T5d Re-record the README clip** `docs/media/writing-line.webm` still shows the 30% line and the white canvas; re-record it on the desk with the centred line and a Preview step.
 - ⬜ **[UX+Dev] V1 Voice input (author decision first)** OS dictation already works in every theme because the sheet is plain text fields (macOS: press Fn twice or the Dictation key; Windows: Win+H; iOS and Android: the keyboard's microphone). A built-in **Dictate** key would use the browser's Web Speech API: Chrome sends audio to Google's servers, Safari to Apple's, Firefox has no support. Decide whether to add it, opt-in with that disclosure, inserting through the same paragraph model so any theme gets it.
 - ⬜ **[UX] T4 (author, two weeks)** Run the protocol in `docs/proving-the-core.md`: baseline backup and ledger on day 1, three comfort sessions logged in `docs/comfort-log.md`, ledger on days 7 and 14, then apply the keep-or-cut rules and record one decision per theme element. Close together with P1-3 and P1-4.
 - ⬜ **[UX+Dev] T4 decision (author)** Delete the muted plume cursor (`src/PlumeCursor.tsx`, its CSS in `src/styles.css`, `tools/quill-geometry.py`)? It renders nothing and contradicts the metaphor system.
@@ -114,6 +113,20 @@ Root cause: the theme was defined by props (typewriter, plume, diary), not one s
 ---
 
 ## ✅ Completed
+
+- ✅ **2026-12-14 [UX+Dev] T5d Re-record the README clip on the desk**
+  ```text
+  Re-record the writing-line clip on the desk, with a Preview step
+
+  Replace the README comparison, which still showed the 30% line on the
+  white canvas: a plain editor beside Carriage on the desk, the same
+  words typed into both, then Esc to preview the whole sheet and Esc
+  again back to the same line on the platen. Also shorten the paper
+  below the last line while previewing, so scrolling to the end of a
+  draft no longer shows a screen of blank sheet with the text hidden
+  under the toolbar.
+  ```
+  `docs/media/writing-line.webm` (15.7 s, 800×450) and poster `writing-line.png` (1600×900) re-recorded in Chromium; frames at 1, 4, 6.5, 8.5, 10.5 and 12.5 s checked: typed line on the platen, Preview showing the title and full sheet, return to the same line. Preview trailing paper is now 24vh: at the end of a seven-paragraph draft the last paragraphs are in view (previously all blank), a click alone puts a paragraph on the platen (464 vs 470), and Esc back still lands 8px above the platen at 1440px and 390px. README alt text and link updated. `npm run build` passes, `tests/browser/p1-publishing.js` and `p1-recovery.js` pass.
 
 - ✅ **2026-12-14 [UX] P1-3 synthetic review and protocol**
   ```text

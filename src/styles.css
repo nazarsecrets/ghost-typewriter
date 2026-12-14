@@ -480,3 +480,6 @@ html:has(.app[data-theme="typewriter"].view-reflect) { background: #f3f5f2; }
 }
 @media (forced-colors: active) { .app.view-reflect .guide-mark:has(input:focus-visible) .guide-box { outline-color: Highlight; } }
 @media print { .app.view-reflect .reflection-stage { box-shadow: none; padding-bottom: 0; } }
+/* Preview needs no feed room below the last line: without it, scrolling to the
+   end shows a screen of blank paper with the text under the toolbar. */
+.app.view-write:not(.at-platen) .manuscript { padding-bottom: 24vh; }
