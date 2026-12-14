@@ -419,7 +419,7 @@ Memory, Tension, Outcome, System, and People are optional, topic-specific refere
 #### FR-4.1 Manuscript presentation
 
 - The manuscript uses a 650–720px readable width on desktop.
-- The title behaves as part of the manuscript rather than a separate form.
+- The title behaves as part of the manuscript rather than a separate form. Long titles wrap and grow vertically without clipping or horizontal scrolling; Enter moves to the first manuscript paragraph.
 - Paragraph inputs have no visible conventional field borders.
 - Manuscript typography uses an editorial serif; utilities use sans serif.
 - The interface displays a subtle word count.

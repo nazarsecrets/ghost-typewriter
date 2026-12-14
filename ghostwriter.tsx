@@ -183,6 +183,37 @@ type ParagraphEditorProps = {
   placeholder?: string;
 };
 
+function ManuscriptTitle({ value, onChange, onEnter }: {
+  value: string; onChange: (value: string) => void; onEnter: () => void;
+}) {
+  const ref = useRef<HTMLTextAreaElement>(null);
+  useLayoutEffect(() => {
+    const element = ref.current;
+    if (!element) return;
+    const fit = () => {
+      element.style.height = "0px";
+      element.style.height = `${element.scrollHeight}px`;
+    };
+    fit();
+    let width = element.clientWidth;
+    const observer = new ResizeObserver(() => {
+      if (element.clientWidth === width) return;
+      width = element.clientWidth;
+      fit();
+    });
+    observer.observe(element);
+    return () => observer.disconnect();
+  }, [value]);
+  return <textarea ref={ref} name="title" rows={1} wrap="soft" autoComplete="off"
+    className="manuscript-title" value={value}
+    onChange={event => onChange(event.target.value.replace(/[\r\n]+/g, " "))}
+    onKeyDown={event => {
+      if (event.key === "Enter" && !event.nativeEvent.isComposing) {
+        event.preventDefault(); onEnter();
+      }
+    }} placeholder="Untitled" aria-label="Manuscript title" />;
+}
+
 function ParagraphEditor({ value, index, activeIndex, paragraphCount, soundOn, register, onActivate, onChange, onEnter, onMergeBackward, onMergeForward, onMoveCaret, onSelection, placeholder }: ParagraphEditorProps) {
   const localRef = useRef<HTMLTextAreaElement | null>(null);
   const resize = useCallback(() => {
@@ -934,7 +965,7 @@ export default function Ghostwriter() {
       {soundError ? <p className="sound-error" role="alert">{soundError === "storage" ? "Sound preference could not be saved on this device." : "Sound could not start in this browser."}</p> : null}
       <section className="manuscript">
         <h1 className="visually-hidden">{title || "Untitled manuscript"}</h1>
-        <input name="title" autoComplete="off" className="manuscript-title" value={title} onChange={(event) => setTitle(event.target.value)} onKeyDown={(event) => { if (event.key === "Enter") { event.preventDefault(); paragraphRefs.current.get(0)?.focus(); } }} placeholder="Untitled" aria-label="Manuscript title" />
+        <ManuscriptTitle value={title} onChange={setTitle} onEnter={() => paragraphRefs.current.get(0)?.focus()} />
         <time className="manuscript-date" dateTime={savedAt ?? undefined}>{manuscriptDateLabel}</time>
         {selectedTopic ? <details className="writing-context"><summary>Writing from · {editorialLens(selectedTopic)}</summary><p>{topicPrompt(selectedTopic)}</p><TopicProvenance topic={selectedTopic} /></details> : null}
         {Object.values(reflectionAnswers).some((answer) => answer?.trim()) ? <details className="writing-context"><summary>Your guide notes</summary>{Object.entries(reflectionAnswers).map(([label, answer]) => answer?.trim() ? <div key={label}><strong>{label}</strong><p>{answer}</p></div> : null)}</details> : null}

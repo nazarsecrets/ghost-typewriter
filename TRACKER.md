@@ -35,6 +35,7 @@ done-when check.
 
 ## 🔄 In progress
 
+
 _Nothing in progress. P1-2, P1-3 implementation, and P1-1 desk logic are complete locally; author evidence and calibration remain pending._
 
 
@@ -101,6 +102,15 @@ Root cause: the theme is defined by props (typewriter, plume, diary), not one sc
 ---
 
 ## ✅ Completed
+
+- ✅ **2026-12-14 [UX+Dev]**
+  ```text
+  Wrap long manuscript titles without clipping
+
+  Use an auto-growing title textarea that follows edits and width changes.
+  Keep Enter navigation and exclude title selections from Query passages.
+  ```
+  Build passes; Chromium verified full title visibility at 1440, 1024, 390 and 320px, unbroken text wrapping, shrink after deletion, Enter-to-manuscript focus and exact reload persistence. Existing P1-5 next action retained. Screenshot: `output/playwright/title-wrap-mobile.png`. Local changes only.
 
 - ✅ **2026-12-14 [UX] T4 setup**
   ```text

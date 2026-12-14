@@ -143,7 +143,7 @@ html:has(.app[data-theme="typewriter"].view-write) { background: #fff; }
 }
 @property --sheet-lift { syntax: "<number>"; inherits: false; initial-value: 0; }
 .manuscript-meta { display: flex; justify-content: space-between; margin-bottom: 42px; color: var(--graphite); text-transform: uppercase; letter-spacing: .11em; font-size: 8px; }
-.manuscript-title { width: 100%; padding: 0; border: 0; background: transparent; color: var(--ink); font: 500 clamp(30px, 4vw, 44px)/1.2 var(--serif); letter-spacing: -.02em; }
+.manuscript-title { display: block; resize: none; overflow: hidden; overflow-wrap: anywhere; min-height: 1.2em; width: 100%; padding: 0; border: 0; background: transparent; color: var(--ink); font: 500 clamp(30px, 4vw, 44px)/1.2 var(--serif); letter-spacing: -.02em; }
 .manuscript-title::placeholder { color: #b7bbb4; }
 .manuscript-date { display: block; margin-top: 8px; color: var(--graphite); font-size: 12px; }
 .manuscript .writing-context { margin: 28px 0 0; }

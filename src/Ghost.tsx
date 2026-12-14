@@ -45,7 +45,7 @@ export default function Ghost(props: Props) {
     const el = document.activeElement;
     if (el instanceof HTMLTextAreaElement || el instanceof HTMLInputElement && el.name === 'title') {
       selection.current = { element: el, start: el.selectionStart ?? 0, end: el.selectionEnd ?? 0, direction: el.selectionDirection ?? 'none', scroll: window.scrollY, container: el.closest<HTMLElement>('.manuscript'), containerScroll: el.closest('.manuscript')?.scrollTop ?? 0 };
-      passage.current = el instanceof HTMLTextAreaElement ? el.value.slice(el.selectionStart, el.selectionEnd) : '';
+      passage.current = el instanceof HTMLTextAreaElement && el.name !== 'title' ? el.value.slice(el.selectionStart, el.selectionEnd) : '';
     }
   }
   function restore() {
