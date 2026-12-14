@@ -165,8 +165,17 @@ async function requestGhost(_system: string, content: string, signal: AbortSigna
 /** How long the typing has to stop before the writing line settles. */
 const SETTLE_DELAY = 600;
 
+/** Where in the paragraph to rest on the writing line. Typing at the end, that
+ * is the caret's line. Editing inside a paragraph, it is the paragraph's last
+ * line, so the text after the caret stays above the platen instead of behind
+ * it; a paragraph too tall for that gives way, keeping the caret line in view. */
 function caretOffset(element: HTMLTextAreaElement) {
-  return measureCaret(element).offsetY;
+  const caret = measureCaret(element);
+  const last = Math.max(caret.offsetY, element.scrollHeight - caret.lineHeight);
+  if (last === caret.offsetY) return caret.offsetY;
+  const top = Math.max(64, document.querySelector(".document-toolbar")?.getBoundingClientRect().bottom ?? 64) + 12;
+  const room = Math.max(0, window.innerHeight * writingAnchor() - top - caret.lineHeight);
+  return caret.offsetY + Math.min(last - caret.offsetY, room);
 }
 
 /** Set by a paragraph split so the next typing-point move is the carriage

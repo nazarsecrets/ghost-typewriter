@@ -112,6 +112,19 @@ Root cause: the theme was defined by props (typewriter, plume, diary), not one s
 
 ## ✅ Completed
 
+- ✅ **2026-12-14 [UX+Dev] T5 Keep the edited paragraph above the platen**
+  ```text
+  Keep a paragraph being edited above the platen, not behind it
+
+  Editing inside an earlier paragraph put the caret's line on the
+  platen, so the rest of that paragraph sat hidden behind the roller and
+  desk cover. Rest the paragraph's last line on the writing line instead,
+  so the whole paragraph stays in view; a paragraph too tall for the
+  space above the platen keeps the caret line just under the toolbar.
+  Typing at the end of a paragraph is unchanged.
+  ```
+  Chromium at 1288×1000 and 390×844: clicking into paragraph 2 of a six-paragraph draft and typing leaves it whole above the platen (desk 427–536 vs platen 542); typing that wraps a new line feeds one line and keeps it there (391–536); a 17-line paragraph keeps the caret line visible below the toolbar on both sizes; typing at the end of the last paragraph still sits 6px above the platen. On a phone a five-line paragraph keeps the caret line and tucks only its last line under the roller (little room above the platen). `npm run build` passes, `npm run ghost:check` 12/12, `tests/browser/p1-publishing.js` and `p1-recovery.js` pass.
+
 - ✅ **2026-12-14 [UX+Dev] T5c Reflect on the desk**
   ```text
   Put Reflect on the desk's white sheet with typed angles
