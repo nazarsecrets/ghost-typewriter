@@ -40,7 +40,7 @@ wrong (questions in `docs/comfort-log.md`).
 | Copy holder (topic and angles beside the sheet; slug line on narrow screens) | `ghostwriter.tsx` | On for topic drafts | Comfort Q5; whether angles get marked | Named once on phones: hide the slug line until tapped. |
 | Key and Return sounds | `public/typewriter-*.wav` | **Off** (opt-in) | Comfort Q3; the sound session | Turned off mid-session twice: keep it opt-in and say so; never make it default. |
 | Guide overstrike (stepped strike-through) | `guideOverstrike` | On mark | Comfort Q5 | Named once: replace with a plain check. |
-| Reflect paper grain | `--paper-grain` | On in Reflect | Comfort Q5 | Named once: remove it (the only texture). |
+| Reflect paper grain | `--paper-grain` | **Removed 2026-12-14 (T5c)**: Reflect is the desk's white sheet | — | Resolved; the token and asset remain for another paper stock. |
 | Query's margin-query mark | `src/Ghost.tsx` | On | Q5, and whether Query gets used (ledger: "Successful Ghost readings") | Kept by default; revisit only if it's mistaken for Help. |
 | Names: Carriage and Query | Display text | On | None needed | Decided (T1). Not under test. |
 | Muted plume cursor files | `src/PlumeCursor.tsx`, `tools/quill-geometry.py` | Not rendered | None: they ship nothing | **Cut candidate.** They contradict the metaphor system; author to confirm deleting them. |

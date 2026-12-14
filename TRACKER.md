@@ -84,7 +84,6 @@ Root cause: the theme was defined by props (typewriter, plume, diary), not one s
 
 - ⬜ **[UX] T2 follow-up (author)** Review the proposed Enchanted Diary recast as a paper stock of the same machine (note at the top of `ENCHANTED_DIARY_PLAN.md`) before Diary Phase 1 resumes. Optionally run `/impeccable document` to generate a full `DESIGN.md` that links `docs/metaphor-system.md`.
 - ⬜ **[UX] T5d Re-record the README clip** `docs/media/writing-line.webm` still shows the 30% line and the white canvas; re-record it on the desk with the centred line and a Preview step.
-- ⬜ **[UX+Dev] T5c Reflect and Read through on the desk** Reflect (Guides) still uses the old full-width page with browser bullets and checkboxes; bring its angles into the same typed-bracket style and decide whether Reflect keeps its own paper grain. Read through stays a clean reading page.
 - ⬜ **[UX+Dev] V1 Voice input (author decision first)** OS dictation already works in every theme because the sheet is plain text fields (macOS: press Fn twice or the Dictation key; Windows: Win+H; iOS and Android: the keyboard's microphone). A built-in **Dictate** key would use the browser's Web Speech API: Chrome sends audio to Google's servers, Safari to Apple's, Firefox has no support. Decide whether to add it, opt-in with that disclosure, inserting through the same paragraph model so any theme gets it.
 - ⬜ **[UX] T4 (author, two weeks)** Run the protocol in `docs/proving-the-core.md`: baseline backup and ledger on day 1, three comfort sessions logged in `docs/comfort-log.md`, ledger on days 7 and 14, then apply the keep-or-cut rules and record one decision per theme element. Close together with P1-3 and P1-4.
 - ⬜ **[UX+Dev] T4 decision (author)** Delete the muted plume cursor (`src/PlumeCursor.tsx`, its CSS in `src/styles.css`, `tools/quill-geometry.py`)? It renders nothing and contradicts the metaphor system.
@@ -112,6 +111,22 @@ Root cause: the theme was defined by props (typewriter, plume, diary), not one s
 ---
 
 ## ✅ Completed
+
+- ✅ **2026-12-14 [UX+Dev] T5c Reflect on the desk**
+  ```text
+  Put Reflect on the desk's white sheet with typed angles
+
+  Reflect now uses the same desk and white sheet as Write: the toolbar
+  rests on the desk, and the prompt, angles and notes sit on one sheet.
+  Angles read as on the copy holder, "[ ] Memory" ticked to "[x]", with
+  the real checkbox kept for keyboards and assistive tech and a focus
+  ring on the bracket. Folded labels are typed the same way instead of
+  pills. The overstrike now draws through the words only, line by line,
+  instead of across the whole box. The paper grain is removed so the
+  desk has one stock; its token and asset are kept. Read through is
+  unchanged.
+  ```
+  Chromium at 1440px and 390px: no browser bullets or native boxes; clicking an angle and Space on the focused angle both tick it ([ ]→[x], checked state 01000→11000, focus label "Mark Memory as explored"); the strike stops at the last word on wrapped lines; folded labels show "[x] ~~Tension~~"; sheet padding 64px desktop, 18px phone. `npm run build` passes, `npm run ghost:check` 12/12, `tests/browser/p1-publishing.js` and `p1-recovery.js` pass. CLAUDE.md, PRD, metaphor-system and the theme inventory record the grain decision.
 
 - ✅ **2026-12-14 [UX+Dev] T5b Query's slip beside the paragraph**
   ```text

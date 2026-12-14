@@ -27,10 +27,10 @@ button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 2px
    Reflect and Review keep the base palette. */
 .app[data-theme="typewriter"].view-write { --paper: #f3f5f2; --sheet: #fff; --rule: #e6e8e3; --sheet-pad: 64px; }
 html:has(.app[data-theme="typewriter"].view-write) { background: #f3f5f2; }
-.app[data-theme="typewriter"] .reflect-shell { background-image: var(--paper-grain); }
-@media (forced-colors: active), print {
-  .app[data-theme="typewriter"] .reflect-shell { background-image: none; }
-}
+/* Reflect sits on the same desk as Write (T5c, 2026-12-14): one white sheet,
+   no grain. --paper-grain stays defined for another paper stock to use. */
+.app[data-theme="typewriter"].view-reflect { --paper: #f3f5f2; --sheet: #fff; --rule: #e6e8e3; --sheet-pad: 64px; }
+html:has(.app[data-theme="typewriter"].view-reflect) { background: #f3f5f2; }
 .skip-link { position: fixed; z-index: 100; top: 8px; left: 8px; padding: 10px 14px; background: var(--ink); color: var(--sheet); transform: translateY(calc(-100% - 12px)); }
 .skip-link:focus-visible { transform: none; outline: 2px solid var(--signal); outline-offset: 2px; }
 .app-header {
@@ -342,8 +342,8 @@ html:has(.app[data-theme="typewriter"].view-write) { background: #f3f5f2; }
 .guide-mark { display: inline-flex; align-items: baseline; width: 100%; gap: 8px; cursor: pointer; }
 .guide-mark input { width: 16px; height: 16px; margin: 0; flex: 0 0 16px; vertical-align: middle; accent-color: var(--signal); }
 .guide-mark-copy { position: relative; display: inline-block; flex: 1; min-width: 0; vertical-align: top; }
-.guide-overstrike { position: absolute; inset: 0; pointer-events: none; transform: scaleX(0); transform-origin: left; background: repeating-linear-gradient(transparent 0, transparent calc(1.75em / 2), currentColor calc(1.75em / 2), currentColor calc(1.75em / 2 + 1px), transparent calc(1.75em / 2 + 1px), transparent 1.75em); }
-.guide-mark.is-marked .guide-overstrike { transform: scaleX(1); }
+.guide-overstrike { background: linear-gradient(currentColor, currentColor) no-repeat 0 58% / 0% 1px; }
+.guide-mark.is-marked .guide-overstrike { background-size: 100% 1px; }
 @media (forced-colors: active) { .guide-set.is-receded { opacity: 1 !important; } .guide-mark.is-marked .guide-mark-copy { text-decoration: line-through; } }
 @media print { .guide-set.is-receded { opacity: 1 !important; } }
 
@@ -453,3 +453,30 @@ html:has(.app[data-theme="typewriter"].view-write) { background: #f3f5f2; }
   .app.view-write .document-toolbar > div { display: contents; }
 }
 @media (max-width: 760px) { .app.view-write .document-toolbar > span, .app.view-write .document-toolbar > div > span { align-self: center; } }
+
+/* Reflect on the desk: the toolbar rests on the desk, the prompt, angles and
+   notes on one sheet, angles typed as on the copy holder ([ ] / [x]). The
+   checkbox stays real for keyboards and assistive tech; only its box is drawn. */
+.app[data-theme="typewriter"] .reflect-shell { width: min(720px, calc(100% - 48px)); padding: 88px 0 0; }
+.app.view-reflect .guide-toolbar { margin-bottom: 14px; padding-inline: 4px; }
+.app.view-reflect .reflection-stage { margin: 0; padding: clamp(36px, 6vh, 56px) var(--sheet-pad) 40vh; background: var(--sheet); box-shadow: 0 0 0 1px var(--rule); }
+.app.view-reflect .writing-guides { display: grid; gap: 6px; padding: 0; list-style: none; }
+.app.view-reflect .writing-guides li { margin: 0; padding: 0; }
+.app.view-reflect .guide-mark { position: relative; gap: 10px; font: 16px/1.55 var(--serif); color: var(--ink); }
+.app.view-reflect .guide-mark input { position: absolute; left: 0; top: 0; width: 30px; height: 24px; margin: 0; opacity: 0; cursor: pointer; }
+.app.view-reflect .guide-box { flex: none; color: var(--graphite); font: 13px/1.9 "IBM Plex Mono", ui-monospace, Menlo, monospace; white-space: pre; }
+.app.view-reflect .guide-mark.is-marked .guide-box { color: var(--signal); }
+.app.view-reflect .guide-mark:has(input:focus-visible) .guide-box { outline: 2px solid var(--signal); outline-offset: 2px; }
+.app.view-reflect .guide-mark-copy strong { margin-right: 6px; color: var(--ink); font: 600 13px "IBM Plex Mono", ui-monospace, Menlo, monospace; }
+.app.view-reflect .guide-label-row { gap: 4px 18px; }
+.app.view-reflect .guide-label-row button { min-height: 32px; padding: 2px 0; border: 0; border-radius: 0; color: #3a3f38; font: 13px/1.5 "IBM Plex Mono", ui-monospace, Menlo, monospace; }
+.app.view-reflect .guide-label-row button.selected { color: var(--ink); font-weight: 600; }
+.app.view-reflect .open-guide { font: italic 16px/1.55 var(--serif); }
+.app.view-reflect .guide-note p { color: var(--graphite); }
+@media (max-width: 760px) {
+  .app[data-theme="typewriter"] .reflect-shell { width: calc(100% - 16px); padding-top: 80px; }
+  .app[data-theme="typewriter"].view-reflect { --sheet-pad: 18px; }
+  .app.view-reflect .guide-mark { font-size: 15px; }
+}
+@media (forced-colors: active) { .app.view-reflect .guide-mark:has(input:focus-visible) .guide-box { outline-color: Highlight; } }
+@media print { .app.view-reflect .reflection-stage { box-shadow: none; padding-bottom: 0; } }

@@ -137,8 +137,11 @@ export function carriageReturn(marginStop: HTMLElement | null) {
 // Manual guide marks use a short stepped overstrike; text never moves.
 export function guideOverstrike(element: HTMLElement | null, marked: boolean) {
   if (!element) return;
-  if (reduceMotion()) { element.style.transform = `scaleX(${marked ? 1 : 0})`; return; }
-  animate(element, { scaleX: marked ? [0, 1] : [1, 0], duration: 240, ease: steps(8) });
+  // The strike is a 1px rule drawn as the text's own background, so it runs
+  // through the words line by line in reading order and never past them.
+  const to = marked ? "100% 1px" : "0% 1px";
+  if (reduceMotion()) { element.style.backgroundSize = to; return; }
+  animate(element, { backgroundSize: [marked ? "0% 1px" : "100% 1px", to], duration: 240, ease: steps(8) });
 }
 
 export function recedeGuides(element: HTMLElement | null, hasWriting: boolean) {

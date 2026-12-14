@@ -27,7 +27,7 @@ another era of writing (no quills, inkwells, scrolls or enchanted books).
    Diary idea) is a paper stock of the same machine: paper tone, ribbon colour,
    typeface. It never adds a fourth metaphor.
 5. **Behaviour carries the theme.** Props show through motion, sound and placement,
-   not through textures or illustrations. Static Reflect grain is the only texture.
+   not through textures or illustrations. There is no texture: Reflect dropped its static grain on 2026-12-14 (T5c) and sits on the same white sheet as Write.
 
 ## The Query mark
 

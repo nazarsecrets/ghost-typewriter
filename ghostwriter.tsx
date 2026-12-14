@@ -422,7 +422,7 @@ export default function Ghostwriter() {
       const marked = event.currentTarget.checked;
       setGuideChecks(current => marked ? [...current, label] : current.filter(item => item !== label));
       guideOverstrike(event.currentTarget.parentElement?.querySelector<HTMLElement>(".guide-overstrike") ?? null, marked);
-    }}/><span className="guide-mark-copy"><strong>{label}:</strong> {text}<span className="guide-overstrike" aria-hidden="true" /></span></label>;
+    }}/><span className="guide-box" aria-hidden="true">{checked ? "[x]" : "[ ]"}</span><span className="guide-mark-copy"><span className="guide-overstrike"><strong>{label}</strong> {text}</span></span></label>;
   }
   const topics = topicResult?.topics ?? [];
   const leadTopic = topics[0];
@@ -1046,7 +1046,7 @@ export default function Ghostwriter() {
             <button className="text-action" type="button" aria-expanded={!guidesFolded} aria-controls="writing-guides" onClick={() => { setGuidesFolded((folded) => !folded); setOpenGuide(null); }}>{guidesFolded ? "Show all angles" : "Fold to labels"}</button>
           </div>
           {guidesFolded ? <div className="guide-labels" id="writing-guides" aria-label="Guides to keep in mind">
-            <div className="guide-label-row">{guides.map((guide) => <button key={guide.label} type="button" className={openGuide === guide.label ? "selected" : ""} aria-expanded={openGuide === guide.label} aria-controls="open-guide" onClick={() => setOpenGuide((current) => current === guide.label ? null : guide.label)}>{guideChecks.includes(guide.label) ? <s>{guide.label}</s> : guide.label}</button>)}</div>
+            <div className="guide-label-row">{guides.map((guide) => <button key={guide.label} type="button" className={openGuide === guide.label ? "selected" : ""} aria-expanded={openGuide === guide.label} aria-controls="open-guide" onClick={() => setOpenGuide((current) => current === guide.label ? null : guide.label)}><span aria-hidden="true">{guideChecks.includes(guide.label) ? "[x] " : "[ ] "}</span>{guideChecks.includes(guide.label) ? <s>{guide.label}</s> : guide.label}</button>)}</div>
             {openGuide ? <p className="open-guide" id="open-guide" ref={openGuideRef}>{guideMark(openGuide, guides.find((guide) => guide.label === openGuide)?.text ?? "")}</p> : null}
           </div> : <ul className="writing-guides" id="writing-guides" aria-label="Guides to keep in mind">
             {guides.map((guide) => <li key={guide.label}>{guideMark(guide.label, guide.text)}</li>)}

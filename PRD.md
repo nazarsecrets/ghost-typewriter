@@ -667,7 +667,7 @@ Sound in the current prototype:
 Optional future immersion:
 
 - ~~A softer custom caret.~~ Built as the Plume (FR-4.6).
-- Subtle static paper grain is adopted for Typewriter's Guides surface.
+- Subtle static paper grain was adopted for Typewriter's Guides surface; since 2026-12-14 (T5c) Reflect sits on the desk as the same white sheet as Write, with angles typed `[ ] Memory` / `[x]` as on the copy holder, and carries no grain. The grain asset and `--paper-grain` token remain for another paper stock.
 - Optional monospaced manuscript type.
 - Native View Transitions for large mode changes.
 
