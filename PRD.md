@@ -156,7 +156,7 @@ CHOOSE
   One idea carries onto the paper; everything else retreats
         ↓
 WRITE
-  Chrome-free manuscript with a fixed writing position
+  Chrome-free manuscript with the writing line
         ↓
 REFLECT
   The author rereads and decides what the draft is saying
@@ -182,7 +182,7 @@ Guided Memory, Tension, Outcome, System, and People pathways remain an optional 
 | Local topic desk | Honest evergreen fallback and optional inspiration mode | Integrated fallback with stable rotation and explicit no-live-source labeling |
 | Guides | Guided writing with a manuscript bypass | Compact prompts, larger response area, free question navigation, explicit note transfer |
 | Write | Paragraph-based immersive manuscript | Implemented |
-| Fixed writing position | Live line held near 30% viewport height | Implemented with Anime.js |
+| The writing line | Live line held near 30% viewport height | Implemented with Anime.js |
 | Review | Intentionally invoked Ghost annotations beside untouched manuscript | Separate review surface implemented; visible button, unstructured response, Claude-dependent |
 | Persistence | Debounced local session and recent drafts | Implemented with versioned `localStorage` |
 | Export | Markdown, text, Medium handoff | Implemented |
@@ -434,7 +434,10 @@ Memory, Tension, Outcome, System, and People are optional, topic-specific refere
 - Clicking a paragraph makes it active.
 - The current manuscript is assembled with blank lines between paragraphs for persistence and export.
 
-#### FR-4.3 Fixed writing position
+#### FR-4.3 The writing line
+
+**The writing line** is the product's name for its signature behaviour (adopted 2026-12-14; use it in copy instead of "typewriter mode" or "fixed writing position"). It differs from common typewriter scrolling in three ways: it holds the *caret line*, not the paragraph, at 30% rather than the centre; it settles after a pause instead of following every keystroke; and older paragraphs quiet (1 / 0.82 / 0.68) instead of disappearing.
+
 
 - The line being written returns to approximately 30% from the top of the viewport.
 - The target position is 30% (`WRITING_ANCHOR` in `src/motion.ts`), settled on a ~600ms pause rather than on every keystroke.
@@ -526,7 +529,7 @@ Typing feedback may use restrained character landing, caret movement, or minute 
 
 - Feedback must never delay character input or make the manuscript jitter.
 - The first sentence may carry slightly more mechanical character.
-- After sustained writing, nonessential feedback reduces as the environment enters a quieter flow state.
+- After sustained writing, nonessential feedback reduces as the environment enters a quieter flow state. Implemented 2026-12-14 (`src/flow.ts`): key and Return motion stay full for 45 seconds of continuous writing, then ease linearly to half by 90 seconds; a pause of 10 seconds or more starts a fresh stretch at full response. Sound is unchanged, since it is the writer's own opt-in choice.
 - Fixed-position settling should occur on paragraph change or a short pause rather than recentering on every keystroke.
 - Visual feedback is disabled with reduced motion. Sound is separately opt-in,
   muted by default, and never carries information needed to write.
@@ -633,7 +636,7 @@ Anime.js is the primary motion library. Motion is organized into six foundationa
 | `ghostReveal` | Ghostwriter speaks | Words reveal with restrained irregular timing |
 | `pathwayExit` | Leave current prompt | Rise approximately 12px and fade |
 | `pathwayEnter` | Introduce next prompt | Enter from slightly below and settle |
-| `focusParagraph` | Maintain writing position | Move manuscript so the caret line returns near 30% |
+| `focusParagraph` | Hold the writing line | Move manuscript so the caret line returns near 30% |
 | `quietParagraph` | Reduce visual competition | Progressively soften older paragraphs |
 | `enterWritingMode` | Transition into manuscript | Reflection retreats and manuscript quietly expands |
 | `paperImpulse` | Answer a keystroke | Active line takes a short horizontal step and impact; letter, punctuation, space and erase each differ |
@@ -918,7 +921,7 @@ The private `npm run ledger -- <backup.json>` command reads a validated all-draf
 - Vite, React, and TypeScript shell.
 - Sequential reflection flow.
 - Immersive paragraph manuscript.
-- Fixed writing position.
+- The writing line (fixed writing position).
 - Anime.js motion system.
 - Local persistence and recent drafts.
 - Separate review surface.
@@ -976,7 +979,7 @@ The target V1 is accepted when:
 11. Show me another angle changes the current pathway prompt instead of advancing.
 12. Deterministic prompts are available when personalized prompt generation fails.
 13. The manuscript is borderless, paragraph-based, and visually primary.
-14. The active paragraph returns near the fixed writing position without per-keystroke jitter.
+14. The active paragraph returns to the writing line without per-keystroke jitter.
 15. Older paragraphs remain readable while becoming visually quieter.
 16. Writing-time controls and permanent AI chrome are absent from the paper.
 17. Typing feedback reduces during sustained flow and respects reduced motion.
@@ -1036,7 +1039,7 @@ The target V1 is accepted when:
 - The product is personal and single-author first.
 - Writing is the central interface.
 - Reflection shows one pathway at a time.
-- The fixed writing position targets approximately 30% of viewport height.
+- The writing line targets approximately 30% of viewport height.
 - Anime.js powers six foundational manuscript behaviors plus `paperImpulse` and `carriageReturn`; the Plume is unwired.
 - Active work and recent drafts use versioned local browser storage.
 - Review is separate from the manuscript rather than chat-based.

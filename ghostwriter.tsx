@@ -162,7 +162,7 @@ async function requestGhost(_system: string, content: string, signal: AbortSigna
   return JSON.stringify(data.slip);
 }
 
-/** How long the typing has to stop before the writing position settles. */
+/** How long the typing has to stop before the writing line settles. */
 const SETTLE_DELAY = 600;
 
 function caretOffset(element: HTMLTextAreaElement) {
@@ -468,7 +468,7 @@ export default function Ghostwriter() {
     if (view === "read") reviewHeadingRef.current?.focus({ preventScroll: true });
   }, [view]);
 
-  // The caret follows the active paragraph in either view; the writing position
+  // The caret follows the active paragraph in either view; the writing line
   // and the falloff are the write view's rule alone.
   useLayoutEffect(() => {
     const writing = view === "write";
@@ -695,7 +695,7 @@ export default function Ghostwriter() {
   function registerParagraph(index: number, element: HTMLTextAreaElement | null) {
     if (element) paragraphRefs.current.set(index, element); else paragraphRefs.current.delete(index);
   }
-  // Reflect shares the manuscript surface but not the writing position: its own
+  // Reflect shares the manuscript surface but not the writing line: its own
   // map keeps the two views' refs from colliding across a view switch.
   function registerReflectParagraph(index: number, element: HTMLTextAreaElement | null) {
     if (element) reflectParagraphRefs.current.set(index, element); else reflectParagraphRefs.current.delete(index);

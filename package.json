@@ -10,7 +10,7 @@
     "topics:build": "tsx pipeline/build.ts",
     "topics:review": "tsx pipeline/review.ts",
     "guides:check": "node tools/check-guide-coverage.mjs",
-    "ghost:check": "node --import tsx --test tests/ghost.test.ts tests/ghost-proxy.test.mjs tests/draftMemory.test.ts",
+    "ghost:check": "node --import tsx --test tests/ghost.test.ts tests/ghost-proxy.test.mjs tests/draftMemory.test.ts tests/flow.test.ts",
     "drafts:check": "node --import tsx --test tests/drafts.test.ts tests/guideCoverage.test.mjs",
     "ledger": "node --import tsx tools/ledger.mjs",
     "p1:check": "node --import tsx --test tests/publishing.test.ts tests/draftHistory.test.ts tests/deskQuality.test.ts"

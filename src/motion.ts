@@ -1,4 +1,5 @@
 import { animate, stagger, steps, type JSAnimation } from "animejs";
+import { FLOW_BREAK, flowScale, strikeFlow, type FlowState } from "./flow";
 
 const reduceMotion = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -20,7 +21,9 @@ export function pathwayEnter(element: HTMLElement | null) {
   animate(element, { opacity: [0, 1], translateY: [12, 0], duration: 360, ease: "out(3)" });
 }
 
-/** Tuning constants for the physical writing rule (POC.md §2). */
+/** Tuning constants for the writing line, the product's signature rule: the
+ * caret line holds at WRITING_ANCHOR of the viewport while the page moves, it
+ * settles on a pause, and older paragraphs quiet (POC.md §2). */
 export const WRITING_ANCHOR = 0.3;
 export const OPACITY_ACTIVE = 1;
 export const OPACITY_PREVIOUS = 0.82;
@@ -74,6 +77,12 @@ export function enterWritingMode(element: HTMLElement | null) {
 const DELIBERATE_GAP = 320;
 let impulse: JSAnimation | null = null;
 let lastStrike = 0;
+let flow: FlowState | null = null;
+
+/** Current sustained-flow scale; Return reads it without starting a stretch. */
+function currentFlow(now: number) {
+  return flow && now - flow.last < FLOW_BREAK ? flowScale(now - flow.start) : 1;
+}
 
 /** Different keys do different mechanical work (typewriting-feel.md §5). */
 export type Strike = "letter" | "punctuation" | "space" | "erase";
@@ -103,7 +112,9 @@ export function strikeOf(key: string): Strike {
 export function paperImpulse(element: HTMLElement | null, strike: Strike = "letter") {
   if (!element || reduceMotion()) return;
   const now = performance.now();
-  const weight = Math.max(0.45, Math.min(1, (now - lastStrike) / DELIBERATE_GAP));
+  flow = strikeFlow(flow, now);
+  // Fast bursts soften the pulse; sustained writing eases it further (FR-4.5).
+  const weight = Math.max(0.45, Math.min(1, (now - lastStrike) / DELIBERATE_GAP)) * flowScale(now - flow.start);
   lastStrike = now;
   const { travel, dip, duration } = STRIKE[strike];
   // Replace rather than queue, so fast typing cannot build a backlog.
@@ -127,8 +138,9 @@ let surface: JSAnimation | null = null;
 export function carriageReturn(paper: HTMLElement | null) {
   if (!paper || reduceMotion()) return;
   carriage?.cancel(); surface?.cancel();
-  carriage = animate(paper, { translateX: [0, 8, 0], duration: 340, ease: "out(3)" });
-  surface = animate(paper, { "--sheet-lift": [0, 1, 0], duration: 380, ease: "out(3)" });
+  const scale = currentFlow(performance.now());
+  carriage = animate(paper, { translateX: [0, 8 * scale, 0], duration: 340, ease: "out(3)" });
+  surface = animate(paper, { "--sheet-lift": [0, scale, 0], duration: 380, ease: "out(3)" });
 }
 
 // Manual guide marks use a short stepped overstrike; text never moves.

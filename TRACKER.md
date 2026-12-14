@@ -38,6 +38,8 @@ done-when check.
 _Nothing in progress. P1-2, P1-3 implementation, and P1-1 desk logic are complete locally; author evidence and calibration remain pending._
 
 
+
+
 ---
 
 ## ⏸ On hold
@@ -73,8 +75,8 @@ _Nothing in progress. P1-2, P1-3 implementation, and P1-1 desk logic are complet
 Root cause: the theme is defined by props (typewriter, plume, diary), not one scene. Do T1–T3 in order; T4 runs in the background. Guardrail for every step: never rename storage keys (`svr-ghostwriter-session`, `svr-ghostwriter-drafts`, other `svr-ghostwriter-*`); a rename changes display text only. Use `impeccable`/`unslop` on this app, not `hallmark` (new sites only).
 
 - ⬜ **[UX] T2 follow-up (author)** Review the proposed Enchanted Diary recast as a paper stock of the same machine (note at the top of `ENCHANTED_DIARY_PLAN.md`) before Diary Phase 1 resumes. Optionally run `/impeccable document` to generate a full `DESIGN.md` that links `docs/metaphor-system.md`.
-- ⬜ **[UX+Dev] T3 Own "the writing line"** Name the signature "the writing line" in UI copy, README and PRD (caret line held at 30%, settles on pause, older paragraphs quiet); record a 10-second README clip comparing it with plain centred scrolling; complete FR-4.5's sustained-flow quieting within the motion rules (Anime.js, under 600ms, reduced motion). Skills: `design:ux-copy`, `impeccable` (motion polish), `impeccable-motion-reviewer` agent, `run` (capture). Done when the term is used consistently and the clip is in the README.
-- ⬜ **[UX] T4 Prove the core, not the theme (background)** Keep typewriter cues as a subtle opt-in layer; judge retention from the P1-3 ledger (week-2 return, published pieces) and the P1-4 comfort sessions; cut any theme element the evidence doesn't support. Skills: `design:user-research` (comfort and week-2 diary protocol), `design:research-synthesis` (logs), `impeccable` audit for decoration creep. Done when a keep-or-cut decision for each theme element is recorded after two weeks of use.
+- ⬜ **[UX] T4 (author, two weeks)** Run the protocol in `docs/proving-the-core.md`: baseline backup and ledger on day 1, three comfort sessions logged in `docs/comfort-log.md`, ledger on days 7 and 14, then apply the keep-or-cut rules and record one decision per theme element. Close together with P1-3 and P1-4.
+- ⬜ **[UX+Dev] T4 decision (author)** Delete the muted plume cursor (`src/PlumeCursor.tsx`, its CSS in `src/styles.css`, `tools/quill-geometry.py`)? It renders nothing and contradicts the metaphor system.
 - ⬜ **[UX+Dev] Make the novelty visible** Show each source-backed question's origin on Today ("From NN/g, 2 days ago"), add "Query reads when you ask. It never writes." (tagline: "You type. Query asks.") to Query's first-run screen, and lead the README with World, Me and Query before the typewriter. Pairs with P1-1.
 
 ### P2 — health that unblocks later work
@@ -99,6 +101,30 @@ Root cause: the theme is defined by props (typewriter, plume, diary), not one sc
 ---
 
 ## ✅ Completed
+
+- ✅ **2026-12-14 [UX] T4 setup**
+  ```text
+  Add the prove-the-core protocol and comfort log
+
+  Inventory every shipped theme element with its default, the evidence
+  that decides it and a keep-or-cut rule, define the core signals from
+  the private ledger, and set a two-week protocol that runs the P1-3
+  ledger and P1-4 comfort sessions together. Adds docs/comfort-log.md.
+  ```
+  `docs/proving-the-core.md` lists 12 elements (the writing line is classed as core and never cut; the muted plume files are a cut candidate) and ties each comfort question to a rule. Core targets are the author's own for a personal tool, not benchmarks. Documentation only; no code changed. The protocol itself (two weeks of writing) is author-owned and pending.
+
+- ✅ **2026-12-14 [UX+Dev] T3**
+  ```text
+  Own the writing line and quiet feedback during sustained writing
+
+  Name the signature behaviour "the writing line" in the PRD, README and
+  code comments, defining how it differs from typewriter scrolling: the
+  caret line holds at 30%, it settles on a pause, and older paragraphs
+  quiet. Add src/flow.ts so key and Return motion stay full for 45s of
+  continuous writing, ease to half by 90s, and reset after a 10s pause
+  (PRD FR-4.5). Add a 10-second README comparison clip.
+  ```
+  `src/flow.ts` is pure timing logic used by `paperImpulse` and `carriageReturn` in `src/motion.ts`; Anime.js only, durations unchanged (under 600ms), reduced motion still produces no movement, and sound is untouched because it is the writer's opt-in choice. Two new tests in `tests/flow.test.ts` (added to `npm run ghost:check`, now 12/12) cover the full-ease-floor curve, the absence of abrupt steps, and reset after a pause. `npm run build` passes. The clip (`docs/media/writing-line.webm`, poster `writing-line.png`) was recorded in Chromium: a plain textarea and Carriage type the same text side by side, with the plain line sinking to the bottom and Carriage's holding at the 30% mark. No visible UI label was added, keeping the page chrome-free. Not done: the `impeccable-motion-reviewer` pass and a long real-session check of the eased motion (covered by P1-4). Installed Playwright's bundled ffmpeg into its cache to record video. Next action unchanged.
 
 - ✅ **2026-12-14 [UX+Dev] T2**
   ```text

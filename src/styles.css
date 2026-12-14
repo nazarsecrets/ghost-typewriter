@@ -126,12 +126,12 @@ html:has(.app[data-theme="typewriter"].view-write) { background: #fff; }
 .segmented button.selected { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
 .save-state { min-width: 50px; color: var(--graphite); font-size: 9px; text-transform: uppercase; letter-spacing: .1em; }
 .save-state.saved { color: var(--signal); }
-/* Gutter mark for the writing position; no element renders it yet. Keep in step
+/* Gutter mark for the writing line; no element renders it yet. Keep in step
    with WRITING_ANCHOR in src/motion.ts. */
 .writing-line { position: fixed; z-index: 4; top: 30vh; left: max(18px, calc(50% - 390px)); width: 54px; border-top: 1px solid var(--signal); opacity: .55; pointer-events: none; }
 .writing-line span { display: block; margin-top: 5px; color: var(--signal); text-transform: uppercase; letter-spacing: .1em; font-size: 7px; }
 /* Trailing space must exceed 100vh - WRITING_ANCHOR so the last line can still
-   reach the writing position. */
+   reach the writing line. */
 /* Open canvas: text starts at the upper left, in line with the header, and the right
    side stays empty. The column is capped at 672px to hold the line length. Return
    still shifts the text (carriageReturn); the page is otherwise still. */
