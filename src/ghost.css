@@ -72,3 +72,10 @@
 .ghost-frame-label { display: block; color: var(--graphite); font-size: 10px; letter-spacing: .14em; text-transform: uppercase; }
 .ghost-frame-count { color: var(--graphite); }
 .ghost-frame[open] summary { margin-bottom: 6px; }
+/* Query's slip beside the paragraph it read: a dotted leader from the sheet's
+   edge to the slip, and a faint tint over that paragraph. */
+.ghost-leader { position: fixed; z-index: 44; height: 0; border-top: 1px dotted var(--signal); pointer-events: none; }
+.manuscript-paragraph.is-queried { background: color-mix(in srgb, var(--signal) 6%, transparent); box-shadow: 0 0 0 8px color-mix(in srgb, var(--signal) 6%, transparent); }
+@media (max-width: 1239px) { .ghost-leader { display: none; } }
+@media (forced-colors: active) { .ghost-leader { border-top-color: CanvasText; } .manuscript-paragraph.is-queried { background: none; box-shadow: none; outline: 1px dotted Highlight; outline-offset: 6px; } }
+@media print { .manuscript-paragraph.is-queried { background: none; box-shadow: none; } }

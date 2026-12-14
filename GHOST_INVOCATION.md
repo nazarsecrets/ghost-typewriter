@@ -275,6 +275,15 @@ language rather than adding new decoration.
 The slip reads like a good editor's note in the margin. It does not read like a
 spell-checker report.
 
+**Where it sits (2026-12-14, T5b):** beside the paragraph it read. That
+paragraph is the one holding the slip's quoted strength (preferring the
+paragraph the writer asked from), and it takes a faint signal tint. On a
+desk of 1240px or wider the slip rides level with it in the right margin,
+joined by a dotted leader, and follows it as the page scrolls; narrower,
+the slip keeps its sheet above the trigger and the paragraph is scrolled into
+view. The caption names it (`· ¶3`). No motion was added: the leader and tint
+appear and clear with the slip.
+
 ```
 EDITOR'S SLIP · Question my argument
 ─────────────────────────────────────

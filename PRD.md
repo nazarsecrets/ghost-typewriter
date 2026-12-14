@@ -553,7 +553,7 @@ See [GHOST_INVOCATION.md](./GHOST_INVOCATION.md) for the interaction contract.
 
 #### FR-5.1 Review structure
 
-An editor's slip opens alongside the editable manuscript; lens and review results no longer navigate to a separate Review view. A legacy saved Review surface remains readable for compatibility. The slip never changes raw prose.
+An editor's slip opens alongside the editable manuscript, beside the paragraph it read (tinted, joined by a dotted leader on wide screens, named as ¶n in its caption); lens and review results no longer navigate to a separate Review view. A legacy saved Review surface remains readable for compatibility. The slip never changes raw prose.
 
 Wide screens use the gutter. Where the gutter cannot hold a legible slip, use a bottom sheet with a separate scroll area for the manuscript above it; reserve room for the fixed plume. Escape and Roll up restore the captured caret and selection. Clicking manuscript text closes Ghost and lets the author choose a new caret.
 

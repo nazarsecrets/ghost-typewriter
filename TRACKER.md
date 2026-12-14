@@ -36,7 +36,7 @@ copy holder, labelled frame) are built locally and uncommitted. Author evidence
 
 ## 🎯 Next action (do this next)
 
-**[UX] Author: try the desk, then start the two-week evidence run.** Write one real session on the desk (desktop with Sound on, and on a phone) and note anything that feels off; then commit the desk (T5) and begin the T4 protocol, which now judges the desk rather than the old canvas. Next build after that: **[UX+Dev] P1-5** (Keep this question and the Query quality rubric), which also brings Query's slip beside the paragraph (T5b).
+**[UX] Author: try the desk, then start the two-week evidence run.** Write one real session on the desk (desktop with Sound on, and on a phone) and note anything that feels off; then commit the desk (T5) and begin the T4 protocol, which now judges the desk rather than the old canvas. Next build after that: **[UX+Dev] P1-5** (Keep this question and the Query quality rubric); Query's slip already opens beside the paragraph it read (T5b), so Keep this question can live on that slip.
 
 ---
 
@@ -84,7 +84,6 @@ Root cause: the theme was defined by props (typewriter, plume, diary), not one s
 
 - ⬜ **[UX] T2 follow-up (author)** Review the proposed Enchanted Diary recast as a paper stock of the same machine (note at the top of `ENCHANTED_DIARY_PLAN.md`) before Diary Phase 1 resumes. Optionally run `/impeccable document` to generate a full `DESIGN.md` that links `docs/metaphor-system.md`.
 - ⬜ **[UX] T5d Re-record the README clip** `docs/media/writing-line.webm` still shows the 30% line and the white canvas; re-record it on the desk with the centred line and a Preview step.
-- ⬜ **[UX+Dev] T5b Query's slip beside the paragraph** Open the editor's slip in the right margin beside the paragraph it read, tied by a dotted leader, with that paragraph faintly highlighted (proposal artboard "Query's slip in the margin"); today it still opens as a card above the trigger. Build with P1-5, GSAP rules unchanged.
 - ⬜ **[UX+Dev] T5c Reflect and Read through on the desk** Reflect (Guides) still uses the old full-width page with browser bullets and checkboxes; bring its angles into the same typed-bracket style and decide whether Reflect keeps its own paper grain. Read through stays a clean reading page.
 - ⬜ **[UX+Dev] V1 Voice input (author decision first)** OS dictation already works in every theme because the sheet is plain text fields (macOS: press Fn twice or the Dictation key; Windows: Win+H; iOS and Android: the keyboard's microphone). A built-in **Dictate** key would use the browser's Web Speech API: Chrome sends audio to Google's servers, Safari to Apple's, Firefox has no support. Decide whether to add it, opt-in with that disclosure, inserting through the same paragraph model so any theme gets it.
 - ⬜ **[UX] T4 (author, two weeks)** Run the protocol in `docs/proving-the-core.md`: baseline backup and ledger on day 1, three comfort sessions logged in `docs/comfort-log.md`, ledger on days 7 and 14, then apply the keep-or-cut rules and record one decision per theme element. Close together with P1-3 and P1-4.
@@ -113,6 +112,20 @@ Root cause: the theme was defined by props (typewriter, plume, diary), not one s
 ---
 
 ## ✅ Completed
+
+- ✅ **2026-12-14 [UX+Dev] T5b Query's slip beside the paragraph**
+  ```text
+  Open Query's slip beside the paragraph it read
+
+  Anchor the editor's slip to the paragraph holding its quoted strength,
+  preferring the paragraph the writer asked from. On desks 1240px or
+  wider the slip rides level with that paragraph in the right margin,
+  joined by a dotted leader, and follows it as the page scrolls; below
+  that it keeps its sheet and scrolls the paragraph into view. The
+  paragraph takes a faint signal tint and the caption names it (¶n).
+  Forced colours use a dotted outline; print drops both. No motion added.
+  ```
+  Chromium with a fixture slip quoting paragraph 3: at 1440, 1288 and 1024px and 390px the tint lands on Paragraph 3 and the caption reads "· ¶3"; on wide screens the leader runs from the tinted edge to the slip (1024→1116px at 1440) and stays level after a 200px scroll; at 1024px and on a phone the paragraph is scrolled into the short sheet above the slip; Roll up clears tint and leader. `npm run build` passes, `npm run ghost:check` 12/12, `tests/browser/p1-publishing.js` and `p1-recovery.js` pass. Not yet tried against a live Worker reading.
 
 - ✅ **2026-12-14 [UX+Dev] T5 Drop the blank lead-in in Preview**
   ```text

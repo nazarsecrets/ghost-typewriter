@@ -169,6 +169,58 @@ export default function Ghost(props: Props) {
     } finally { window.clearTimeout(timeout); if (request.current === controller) setBusy(false); }
   }
 
+  /** The paragraph a slip read: the one holding its quoted strength (exact,
+   * checked by parseSlip), preferring the paragraph the writer asked from. */
+  function slipParagraph() {
+    if (!slip) return -1;
+    const quote = slip.result.strength.quote.split(/\n+/).find(Boolean) ?? '';
+    const matches = paragraphs.flatMap((text, i) => quote && text.includes(quote) ? [i] : []);
+    const asked = selection.current?.element;
+    const own = asked ? Array.from(document.querySelectorAll('.manuscript-paragraph')).indexOf(asked) : -1;
+    return matches.includes(own) ? own : matches[0] ?? -1;
+  }
+
+  // Beside the paragraph it read: on a desk wide enough for the margin, the slip
+  // rides level with that paragraph, tied to it by a dotted leader; the
+  // paragraph takes a faint highlight at every width. No motion is added.
+  const leader = useRef<HTMLDivElement>(null);
+  const slip = state.slip;
+  const read = slipParagraph();
+  const target = panel === 'slip' && slip && !busy ? read : -1;
+  useLayoutEffect(() => {
+    const element = target < 0 ? null : document.querySelectorAll<HTMLElement>('.manuscript-paragraph')[target];
+    if (!element) return;
+    element.classList.add('is-queried');
+    const wide = matchMedia('(min-width: 1240px)');
+    let frame = 0;
+    const place = () => {
+      frame = 0;
+      const box = paper.current, line = leader.current, sheet = element.closest('.manuscript');
+      if (!box || !line || !sheet) return;
+      if (!wide.matches) { box.style.top = box.style.bottom = ''; line.hidden = true; return; }
+      const rect = element.getBoundingClientRect(), edge = Math.min(rect.right + 8, sheet.getBoundingClientRect().right);
+      const floor = Math.max(72, document.querySelector('.document-toolbar')?.getBoundingClientRect().bottom ?? 0) + 16;
+      const height = box.offsetHeight;
+      const top = Math.max(floor, Math.min(rect.top - 24, innerHeight - height - 16));
+      box.style.top = `${top}px`; box.style.bottom = 'auto';
+      const y = Math.min(Math.max(rect.top + 18, top + 24), top + height - 24, rect.bottom - 8);
+      const left = box.getBoundingClientRect().left;
+      line.hidden = rect.bottom < floor || rect.top > innerHeight || y < rect.top;
+      line.style.cssText = `top:${Math.round(y)}px;left:${Math.round(edge)}px;width:${Math.max(0, Math.round(left - edge))}px`;
+    };
+    const queue = () => { if (!frame) frame = requestAnimationFrame(place); };
+    // Narrow screens shorten the sheet into a scroll box above the slip: bring
+    // the paragraph that was read into it.
+    const box = element.closest<HTMLElement>('.manuscript');
+    if (!wide.matches && box && box.scrollHeight > box.clientHeight) box.scrollTop += element.getBoundingClientRect().top - box.getBoundingClientRect().top - 24;
+    place();
+    const sizes = new ResizeObserver(queue);
+    if (paper.current) sizes.observe(paper.current);
+    sizes.observe(element);
+    addEventListener('scroll', queue, { passive: true }); addEventListener('resize', queue); wide.addEventListener('change', queue);
+    return () => { cancelAnimationFrame(frame); sizes.disconnect(); element.classList.remove('is-queried'); removeEventListener('scroll', queue); removeEventListener('resize', queue); wide.removeEventListener('change', queue); };
+  }, [target, panel]);
+
   function recall() {
     const query = passage.current || source;
     setMessage(''); setError(false);
@@ -184,7 +236,6 @@ export default function Ghost(props: Props) {
   const frames = <label className="ghost-field">Writing frame<select value={state.frame} onChange={event => update({ frame: event.target.value, completed: [] })}><option value="">None for now</option>{prompted ? <option value="guides">Your five writing guides</option> : null}{FRAMES.map(f => <option value={f.id} key={f.id}>{f.name}</option>)}</select></label>;
   const habits = <div className="ghost-habits">{([['northStar', 'North star: say your point in one sentence first'], ['reader', 'Name your reader'], ['draftFirst', 'Draft before you edit'], ['park', 'Park the next line']] as const).map(([key, label]) => <label key={key} className="ghost-row"><input type="checkbox" checked={state.habits[key]} onChange={e => update({ habits: { ...state.habits, [key]: e.target.checked } })}/>{label}</label>)}{state.habits.northStar ? <label className="ghost-field">Your north star<input maxLength={350} value={state.northStar} onChange={e => update({ northStar: e.target.value })}/></label> : null}{state.habits.reader ? <label className="ghost-field">Who is this for?<input maxLength={350} value={state.reader} onChange={e => update({ reader: e.target.value })}/></label> : null}{state.habits.park ? <label className="ghost-field">Where will you pick up?<textarea rows={2} maxLength={1000} value={state.park} onChange={e => update({ park: e.target.value })}/></label> : null}</div>;
   const reading = <label className="ghost-row ghost-reading"><input type="checkbox" checked={state.reading} onChange={e => update({ reading: e.target.checked })}/>Let Query read this draft <span>{state.reading ? 'On' : 'Off'}</span></label>;
-  const slip = state.slip;
   return <div className={`ghost-root ${panel ? 'is-open' : ''} ${panel === 'slip' ? 'has-slip' : ''}`} ref={root}>
     <aside className="ghost-anchors" aria-label="Writing anchors">
       {state.habits.northStar && state.northStar ? <p><span>North star</span>{state.northStar}</p> : null}
@@ -194,6 +245,7 @@ export default function Ghost(props: Props) {
       {!panel && message === 'First draft done. Lenses are open.' ? <p role="status">{message}</p> : null}
     </aside>
     <button ref={trigger} className={`ghost-trigger ${state.reading ? 'is-reading' : ''}`} aria-label={state.reading ? `Query: anchors, lenses and review${!seen ? '. Set up' : ''}` : "Query isn't reading this draft. Anchors are still available."} aria-expanded={panel !== null} aria-controls={panel ? 'ghost-paper' : undefined} aria-haspopup="dialog" onPointerDown={remember} onClick={open}><QueryMark/><span>Query{!seen ? ' · Set up' : ''}</span></button>
+    {target >= 0 ? <div ref={leader} className="ghost-leader" aria-hidden="true" hidden /> : null}
     {panel ? <section ref={paper} id="ghost-paper" className={`ghost-paper ghost-${panel}`} role="dialog" aria-label={panel === 'setup' ? 'Query setup' : panel === 'slip' ? "Editor's slip" : panel === 'recall' ? 'From your drafts' : 'Query'}>
       <div className="ghost-paper-heading"><span>{panel === 'setup' ? `Query · Set up · ${step} of 3` : panel === 'slip' ? "Editor's slip" : panel === 'recall' ? 'From your drafts' : 'Query'}</span><button onClick={() => void close()} aria-label="Roll up Query">Roll up ↑</button></div>
       {panel === 'setup' ? <>
@@ -215,7 +267,7 @@ export default function Ghost(props: Props) {
         <h2>{busy ? lastAction.current : slip?.action ?? lastAction.current}</h2>
         <button className="ghost-back" onClick={() => { request.current?.abort(); setBusy(false); setMessage(''); setError(false); setPanel('menu'); }}>← Anchors and lenses</button>
         {busy ? <p role="status">Reading closely…</p> : null}
-        {slip ? <article className="ghost-result"><p className="ghost-caption">{slip.action} · {slip.scope}</p>{slip.source !== source || slip.title !== title ? <p className="ghost-stale">Written for an earlier version of this draft</p> : null}<p>{slip.result.understanding}</p><h3>What's working</h3><blockquote>“{slip.result.strength.quote}”</blockquote><p>{slip.result.strength.note}</p><h3>The one move</h3><p>{slip.result.move.question}</p><p>{slip.result.move.reason}</p>{slip.result.questions.length ? <><h3>Questions to carry</h3><ul>{slip.result.questions.map(q => <li key={q}>{q}</li>)}</ul></> : null}{slip.result.frame ? <><h3>Your frame</h3>{slip.result.frame.map(b => <p key={b.beat}><strong>{b.beat} · {b.status}</strong><small>{b.paragraphs.length ? `Paragraphs ${b.paragraphs.join(', ')}` : 'No paragraph yet'}</small>{b.question}</p>)}</> : null}{slip.result.mechanics.length ? <details><summary>Small things ({slip.result.mechanics.length})</summary><ul>{slip.result.mechanics.map(m => <li key={m}>{m}</li>)}</ul></details> : null}</article> : null}
+        {slip ? <article className="ghost-result"><p className="ghost-caption">{slip.action} · {slip.scope}{read >= 0 ? ` · ¶${read + 1}` : ''}</p>{slip.source !== source || slip.title !== title ? <p className="ghost-stale">Written for an earlier version of this draft</p> : null}<p>{slip.result.understanding}</p><h3>What's working</h3><blockquote>“{slip.result.strength.quote}”</blockquote><p>{slip.result.strength.note}</p><h3>The one move</h3><p>{slip.result.move.question}</p><p>{slip.result.move.reason}</p>{slip.result.questions.length ? <><h3>Questions to carry</h3><ul>{slip.result.questions.map(q => <li key={q}>{q}</li>)}</ul></> : null}{slip.result.frame ? <><h3>Your frame</h3>{slip.result.frame.map(b => <p key={b.beat}><strong>{b.beat} · {b.status}</strong><small>{b.paragraphs.length ? `Paragraphs ${b.paragraphs.join(', ')}` : 'No paragraph yet'}</small>{b.question}</p>)}</> : null}{slip.result.mechanics.length ? <details><summary>Small things ({slip.result.mechanics.length})</summary><ul>{slip.result.mechanics.map(m => <li key={m}>{m}</li>)}</ul></details> : null}</article> : null}
       </> : null}
       {panel === 'recall' ? <>
         <h2>You've written near this before.</h2>
