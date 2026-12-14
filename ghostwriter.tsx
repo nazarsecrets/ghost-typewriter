@@ -2,7 +2,7 @@ import { Listen } from "./src/Listen";
 import { draftWithHistory, draftState, historyOf, recordHandoff, type DraftHistory, type PublishVia } from "./src/draftHistory";
 import { publishingContent, linkedInCount } from "./src/publishing";
 import { mergeDrafts, parseBackup, restoreParagraphs, retainDraftTimestamp, type Draft } from "./src/drafts";
-import { lazy, Suspense, useCallback, useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent } from "react";
+import { Component, lazy, Suspense, useCallback, useMemo, useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent } from "react";
 import { carriageReturn, guideOverstrike, recedeGuides, enterWritingMode, focusParagraph, noteStrike, pathwayEnter, pathwayExit, quietParagraph, strikeOf, typingPoint, writingAnchor } from "./src/motion";
 import { advanceDeskOffset, loadTopics as loadTopicDesk, syncStatus, type DisplayTopic, type EditorialLens, type TopicResult } from "./src/topicSource";
 
@@ -12,7 +12,17 @@ import { writingGuides } from "./src/writingGuides";
 import { enableTypewriterSound, muteTypewriterSound, playRatchet, playTypewriterSound, prepareTypewriterSound } from "./src/typewriterAudio";
 
 import { initialGhost, type GhostState } from "./src/ghostModel";
+import { recallPassages } from "./src/draftMemory";
+import { chooseFolder, folderStatus, folderSupported, forgetFolder, reconnectFolder, writeDraftCopy, type FolderState } from "./src/folderCopy";
 const Ghost = lazy(() => import("./src/Ghost"));
+
+/** If Query's code cannot load (offline before it was cached, or a new deploy
+ * while this tab was open), leave Query out rather than blanking the desk. */
+class Optional extends Component<{ children: React.ReactNode }, { failed: boolean }> {
+  state = { failed: false };
+  static getDerivedStateFromError() { return { failed: true }; }
+  render() { return this.state.failed ? null : this.props.children; }
+}
 
 declare const __GHOST_CONFIGURED__: boolean;
 
@@ -350,6 +360,8 @@ export default function Ghostwriter() {
   const [drafts, setDrafts] = useState(() => readStorage<Draft[]>(DRAFTS_KEY, []));
   const [showDrafts, setShowDrafts] = useState(false);
   const [backupMessage, setBackupMessage] = useState("");
+  const [folder, setFolder] = useState<FolderState | null>(null);
+  const [folderMessage, setFolderMessage] = useState("");
   const [restoringBackup, setRestoringBackup] = useState(false);
   const backupInput = useRef<HTMLInputElement | null>(null);
   const [exportOpen, setExportOpen] = useState(false);
@@ -421,6 +433,13 @@ export default function Ghostwriter() {
   const manuscript = paragraphs.join("\n\n");
   const wordCount = manuscript.trim().split(/\s+/).filter(Boolean).length;
   const guides = writingGuides(selectedTopic);
+  // Research idea 4: one earlier passage of the writer's own that is close to
+  // the chosen topic, or nothing. Matched on the topic itself (not the
+  // template-shaped angles), needing four shared words; on this device only.
+  const [recallDismissed, setRecallDismissed] = useState<string | null>(null);
+  const recalled = useMemo(() => selectedTopic
+    ? recallPassages(`${selectedTopic.title} ${topicPrompt(selectedTopic)}`, drafts, { excludeId: draftId, limit: 1, minShared: 4 })[0] ?? null
+    : null, [selectedTopic, drafts, draftId]);
   const hasWriting = wordCount > 0;
   useEffect(() => recedeGuides(guideSetRef.current, hasWriting), [hasWriting, view, guidesFolded]);
   useEffect(() => {
@@ -753,6 +772,34 @@ export default function Ghostwriter() {
       histories.current.get(draftId), now, writingSession.current), previous);
   }
 
+  useEffect(() => { void folderStatus().then(setFolder).catch(() => setFolder(null)); }, []);
+  // Keep a copy in a folder: rewrite the draft being worked on a moment after
+  // each save. Saving on this device never waits for, or depends on, the folder.
+  useEffect(() => {
+    if (folder?.permission !== "granted") return;
+    const draft = drafts.find(d => d.id === draftId);
+    if (!draft) return;
+    const timer = window.setTimeout(() => {
+      writeDraftCopy(draft).then(written => { if (!written) void folderStatus().then(setFolder); })
+        .catch(() => setFolderMessage(`Couldn't write to “${folder.name}”. Your drafts are still saved here.`));
+    }, 1500);
+    return () => window.clearTimeout(timer);
+  }, [drafts, draftId, folder]);
+  async function connectFolder(again: boolean) {
+    setFolderMessage("");
+    try {
+      const next = again ? await reconnectFolder() : await chooseFolder();
+      setFolder(next);
+      if (next?.permission !== "granted") return;
+      let written = 0;
+      for (const draft of readStorage<Draft[]>(DRAFTS_KEY, [])) if (await writeDraftCopy(draft)) written++;
+      setFolderMessage(`Copied ${written} ${written === 1 ? "draft" : "drafts"} to “${next.name}”.`);
+    } catch (error) {
+      if (error instanceof DOMException && error.name === "AbortError") return;
+      setFolderMessage("That folder couldn't be used. Your drafts are still saved here.");
+    }
+  }
+
   function preserveDraft(leaving = false) {
     if (deletedDraftIds.current.has(draftId)) return true;
     if (!histories.current.get(draftId)?.createdAt && !title.trim() && !manuscript.trim() && !Object.values(reflectionAnswers).some((answer) => answer?.trim())) return true;
@@ -1026,6 +1073,14 @@ export default function Ghostwriter() {
         }} />
       </div>
       <p>Backups include all drafts. Restore merges by ID; newer copies replace older ones. Equal dates keep this device’s copy.</p>
+      {folderSupported() ? <div className="folder-copy">
+        {!folder ? <button type="button" onClick={() => void connectFolder(false)}>Keep a copy in a folder…</button>
+          : <p>{folder.permission === "granted" ? <>Copying each draft to <strong>{folder.name}</strong> as Markdown.</> : <>Copies to <strong>{folder.name}</strong> are paused until you reconnect.</>}
+            {folder.permission !== "granted" ? <button type="button" onClick={() => void connectFolder(true)}>Reconnect</button> : null}
+            <button type="button" onClick={() => { void forgetFolder().then(() => { setFolder(null); setFolderMessage("Stopped copying. Files already in the folder stay there."); }); }}>Stop</button></p>}
+        <small>One Markdown file per draft, updated as you write. Pick a folder your cloud app syncs. Deleting a draft here leaves its file in the folder.</small>
+        {folderMessage ? <p role="status">{folderMessage}</p> : null}
+      </div> : null}
       {backupMessage ? <p role="status">{backupMessage}</p> : null}
       {drafts.length ? drafts.map((draft) => <div className="draft-row" key={draft.id}>
         <button className="draft-open" type="button" onClick={() => {
@@ -1105,6 +1160,12 @@ export default function Ghostwriter() {
             {guides.map((guide) => <li key={guide.label}>{guideMark(guide.label, guide.text)}</li>)}
           </ul>}
         </div> : null}
+        {recalled && recallDismissed !== `${draftId}:${recalled.draftId}` ? <aside className="earlier-passage" aria-label="From your earlier writing">
+          <p className="earlier-passage-label">You've written near this before</p>
+          <blockquote>{recalled.passage.length > 280 ? `${recalled.passage.slice(0, 280).replace(/\s+\S*$/, "")}…` : recalled.passage}</blockquote>
+          <p className="earlier-passage-source">{recalled.title || "Untitled manuscript"} · {new Date(recalled.updatedAt).toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" })} · ¶{recalled.paragraph} · shares {recalled.shared.join(", ")}</p>
+          <button type="button" className="text-action" onClick={() => setRecallDismissed(`${draftId}:${recalled.draftId}`)}>Not now</button>
+        </aside> : null}
         {Object.values(reflectionAnswers).some((answer) => answer?.trim()) ? <details className="writing-context">
           <summary>Your earlier guide notes</summary>
           {Object.entries(reflectionAnswers).map(([label, answer]) => answer?.trim() ? <div key={label}><strong>{label}</strong><p>{answer}</p></div> : null)}
@@ -1169,7 +1230,7 @@ export default function Ghostwriter() {
           </li>;
         })}</ul>
       </aside> : null}
-      <Suspense fallback={null}><Ghost key={draftId} drafts={drafts} draftId={draftId} state={ghost} onChange={setGhost} onReading={() => { if (preserveDraft()) recordHistory(draftId, history => ({ ...history, ghostReadings: (history.ghostReadings ?? 0) + 1 })); }} title={title} paragraphs={paragraphs} guides={guides} prompted={Boolean(selectedTopic)} mode={mode} tone={tone} onMode={setMode} onTone={setTone} configured={__GHOST_CONFIGURED__} request={requestGhost} /></Suspense>
+      <Optional><Suspense fallback={null}><Ghost key={draftId} drafts={drafts} draftId={draftId} state={ghost} onChange={setGhost} onReading={() => { if (preserveDraft()) recordHistory(draftId, history => ({ ...history, ghostReadings: (history.ghostReadings ?? 0) + 1 })); }} title={title} paragraphs={paragraphs} guides={guides} prompted={Boolean(selectedTopic)} mode={mode} tone={tone} onMode={setMode} onTone={setTone} configured={__GHOST_CONFIGURED__} request={requestGhost} /></Suspense></Optional>
     </> : null}
 
     {view === "read" ? <main className="read-shell" id="main-content" tabIndex={-1}>

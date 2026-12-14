@@ -488,3 +488,18 @@ html:has(.app[data-theme="typewriter"].view-reflect) { background: #f3f5f2; }
 .listen-controls span { font: .85rem var(--font-ui, sans-serif); color: var(--graphite); }
 .read-paragraph.is-listening { background: #315b4914; box-shadow: -3px 0 #315b49; }
 .publish-group input { display: block; max-width: 100%; margin-block: .5rem; }
+
+/* Keep a copy in a folder (research idea 5), in the Drafts drawer. */
+.folder-copy { display: grid; gap: 6px; margin: 4px 0 18px; padding-top: 14px; border-top: 1px solid var(--rule); }
+.folder-copy > button, .folder-copy p button { justify-self: start; border: 1px solid var(--rule); background: transparent; color: var(--ink); padding: 8px 10px; cursor: pointer; font: inherit; }
+.folder-copy p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin: 0; }
+.folder-copy p button { padding: 4px 8px; }
+.folder-copy small { color: var(--graphite); font-size: 12px; line-height: 1.5; }
+
+/* One earlier passage of the writer's own, near the chosen topic (idea 4). */
+.earlier-passage { margin: 0 0 32px; padding: 14px 0 4px 16px; border-left: 1px dotted var(--signal); color: var(--graphite); }
+.earlier-passage-label { margin: 0 0 6px; color: var(--signal); font-size: 10px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; }
+.earlier-passage blockquote { margin: 0; color: var(--ink); font: italic 16px/1.55 var(--serif); }
+.earlier-passage-source { margin: 8px 0 2px; font-size: 12px; }
+.earlier-passage .text-action { font-size: 12px; }
+@media print { .earlier-passage { display: none; } }

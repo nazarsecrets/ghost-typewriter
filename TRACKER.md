@@ -75,9 +75,6 @@ _Nothing in progress. The approved P1 development additions are complete locally
 
 ### P2 — from the 2026-12-13 competitive research
 
-- ⬜ **[Dev] Research idea 6** Installable and offline: web app manifest, icons, and a small service worker caching the app shell (topics and Ghost stay online-only); test the writing line on iPad and Android tablet with a hardware keyboard. (Goodnotes and Notability, Google Play Best of 2025/2026.)
-- ⬜ **[Dev] Research idea 5** Optional "Keep a copy in a folder" via the File System Access API where supported: one Markdown file per draft on each save, synced by the writer's own cloud app; manual backup remains the fallback. (Freewrite cloud backup.)
-- ⬜ **[UX+Dev] Research idea 4** When a topic is chosen, show at most one related earlier passage from `recallPassages` under the guides, and nothing without a strong match. Pairs with Draft memory Phase 2. (Day One On This Day.)
 
 ### Theme strategy — one scene: a writer's desk with an editor on call (2026-12-14)
 
@@ -111,6 +108,46 @@ Root cause: the theme was defined by props (typewriter, plume, diary), not one s
 ---
 
 ## ✅ Completed
+
+- ✅ **2026-12-14 [UX+Dev] Research idea 4: one earlier passage near the topic**
+  ```text
+  Show one earlier passage of the writer's own near a chosen topic
+
+  With a topic chosen, the Guides sheet shows at most one passage from
+  another draft that is close to it, matched on this device against the
+  topic's title and prompt (not the template-shaped angles) and needing
+  four shared words; otherwise nothing. It names the draft, date,
+  paragraph and shared words, and Not now hides it for this draft.
+  ```
+  Chromium with seeded drafts on the live lead topic: no drafts and a two-word coincidence show nothing; a related essay shows "An older essay · Nov 3, 2026 · ¶2 · shares making, interaction, easier, consequences, harder"; Not now hides it. New `tests/draftMemory.test.ts` case covers the four-word rule, the single result and the exclusion. 32/32 node tests pass.
+
+- ✅ **2026-12-14 [Dev] Research idea 5: keep a copy in a folder**
+  ```text
+  Keep an optional Markdown copy of each draft in a chosen folder
+
+  Where the File System Access API exists, Drafts offers Keep a copy in
+  a folder: one Markdown file per draft (same content as Download
+  Markdown), rewritten about 1.5 s after each save, so the writer's own
+  cloud app can sync it. A renamed draft replaces its own file; deleting
+  a draft leaves its file. The folder handle lives in IndexedDB; after a
+  browser restart Reconnect asks again. Saving never waits for it.
+  ```
+  Chromium, with the picker stood in by the origin-private file system (same handle API): connecting wrote the existing draft; an edit and rename produced one file `a-renamed-piece--3f817897.md` and removed the old one; the connection survived a reload; Stop disconnected and kept the files. `tests/folderCopy.test.ts` covers names and Markdown. Only offered in supporting browsers; manual backup stays the fallback.
+
+- ✅ **2026-12-14 [Dev] Research idea 6: installable and offline**
+  ```text
+  Make Carriage installable and usable offline
+
+  Add a web app manifest with PNG, maskable and Apple touch icons drawn
+  from the favicon mark, and a service worker registered only in
+  production builds. At install it caches the shell, the sounds and
+  every built file listed in precache.json (emitted by a small Vite
+  plugin), so views never opened online still load; navigation stays
+  network first. topics.json and Query's reading are never cached. Wrap
+  Query in a boundary so a chunk that cannot load leaves Query out
+  instead of blanking the desk.
+  ```
+  `vite preview` at the Pages base `/Typewriter/`: worker active and controlling; offline reload opens the app with the Evergreen fallback, a new draft saves, the desk renders, Query opens (no `topics.json` in cache). Two faults found and fixed on the way: a lazily loaded Query chunk blanked the app offline (now precached, and a failed load is contained), and cache lookups missed module requests under `Vary: Origin` (now `ignoreVary`). Hardware-keyboard typing at iPad Air portrait/landscape and an 800×1280 Android tablet size keeps the line 8px above the platen (emulated). `npm run build` passes; browser regression tests pass.
 
 - ✅ **2026-12-14 [UX+Dev] Remaining approved P1 development**
   ```text

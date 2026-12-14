@@ -29,6 +29,12 @@ Open [Carriage](https://nazarsecrets.github.io/ghost-typewriter/). Writing needs
 
 **Drafts** also offers **Back up all drafts** and **Restore from backup**. Keep a backup elsewhere; storage is local to this browser.
 
+In Chrome and Edge on a computer, **Drafts → Keep a copy in a folder…** also writes each draft as a Markdown file in a folder you choose, updated a moment after each save. Pick a folder your own cloud app syncs (iCloud Drive, Dropbox, OneDrive, Google Drive). Renaming a draft renames its file; deleting a draft leaves its file alone. After a browser restart, **Reconnect** lets it write again. Other browsers keep the manual backup.
+
+With a topic chosen, the Guides view may show **one** earlier passage of yours that is close to it, with the draft, date, paragraph and the words it shares. It appears only on a strong match, is found on this device, and **Not now** hides it.
+
+Carriage can be installed from the browser (Add to Home Screen, or Install app) and opens without a connection once it has loaded online. Writing, drafts and export work offline; topics fall back to the curated Evergreen set, and Query needs a connection.
+
 Sound is optional and starts off. Use **Sound on/off** in the header to choose what feels comfortable.
 
 ## Invite Query when you want a reading

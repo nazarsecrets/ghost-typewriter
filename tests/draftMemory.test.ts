@@ -33,3 +33,17 @@ test('at most one passage per draft and the limit holds', () => {
   const results = recallPassages('design system tokens drifted research components', many, { limit: 3 });
   assert.equal(results.length, 3); assert.equal(new Set(results.map(r => r.draftId)).size, 3);
 });
+test('topic recall (research idea 4) needs four shared words and returns at most one passage', () => {
+  const at = '2026-11-03T10:00:00Z';
+  const drafts = [
+    { id: 'three', title: 'Three', updatedAt: at, content: 'The interaction felt easier, and its consequences were obvious to everyone involved in the review that afternoon.' },
+    { id: 'four', title: 'Four', updatedAt: at, content: 'Making the interaction easier hid its consequences, and the harder questions only surfaced after launch for the team.' },
+    { id: 'also', title: 'Also four', updatedAt: at, content: 'Making checkout easier for the interaction designers had consequences that were harder to trace for months afterwards.' },
+  ];
+  const query = 'When does making an interaction easier also make its consequences harder to see?';
+  const strong = recallPassages(query, drafts, { limit: 1, minShared: 4 });
+  assert.equal(strong.length, 1);
+  assert.notEqual(strong[0].draftId, 'three');
+  assert.deepEqual(recallPassages(query, [drafts[0]], { limit: 1, minShared: 4 }), []);
+  assert.deepEqual(recallPassages(query, drafts, { limit: 1, minShared: 4, excludeId: 'four' }).map(r => r.draftId), ['also']);
+});

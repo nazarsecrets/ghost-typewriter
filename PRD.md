@@ -846,6 +846,14 @@ Avoid:
 - Topic-manifest payload should remain small enough for immediate static delivery.
 - Local Hugging Face model work occurs during scheduled generation, not the typing path.
 
+### Installable and offline (2026-12-14)
+
+- A web app manifest and a service worker (`public/sw.js`, production builds only) make Carriage installable and let it open offline. At install the worker caches the app shell, the sounds and every built file listed in `precache.json` (written by the build), so views never opened online still work.
+- Navigation is network first, so a new version arrives whenever the writer is online; build files are cache first.
+- `topics.json` and Query's reading are never cached: offline, topics fall back to the curated Evergreen desk, and Query says it needs a connection.
+- If Query's code cannot load, Query is left out and the desk stays usable.
+- Optional folder copy (File System Access API, Chromium desktop): one Markdown file per draft in a writer-chosen folder, rewritten about 1.5 s after each save; no network.
+
 ### Reliability
 
 - A failed source does not invalidate successful sources.
