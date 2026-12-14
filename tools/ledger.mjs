@@ -10,19 +10,40 @@ export function weekOf(iso) {
   date.setUTCDate(date.getUTCDate() - (date.getUTCDay() + 6) % 7);
   return date.toISOString().slice(0, 10);
 }
+const MATURE_DAYS = 3;
+/** Fewer timed starts than this on either side and the ledger won't compare them. */
+export const MIN_COMPARE = 3;
+function median(xs) {
+  if (!xs.length) return null;
+  const s = [...xs].sort((a, b) => a - b), m = Math.floor(s.length / 2);
+  return (s[m] + s[Math.floor((s.length - 1) / 2)]) / 2;
+}
 export function summarize(drafts) {
   const weeks = new Map();
   const entries = { topic: 0, blank: 0, unknown: 0 };
   const latencies = [];
+  const byWeek = new Map(), byEntry = { topic: [], blank: [] };
+  const asOf = Math.max(...drafts.map(d => Date.parse(d.updatedAt)).filter(Number.isFinite));
+  let matureContinued = 0, matureEligible = 0;
   let continued = 0, eligible = 0, knownReadings = 0, readings = 0;
   for (const d of drafts) {
     const entry = d.createdAt ? (d.topic ? 'topic' : 'blank') : 'unknown';
     entries[entry]++;
     if (d.createdAt && d.firstWordAt) {
       const seconds = (Date.parse(d.firstWordAt) - Date.parse(d.createdAt)) / 1000;
-      if (seconds >= 0) latencies.push(seconds);
+      if (seconds >= 0) {
+        latencies.push(seconds);
+        const week = weekOf(d.createdAt);
+        byWeek.set(week, [...(byWeek.get(week) ?? []), seconds]);
+        if (entry !== 'unknown') byEntry[entry].push(seconds);
+      }
     }
-    if (d.firstWordAt && d.lastWritingSession) { eligible++; if (d.continuedAt) continued++; }
+    if (d.firstWordAt && d.lastWritingSession) {
+      eligible++; if (d.continuedAt) continued++;
+      // Only drafts with three or more days left to be picked up again: a draft
+      // begun yesterday has not had the chance (synthetic study, 2026-12-14).
+      if (Date.parse(d.firstWordAt) <= asOf - MATURE_DAYS * 86400000) { matureEligible++; if (d.continuedAt) matureContinued++; }
+    }
     if (d.ghostReadings !== undefined) { knownReadings++; readings += d.ghostReadings; }
     const events = d.handoffs?.length ? d.handoffs.map(h => h.at) : d.exportedAt ? [d.exportedAt] : [];
     for (const date of new Set(events.map(weekOf))) {
@@ -31,10 +52,11 @@ export function summarize(drafts) {
       if (!week.ids.has(d.id)) { week.ids.add(d.id); week[entry]++; }
     }
   }
-  const sorted = [...latencies].sort((a, b) => a - b);
-  const middle = Math.floor(sorted.length / 2);
   return { drafts: drafts.length, entries, weeks: [...weeks].sort(([a], [b]) => a.localeCompare(b)).map(([week, row]) => ({ week, pieces: row.ids.size, topic: row.topic, blank: row.blank, unknown: row.unknown })), firstWordSamples: latencies.length,
-    medianFirstWordSeconds: sorted.length ? (sorted[middle] + sorted[Math.floor((sorted.length - 1) / 2)]) / 2 : null,
+    medianFirstWordSeconds: median(latencies),
+    firstWordByWeek: [...byWeek].sort(([a], [b]) => a.localeCompare(b)).map(([week, xs]) => ({ week, samples: xs.length, medianSeconds: median(xs) })),
+    firstWordByEntry: { topic: { samples: byEntry.topic.length, medianSeconds: median(byEntry.topic) }, blank: { samples: byEntry.blank.length, medianSeconds: median(byEntry.blank) } },
+    matureContinued, matureEligible,
     continued, eligible, continuedPercent: eligible ? continued / eligible * 100 : null, readings, knownReadings };
 }
 export function report(result) {
@@ -44,6 +66,9 @@ export function report(result) {
   rows.push('', `Draft entry: topic ${result.entries.topic}, blank ${result.entries.blank}, unknown ${result.entries.unknown}`,
     `Median entry to first word: ${result.medianFirstWordSeconds === null ? 'unknown' : `${result.medianFirstWordSeconds.toFixed(1)} seconds`} (${result.firstWordSamples} known samples)`,
     `Continued in a later writing session: ${result.continued} of ${result.eligible}${result.continuedPercent === null ? '' : ` (${result.continuedPercent.toFixed(1)}%)`}`,
+    `  of drafts begun ${MATURE_DAYS}+ days before the latest activity: ${result.matureContinued} of ${result.matureEligible}`,
+    'Entry to first word by week begun:', ...(result.firstWordByWeek.length ? result.firstWordByWeek.map(w => `  ${w.week}: ${w.medianSeconds.toFixed(1)} seconds (${w.samples} ${w.samples === 1 ? 'sample' : 'samples'})`) : ['  no known samples']),
+    `Entry to first word, topic vs blank: ${['topic', 'blank'].map(e => { const x = result.firstWordByEntry[e]; return `${e} ${x.medianSeconds === null ? 'unknown' : `${x.medianSeconds.toFixed(1)} s`} (${x.samples})`; }).join(', ')}${Math.min(result.firstWordByEntry.topic.samples, result.firstWordByEntry.blank.samples) < MIN_COMPARE ? ` - too few to compare (${MIN_COMPARE} each needed)` : ''}`,
     `Successful Ghost readings: ${result.readings} across ${result.knownReadings} drafts with recorded counts`, '',
     'Handoffs are not confirmed publications. Repeat handoffs count once per draft per week.',
     'Earlier drafts have unknown creation/first-word/session history. No dates are inferred.',

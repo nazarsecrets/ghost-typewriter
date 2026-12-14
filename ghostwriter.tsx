@@ -610,22 +610,27 @@ export default function Ghostwriter() {
   }, [atPlaten, view]);
 
   useLayoutEffect(() => {
-    if (view !== "write") return;
+    if (view !== "write" || !atPlaten) { lastCaret.current = null; return; }
     const element = paragraphRefs.current.get(activeParagraph);
     if (!element || document.activeElement !== element) { lastCaret.current = null; return; }
+    const returning = carriagePending;
+    carriagePending = false;
+    // Setting the compact anchor can change the sheet's lead-in padding.
+    // Apply that layout before measuring and positioning the live line.
+    alignDesk(returning);
     const offset = caretOffset(element);
     const previous = lastCaret.current;
-    // A wrapped line feeds the sheet at once, so the new line is never typed
-    // under the platen; settling on a pause still handles everything else.
-    if (previous && previous.index === activeParagraph && offset > previous.offset) {
-      const lines = focusParagraph(element, offset);
+    if (!previous || previous.index !== activeParagraph) {
+      // A focus/paragraph change must be aligned before the next keystroke.
+      // A cancellable glide here leaves continuous typing below the platen.
+      focusParagraph(element, offset, true);
+    } else if (offset > previous.offset) {
+      const line = parseFloat(getComputedStyle(element).lineHeight) || 36;
+      const lines = focusParagraph(element, offset, offset - previous.offset > line * 4);
       if (lines && soundOn) playRatchet(lines);
     }
     lastCaret.current = { index: activeParagraph, offset };
-    const returning = carriagePending;
-    carriagePending = false;
-    alignDesk(returning);
-  }, [paragraphs, activeParagraph, view, alignDesk, soundOn]);
+  }, [paragraphs, activeParagraph, view, atPlaten, alignDesk, soundOn]);
 
   useEffect(() => {
     if (view !== "write") { setAtPlaten(false); setTyping(false); return; }
@@ -636,7 +641,23 @@ export default function Ghostwriter() {
       if (!writing) setTyping(false);
     };
     const leave = () => requestAnimationFrame(atPaper);
-    const sync = () => { if (document.activeElement?.classList.contains("manuscript-paragraph")) alignDesk(); };
+    let syncFrame = 0;
+    const sync = () => {
+      const element = paragraphRefs.current.get(activeParagraph);
+      if (!element || document.activeElement !== element) return;
+      alignDesk();
+      cancelAnimationFrame(syncFrame);
+      syncFrame = requestAnimationFrame(() => {
+        if (document.activeElement !== element) return;
+        const caret = measureCaret(element);
+        // Native textarea caret-into-view can scroll again after React's
+        // layout work (notably after paste or End). Correct a displaced line
+        // after that native scroll, without interrupting a one-line ratchet.
+        if (caret.y > window.innerHeight * writingAnchor() + caret.lineHeight + 2) {
+          focusParagraph(element, caretOffset(element), true);
+        }
+      });
+    };
     const strike = (event: globalThis.KeyboardEvent) => {
       if ((event.target as HTMLElement | null)?.classList?.contains("manuscript-paragraph") && (event.key.length === 1 || event.key === "Enter")) setTyping(true);
     };
@@ -667,6 +688,7 @@ export default function Ghostwriter() {
       document.removeEventListener("focusin", atPaper);
       document.removeEventListener("focusin", wake);
       document.removeEventListener("focusout", leave);
+      cancelAnimationFrame(syncFrame);
       document.removeEventListener("selectionchange", sync);
       document.removeEventListener("keydown", strike);
       document.removeEventListener("keydown", resume);

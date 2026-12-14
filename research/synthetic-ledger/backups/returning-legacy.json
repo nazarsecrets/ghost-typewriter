@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "exportedAt": "2026-12-28T00:00:00.000Z",
+  "synthetic": true,
+  "drafts": [
+    {
+      "id": "legacy-0",
+      "title": "Earlier draft",
+      "content": "Synthetic words.",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "legacy-1",
+      "title": "Earlier draft",
+      "content": "Synthetic words.",
+      "updatedAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "legacy-2",
+      "title": "Earlier draft",
+      "content": "Synthetic words.",
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "legacy-3",
+      "title": "Earlier draft",
+      "content": "Synthetic words.",
+      "updatedAt": "2026-12-19T10:29:57.134Z",
+      "lastWritingSession": "s-5",
+      "continuedAt": "2026-12-16T14:43:14.140Z"
+    },
+    {
+      "id": "d-0",
+      "title": "",
+      "content": "Synthetic words.",
+      "updatedAt": "2026-12-24T10:03:05.282Z",
+      "createdAt": "2026-12-20T16:09:18.457Z",
+      "firstWordAt": "2026-12-20T16:10:38.052Z",
+      "lastWritingSession": "s-10",
+      "ghostReadings": 1,
+      "continuedAt": "2026-12-21T16:43:24.618Z"
+    }
+  ]
+}

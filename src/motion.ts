@@ -54,7 +54,7 @@ export function stopWritingScroll() { writingScroll?.cancel(); writingScroll = n
  * that feed is what keeps the next line off the platen. */
 export function stopWritingGlide() { if (!ratcheting) stopWritingScroll(); }
 
-export function focusParagraph(element: HTMLElement | null, caretOffset = 0) {
+export function focusParagraph(element: HTMLElement | null, caretOffset = 0, immediate = false) {
   stopWritingScroll();
   if (!element) return 0;
   const scroller = document.scrollingElement as HTMLElement | null;
@@ -65,7 +65,7 @@ export function focusParagraph(element: HTMLElement | null, caretOffset = 0) {
   const line = parseFloat(getComputedStyle(element).lineHeight) || 36;
   const lines = Math.round(Math.abs(delta) / line);
   // The position is the rule; only the travel to it is motion.
-  if (reduceMotion()) { scroller.scrollTop = target; return delta > 0 ? lines : 0; }
+  if (immediate || reduceMotion()) { scroller.scrollTop = target; return delta > 0 ? lines : 0; }
   // The desk feeds paper like a platen ratchet: a few lines step, notch by
   // notch. A long jump (opening a draft, clicking far away) still glides.
   ratcheting = lines >= 1 && lines <= RATCHET_LINES;

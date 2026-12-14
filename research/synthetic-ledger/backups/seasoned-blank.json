@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "exportedAt": "2026-12-28T00:00:00.000Z",
+  "synthetic": true,
+  "drafts": [
+    {
+      "id": "d-0",
+      "title": "",
+      "content": "Synthetic words.",
+      "updatedAt": "2026-12-14T16:45:17.970Z",
+      "createdAt": "2026-12-14T16:45:09.689Z",
+      "firstWordAt": "2026-12-14T16:45:17.970Z",
+      "lastWritingSession": "s-0",
+      "ghostReadings": 0
+    },
+    {
+      "id": "d-1",
+      "title": "",
+      "content": "Synthetic words.",
+      "updatedAt": "2026-12-17T08:33:04.943Z",
+      "createdAt": "2026-12-16T15:11:54.869Z",
+      "firstWordAt": "2026-12-16T15:12:24.631Z",
+      "lastWritingSession": "s-3",
+      "ghostReadings": 0,
+      "continuedAt": "2026-12-17T08:33:04.943Z"
+    },
+    {
+      "id": "d-2",
+      "title": "",
+      "content": "Synthetic words.",
+      "updatedAt": "2026-12-20T14:21:55.464Z",
+      "createdAt": "2026-12-20T14:21:19.027Z",
+      "firstWordAt": "2026-12-20T14:21:55.464Z",
+      "lastWritingSession": "s-6",
+      "ghostReadings": 0
+    },
+    {
+      "id": "d-3",
+      "title": "",
+      "content": "Synthetic words.",
+      "updatedAt": "2026-12-27T11:52:33.875Z",
+      "createdAt": "2026-12-27T11:52:24.383Z",
+      "firstWordAt": "2026-12-27T11:52:33.875Z",
+      "lastWritingSession": "s-13",
+      "ghostReadings": 0
+    }
+  ]
+}

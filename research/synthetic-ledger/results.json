@@ -1,0 +1,287 @@
+{
+  "synthetic": true,
+  "runs": 2000,
+  "seedNote": "Deterministic: rerun reproduces these numbers.",
+  "results": [
+    {
+      "persona": "Seasoned · steady",
+      "id": "seasoned-steady",
+      "assumptions": {
+        "id": "seasoned-steady",
+        "label": "Seasoned · steady",
+        "sessionDay": 0.6,
+        "newDraft": 0.35,
+        "topic": 0.5,
+        "latency": {
+          "topic": 25,
+          "blank": 45
+        },
+        "sigma": 0.8,
+        "noWord": 0.05,
+        "finish": 0.6,
+        "sessionsToFinish": 3,
+        "repeatHandoff": 0.3,
+        "query": 0.4,
+        "legacy": 0
+      },
+      "truth": {
+        "handoffWeekRate": 0.41,
+        "continuedRate": 0.75,
+        "medianLatency": 33,
+        "topicMedian": 26,
+        "blankMedian": 46,
+        "comingHealthy": true,
+        "startingHealthy": true
+      },
+      "passRate": {
+        "handoffWeek2": 42,
+        "handoffEitherWeek": 64,
+        "comingBack": 84,
+        "gettingStartedAsWritten": 50,
+        "gettingStartedMedianOnly": 84
+      },
+      "reliability": {
+        "comingBackDecidedRuns": 26,
+        "comingBackRightWhenDecided": 56,
+        "comingBackAsWrittenRight": 84,
+        "comingBackMatureRight": 89,
+        "comingBackMatureKnownRuns": 100,
+        "startingMedianRightWhenKnown": 84,
+        "runsWithBothWeeksTimed": 82
+      },
+      "medianEligible": 4,
+      "medianTimedStarts": 4,
+      "topicVsBlank": {
+        "naturalComparableRuns": 4,
+        "naturalRightDirection": 76,
+        "alternatingComparableRuns": 5,
+        "alternatingRightDirection": 82
+      },
+      "invisibleStallsPercent": 5
+    },
+    {
+      "persona": "Seasoned · blank page",
+      "id": "seasoned-blank",
+      "assumptions": {
+        "id": "seasoned-blank",
+        "label": "Seasoned · blank page",
+        "sessionDay": 0.5,
+        "newDraft": 0.4,
+        "topic": 0.15,
+        "latency": {
+          "topic": 30,
+          "blank": 20
+        },
+        "sigma": 0.7,
+        "noWord": 0.05,
+        "finish": 0.55,
+        "sessionsToFinish": 2.5,
+        "repeatHandoff": 0.2,
+        "query": 0.1,
+        "legacy": 0
+      },
+      "truth": {
+        "handoffWeekRate": 0.4,
+        "continuedRate": 0.68,
+        "medianLatency": 21,
+        "topicMedian": 29,
+        "blankMedian": 20,
+        "comingHealthy": true,
+        "startingHealthy": true
+      },
+      "passRate": {
+        "handoffWeek2": 35,
+        "handoffEitherWeek": 55,
+        "comingBack": 76,
+        "gettingStartedAsWritten": 59,
+        "gettingStartedMedianOnly": 98
+      },
+      "reliability": {
+        "comingBackDecidedRuns": 21,
+        "comingBackRightWhenDecided": 38,
+        "comingBackAsWrittenRight": 76,
+        "comingBackMatureRight": 83,
+        "comingBackMatureKnownRuns": 99,
+        "startingMedianRightWhenKnown": 98,
+        "runsWithBothWeeksTimed": 80
+      },
+      "medianEligible": 3,
+      "medianTimedStarts": 3,
+      "topicVsBlank": {
+        "naturalComparableRuns": 0,
+        "naturalRightDirection": 33,
+        "alternatingComparableRuns": 4,
+        "alternatingRightDirection": 72
+      },
+      "invisibleStallsPercent": 5
+    },
+    {
+      "persona": "Novice · topic-led",
+      "id": "novice-topic",
+      "assumptions": {
+        "id": "novice-topic",
+        "label": "Novice · topic-led",
+        "sessionDay": 0.4,
+        "newDraft": 0.5,
+        "topic": 0.85,
+        "latency": {
+          "topic": 50,
+          "blank": 150
+        },
+        "sigma": 1,
+        "noWord": 0.2,
+        "finish": 0.3,
+        "sessionsToFinish": 4,
+        "repeatHandoff": 0.1,
+        "query": 0.8,
+        "legacy": 0
+      },
+      "truth": {
+        "handoffWeekRate": 0.09,
+        "continuedRate": 0.52,
+        "medianLatency": 56,
+        "topicMedian": 50,
+        "blankMedian": 171,
+        "comingHealthy": true,
+        "startingHealthy": true
+      },
+      "passRate": {
+        "handoffWeek2": 12,
+        "handoffEitherWeek": 20,
+        "comingBack": 64,
+        "gettingStartedAsWritten": 31,
+        "gettingStartedMedianOnly": 47
+      },
+      "reliability": {
+        "comingBackDecidedRuns": 10,
+        "comingBackRightWhenDecided": 17,
+        "comingBackAsWrittenRight": 64,
+        "comingBackMatureRight": 74,
+        "comingBackMatureKnownRuns": 94,
+        "startingMedianRightWhenKnown": 48,
+        "runsWithBothWeeksTimed": 67
+      },
+      "medianEligible": 3,
+      "medianTimedStarts": 3,
+      "topicVsBlank": {
+        "naturalComparableRuns": 0,
+        "naturalRightDirection": 100,
+        "alternatingComparableRuns": 2,
+        "alternatingRightDirection": 87
+      },
+      "invisibleStallsPercent": 20
+    },
+    {
+      "persona": "Novice · sporadic",
+      "id": "novice-sporadic",
+      "assumptions": {
+        "id": "novice-sporadic",
+        "label": "Novice · sporadic",
+        "sessionDay": 0.2,
+        "newDraft": 0.6,
+        "topic": 0.6,
+        "latency": {
+          "topic": 70,
+          "blank": 140
+        },
+        "sigma": 1.1,
+        "noWord": 0.3,
+        "finish": 0.2,
+        "sessionsToFinish": 3,
+        "repeatHandoff": 0,
+        "query": 0.3,
+        "legacy": 0
+      },
+      "truth": {
+        "handoffWeekRate": 0.04,
+        "continuedRate": 0.48,
+        "medianLatency": 80,
+        "topicMedian": 62,
+        "blankMedian": 173,
+        "comingHealthy": false,
+        "startingHealthy": false
+      },
+      "passRate": {
+        "handoffWeek2": 3,
+        "handoffEitherWeek": 5,
+        "comingBack": 37,
+        "gettingStartedAsWritten": 22,
+        "gettingStartedMedianOnly": 26
+      },
+      "reliability": {
+        "comingBackDecidedRuns": 1,
+        "comingBackRightWhenDecided": 100,
+        "comingBackAsWrittenRight": 52,
+        "comingBackMatureRight": 41,
+        "comingBackMatureKnownRuns": 56,
+        "startingMedianRightWhenKnown": 70,
+        "runsWithBothWeeksTimed": 31
+      },
+      "medianEligible": 1,
+      "medianTimedStarts": 1,
+      "topicVsBlank": {
+        "naturalComparableRuns": 0,
+        "naturalRightDirection": null,
+        "alternatingComparableRuns": 0,
+        "alternatingRightDirection": null
+      },
+      "invisibleStallsPercent": 30
+    },
+    {
+      "persona": "Returning · legacy drafts",
+      "id": "returning-legacy",
+      "assumptions": {
+        "id": "returning-legacy",
+        "label": "Returning · legacy drafts",
+        "sessionDay": 0.55,
+        "newDraft": 0.25,
+        "topic": 0.5,
+        "latency": {
+          "topic": 30,
+          "blank": 50
+        },
+        "sigma": 0.8,
+        "noWord": 0.05,
+        "finish": 0.5,
+        "sessionsToFinish": 3,
+        "repeatHandoff": 0.2,
+        "query": 0.3,
+        "legacy": 4
+      },
+      "truth": {
+        "handoffWeekRate": 0.29,
+        "continuedRate": 0.84,
+        "medianLatency": 39,
+        "topicMedian": 30,
+        "blankMedian": 55,
+        "comingHealthy": true,
+        "startingHealthy": true
+      },
+      "passRate": {
+        "handoffWeek2": 29,
+        "handoffEitherWeek": 65,
+        "comingBack": 73,
+        "gettingStartedAsWritten": 47,
+        "gettingStartedMedianOnly": 62
+      },
+      "reliability": {
+        "comingBackDecidedRuns": 2,
+        "comingBackRightWhenDecided": 50,
+        "comingBackAsWrittenRight": 73,
+        "comingBackMatureRight": 93,
+        "comingBackMatureKnownRuns": 74,
+        "startingMedianRightWhenKnown": 72,
+        "runsWithBothWeeksTimed": 40
+      },
+      "medianEligible": 2,
+      "medianTimedStarts": 2,
+      "topicVsBlank": {
+        "naturalComparableRuns": 0,
+        "naturalRightDirection": 100,
+        "alternatingComparableRuns": 0,
+        "alternatingRightDirection": 100
+      },
+      "invisibleStallsPercent": 5
+    }
+  ]
+}

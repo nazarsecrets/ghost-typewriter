@@ -42,6 +42,8 @@ copy holder, labelled frame) are built locally and uncommitted. Author evidence
 
 ## 🔄 In progress
 
+- 🔄 **2026-12-14 [Dev]** Diagnose and fix writing-line/caret misalignment while typing on the desk, including wrapping and paragraph changes.
+
 
 _Nothing in progress. P1-2, P1-3 implementation, and P1-1 desk logic are complete locally; author evidence and calibration remain pending._
 
@@ -60,7 +62,9 @@ _Nothing in progress. P1-2, P1-3 implementation, and P1-1 desk logic are complet
 
 ### P1 — ends of the loop
 
-- ⬜ **[UX] P1-3 (author)** Collect two weeks of real writing and run `npm run ledger -- <backup.json>` to assess exported pieces, topic versus blank entry, first-word latency and later-session continuation. Implementation is complete; no real-use outcome improvement is claimed.
+- ⬜ **[UX] P1-3 (author)** Collect two weeks of real writing and run `npm run ledger -- <backup.json>` to assess exported pieces, topic versus blank entry, first-word latency and later-session continuation. Implementation is complete; no real-use outcome improvement is claimed. A synthetic rehearsal ran 2026-12-14 (`docs/synthetic-ledger-study.md`); it validates the ledger, not outcomes, so this real run remains.
+- ⬜ **[UX] P1-3 protocol amendments (author decision)** Accept or reject the synthetic study's proposals for `docs/proving-the-core.md` §1: hand-off across both weeks, start rule on the median only, coming back on drafts begun 3+ days earlier, topic versus blank moved to a six-to-eight-week window.
+- ⬜ **[UX+Dev] Count failed starts (author decision first)** On this device only, count drafts opened and left before any word; the ledger cannot see them today (5% of starts for seasoned personas, 20–30% for novices in the synthetic study).
 
 - ⬜ **[UX] P1-1 (author)** Frames and verdicts: an agent may draft candidate frames into `data/frame-candidates.md` for the author to accept or strike (frames stay author-owned); the author runs `npm run topics:review` weekly and records ~3 verdicts in `data/editorial-verdicts.json` (still empty). Every accepted provocation needs five guide lines in `src/writingGuideCopy.json`. Replaces the earlier separate frames and verdicts items.
 - ⬜ **[UX] P1-4 (author; was on hold since 2026-11-11)** Long-session comfort on the desk (T5 replaced the open white canvas on 2026-12-14, so earlier impressions no longer count): three ≥25-minute real writing sessions (one with sound, one in the evening), five questions logged per session in `docs/comfort-log.md`; cut or halve any motion named distracting twice, otherwise close. Run before any theme work. Critique §5 P1-4.
@@ -111,6 +115,20 @@ Root cause: the theme was defined by props (typewriter, plume, diary), not one s
 ---
 
 ## ✅ Completed
+
+- ✅ **2026-12-14 [UX+Dev] P1-3 synthetic rehearsal and ledger splits**
+  ```text
+  Rehearse the P1-3 ledger on synthetic writers and split its signals
+
+  Add a seeded simulation of five assumed writer personas (novice and
+  seasoned) that writes real-format backups and runs them through the
+  real parser and ledger, and compares 2,000 two-week runs per persona
+  with each persona's long-run truth. Clearly labelled synthetic. The
+  ledger now also reports first-word time by week begun, topic versus
+  blank with a too-few-to-compare guard, and continuation for drafts
+  begun three or more days before the latest activity.
+  ```
+  Synthetic only, not evidence about writers: two weeks is too few for the week-2-only hand-off rule (a healthy steady writer fails it in 58% of runs) and the week-to-week start clause (50% pass vs 84% on the median alone); counting continuation only for drafts with 3+ days left raises agreement 84→89%, 76→83%, 64→74% and 73→93% for the regular writers; topic versus blank is comparable in 0–5% of runs even with deliberate alternation; 5–30% of starts are invisible to the ledger. All five synthetic backups pass `parseBackup`. `node --import tsx --test tests/*.test.ts tests/*.test.mjs` 27/27, `npm run ghost:check` 12/12, `npm run build` passes. Real P1-3 run, protocol amendments and a failed-start counter remain pending.
 
 - ✅ **2026-12-14 [UX+Dev] T5 Keep the edited paragraph above the platen**
   ```text

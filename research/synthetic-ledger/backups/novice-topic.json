@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "exportedAt": "2026-12-28T00:00:00.000Z",
+  "synthetic": true,
+  "drafts": [
+    {
+      "id": "d-0",
+      "title": "",
+      "content": "Synthetic words.",
+      "updatedAt": "2026-12-15T16:51:07.442Z",
+      "createdAt": "2026-12-14T19:55:01.024Z",
+      "firstWordAt": "2026-12-14T19:55:28.432Z",
+      "lastWritingSession": "s-1",
+      "ghostReadings": 1,
+      "topic": {
+        "id": "synthetic-topic",
+        "title": "Synthetic prompt",
+        "tag": "Process",
+        "origin": "curated",
+        "category": "Evergreen",
+        "teaser": "Synthetic"
+      },
+      "continuedAt": "2026-12-15T16:51:07.442Z"
+    },
+    {
+      "id": "d-1",
+      "title": "",
+      "content": "Synthetic words.",
+      "updatedAt": "2026-12-16T21:08:05.641Z",
+      "createdAt": "2026-12-16T21:07:45.962Z",
+      "firstWordAt": "2026-12-16T21:08:05.641Z",
+      "lastWritingSession": "s-2",
+      "ghostReadings": 0,
+      "topic": {
+        "id": "synthetic-topic",
+        "title": "Synthetic prompt",
+        "tag": "Process",
+        "origin": "curated",
+        "category": "Evergreen",
+        "teaser": "Synthetic"
+      }
+    },
+    {
+      "id": "d-2",
+      "title": "",
+      "content": "Synthetic words.",
+      "updatedAt": "2026-12-19T17:29:20.670Z",
+      "createdAt": "2026-12-19T17:28:55.014Z",
+      "firstWordAt": "2026-12-19T17:29:20.670Z",
+      "lastWritingSession": "s-5",
+      "ghostReadings": 0,
+      "topic": {
+        "id": "synthetic-topic",
+        "title": "Synthetic prompt",
+        "tag": "Process",
+        "origin": "curated",
+        "category": "Evergreen",
+        "teaser": "Synthetic"
+      }
+    },
+    {
+      "id": "d-3",
+      "title": "",
+      "content": "Synthetic words.",
+      "updatedAt": "2026-12-22T08:57:46.708Z",
+      "createdAt": "2026-12-22T08:57:23.902Z",
+      "firstWordAt": "2026-12-22T08:57:46.708Z",
+      "lastWritingSession": "s-8",
+      "ghostReadings": 0,
+      "topic": {
+        "id": "synthetic-topic",
+        "title": "Synthetic prompt",
+        "tag": "Process",
+        "origin": "curated",
+        "category": "Evergreen",
+        "teaser": "Synthetic"
+      }
+    },
+    {
+      "id": "d-4",
+      "title": "",
+      "content": "Synthetic words.",
+      "updatedAt": "2026-12-25T21:00:56.188Z",
+      "createdAt": "2026-12-23T15:14:43.981Z",
+      "firstWordAt": "2026-12-23T15:15:02.539Z",
+      "lastWritingSession": "s-11",
+      "ghostReadings": 1,
+      "topic": {
+        "id": "synthetic-topic",
+        "title": "Synthetic prompt",
+        "tag": "Process",
+        "origin": "curated",
+        "category": "Evergreen",
+        "teaser": "Synthetic"
+      },
+      "continuedAt": "2026-12-25T21:00:56.188Z"
+    }
+  ]
+}

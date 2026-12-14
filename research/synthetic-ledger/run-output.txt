@@ -1,0 +1,111 @@
+
+=== Seasoned · steady (synthetic sample) ===
+Private draft ledger (this backup only; weeks start Monday, UTC)
+
+Distinct manuscripts copied or downloaded per week:
+2026-12-14: 2 (topic 1, blank 1, unknown 0)
+2026-12-21: 1 (topic 1, blank 0, unknown 0)
+
+Draft entry: topic 2, blank 2, unknown 0
+Median entry to first word: 33.3 seconds (4 known samples)
+Continued in a later writing session: 4 of 4 (100.0%)
+  of drafts begun 3+ days before the latest activity: 4 of 4
+Entry to first word by week begun:
+  2026-12-14: 34.3 seconds (3 samples)
+  2026-12-21: 32.4 seconds (1 sample)
+Entry to first word, topic vs blank: topic 33.3 s (2), blank 70.3 s (2) - too few to compare (3 each needed)
+Successful Ghost readings: 2 across 4 drafts with recorded counts
+
+Handoffs are not confirmed publications. Repeat handoffs count once per draft per week.
+Earlier drafts have unknown creation/first-word/session history. No dates are inferred.
+A later writing session means a new app load followed by a prose edit, not just reopening a draft.
+Deleted drafts and activity outside this backup are unavailable. Today visits and topic rotations are not recorded.
+
+=== Seasoned · blank page (synthetic sample) ===
+Private draft ledger (this backup only; weeks start Monday, UTC)
+
+Distinct manuscripts copied or downloaded per week:
+No recorded handoffs.
+
+Draft entry: topic 0, blank 4, unknown 0
+Median entry to first word: 19.6 seconds (4 known samples)
+Continued in a later writing session: 1 of 4 (25.0%)
+  of drafts begun 3+ days before the latest activity: 1 of 3
+Entry to first word by week begun:
+  2026-12-14: 29.8 seconds (3 samples)
+  2026-12-21: 9.5 seconds (1 sample)
+Entry to first word, topic vs blank: topic unknown (0), blank 19.6 s (4) - too few to compare (3 each needed)
+Successful Ghost readings: 0 across 4 drafts with recorded counts
+
+Handoffs are not confirmed publications. Repeat handoffs count once per draft per week.
+Earlier drafts have unknown creation/first-word/session history. No dates are inferred.
+A later writing session means a new app load followed by a prose edit, not just reopening a draft.
+Deleted drafts and activity outside this backup are unavailable. Today visits and topic rotations are not recorded.
+
+=== Novice · topic-led (synthetic sample) ===
+Private draft ledger (this backup only; weeks start Monday, UTC)
+
+Distinct manuscripts copied or downloaded per week:
+No recorded handoffs.
+
+Draft entry: topic 5, blank 0, unknown 0
+Median entry to first word: 22.8 seconds (5 known samples)
+Continued in a later writing session: 2 of 5 (40.0%)
+  of drafts begun 3+ days before the latest activity: 1 of 4
+Entry to first word by week begun:
+  2026-12-14: 25.7 seconds (3 samples)
+  2026-12-21: 20.7 seconds (2 samples)
+Entry to first word, topic vs blank: topic 22.8 s (5), blank unknown (0) - too few to compare (3 each needed)
+Successful Ghost readings: 2 across 5 drafts with recorded counts
+
+Handoffs are not confirmed publications. Repeat handoffs count once per draft per week.
+Earlier drafts have unknown creation/first-word/session history. No dates are inferred.
+A later writing session means a new app load followed by a prose edit, not just reopening a draft.
+Deleted drafts and activity outside this backup are unavailable. Today visits and topic rotations are not recorded.
+
+=== Novice · sporadic (synthetic sample) ===
+Private draft ledger (this backup only; weeks start Monday, UTC)
+
+Distinct manuscripts copied or downloaded per week:
+No recorded handoffs.
+
+Draft entry: topic 0, blank 1, unknown 0
+Median entry to first word: 89.1 seconds (1 known samples)
+Continued in a later writing session: 1 of 1 (100.0%)
+  of drafts begun 3+ days before the latest activity: 1 of 1
+Entry to first word by week begun:
+  2026-12-21: 89.1 seconds (1 sample)
+Entry to first word, topic vs blank: topic unknown (0), blank 89.1 s (1) - too few to compare (3 each needed)
+Successful Ghost readings: 0 across 1 drafts with recorded counts
+
+Handoffs are not confirmed publications. Repeat handoffs count once per draft per week.
+Earlier drafts have unknown creation/first-word/session history. No dates are inferred.
+A later writing session means a new app load followed by a prose edit, not just reopening a draft.
+Deleted drafts and activity outside this backup are unavailable. Today visits and topic rotations are not recorded.
+
+=== Returning · legacy drafts (synthetic sample) ===
+Private draft ledger (this backup only; weeks start Monday, UTC)
+
+Distinct manuscripts copied or downloaded per week:
+No recorded handoffs.
+
+Draft entry: topic 0, blank 1, unknown 4
+Median entry to first word: 79.6 seconds (1 known samples)
+Continued in a later writing session: 1 of 1 (100.0%)
+  of drafts begun 3+ days before the latest activity: 1 of 1
+Entry to first word by week begun:
+  2026-12-14: 79.6 seconds (1 sample)
+Entry to first word, topic vs blank: topic unknown (0), blank 79.6 s (1) - too few to compare (3 each needed)
+Successful Ghost readings: 1 across 1 drafts with recorded counts
+
+Handoffs are not confirmed publications. Repeat handoffs count once per draft per week.
+Earlier drafts have unknown creation/first-word/session history. No dates are inferred.
+A later writing session means a new app load followed by a prose edit, not just reopening a draft.
+Deleted drafts and activity outside this backup are unavailable. Today visits and topic rotations are not recorded.
+
+=== Monte Carlo (synthetic, 2000 two-week runs per persona) ===
+{"persona":"Seasoned · steady","id":"seasoned-steady","truth":{"handoffWeekRate":0.41,"continuedRate":0.75,"medianLatency":33,"topicMedian":26,"blankMedian":46,"comingHealthy":true,"startingHealthy":true},"passRate":{"handoffWeek2":42,"handoffEitherWeek":64,"comingBack":84,"gettingStartedAsWritten":50,"gettingStartedMedianOnly":84},"reliability":{"comingBackDecidedRuns":26,"comingBackRightWhenDecided":56,"comingBackAsWrittenRight":84,"comingBackMatureRight":89,"comingBackMatureKnownRuns":100,"startingMedianRightWhenKnown":84,"runsWithBothWeeksTimed":82},"medianEligible":4,"medianTimedStarts":4,"topicVsBlank":{"naturalComparableRuns":4,"naturalRightDirection":76,"alternatingComparableRuns":5,"alternatingRightDirection":82},"invisibleStallsPercent":5}
+{"persona":"Seasoned · blank page","id":"seasoned-blank","truth":{"handoffWeekRate":0.4,"continuedRate":0.68,"medianLatency":21,"topicMedian":29,"blankMedian":20,"comingHealthy":true,"startingHealthy":true},"passRate":{"handoffWeek2":35,"handoffEitherWeek":55,"comingBack":76,"gettingStartedAsWritten":59,"gettingStartedMedianOnly":98},"reliability":{"comingBackDecidedRuns":21,"comingBackRightWhenDecided":38,"comingBackAsWrittenRight":76,"comingBackMatureRight":83,"comingBackMatureKnownRuns":99,"startingMedianRightWhenKnown":98,"runsWithBothWeeksTimed":80},"medianEligible":3,"medianTimedStarts":3,"topicVsBlank":{"naturalComparableRuns":0,"naturalRightDirection":33,"alternatingComparableRuns":4,"alternatingRightDirection":72},"invisibleStallsPercent":5}
+{"persona":"Novice · topic-led","id":"novice-topic","truth":{"handoffWeekRate":0.09,"continuedRate":0.52,"medianLatency":56,"topicMedian":50,"blankMedian":171,"comingHealthy":true,"startingHealthy":true},"passRate":{"handoffWeek2":12,"handoffEitherWeek":20,"comingBack":64,"gettingStartedAsWritten":31,"gettingStartedMedianOnly":47},"reliability":{"comingBackDecidedRuns":10,"comingBackRightWhenDecided":17,"comingBackAsWrittenRight":64,"comingBackMatureRight":74,"comingBackMatureKnownRuns":94,"startingMedianRightWhenKnown":48,"runsWithBothWeeksTimed":67},"medianEligible":3,"medianTimedStarts":3,"topicVsBlank":{"naturalComparableRuns":0,"naturalRightDirection":100,"alternatingComparableRuns":2,"alternatingRightDirection":87},"invisibleStallsPercent":20}
+{"persona":"Novice · sporadic","id":"novice-sporadic","truth":{"handoffWeekRate":0.04,"continuedRate":0.48,"medianLatency":80,"topicMedian":62,"blankMedian":173,"comingHealthy":false,"startingHealthy":false},"passRate":{"handoffWeek2":3,"handoffEitherWeek":5,"comingBack":37,"gettingStartedAsWritten":22,"gettingStartedMedianOnly":26},"reliability":{"comingBackDecidedRuns":1,"comingBackRightWhenDecided":100,"comingBackAsWrittenRight":52,"comingBackMatureRight":41,"comingBackMatureKnownRuns":56,"startingMedianRightWhenKnown":70,"runsWithBothWeeksTimed":31},"medianEligible":1,"medianTimedStarts":1,"topicVsBlank":{"naturalComparableRuns":0,"naturalRightDirection":null,"alternatingComparableRuns":0,"alternatingRightDirection":null},"invisibleStallsPercent":30}
+{"persona":"Returning · legacy drafts","id":"returning-legacy","truth":{"handoffWeekRate":0.29,"continuedRate":0.84,"medianLatency":39,"topicMedian":30,"blankMedian":55,"comingHealthy":true,"startingHealthy":true},"passRate":{"handoffWeek2":29,"handoffEitherWeek":65,"comingBack":73,"gettingStartedAsWritten":47,"gettingStartedMedianOnly":62},"reliability":{"comingBackDecidedRuns":2,"comingBackRightWhenDecided":50,"comingBackAsWrittenRight":73,"comingBackMatureRight":93,"comingBackMatureKnownRuns":74,"startingMedianRightWhenKnown":72,"runsWithBothWeeksTimed":40},"medianEligible":2,"medianTimedStarts":2,"topicVsBlank":{"naturalComparableRuns":0,"naturalRightDirection":100,"alternatingComparableRuns":0,"alternatingRightDirection":100},"invisibleStallsPercent":5}

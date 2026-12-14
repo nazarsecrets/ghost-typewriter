@@ -18,7 +18,7 @@ These come from `npm run ledger -- <backup.json>` at the end of each week:
 | Coming back | Continued in a later writing session | Half or more of eligible drafts |
 | Getting started | Median entry to first word | Under 60 seconds, and no worse in week 2 than week 1 |
 
-These are the author's own targets for a personal tool, not benchmarks. If the
+These are the author's own targets for a personal tool, not benchmarks. A synthetic rehearsal (`docs/synthetic-ledger-study.md`, 2026-12-14) found the week-2-only hand-off and the week-to-week start comparison too noisy for two weeks of one writer, and proposes amendments for the author to accept or reject before day 14. If the
 core fails, fix the core first (topics, Read through, Query) before touching the
 theme: a theme can't rescue a tool you don't return to.
 
