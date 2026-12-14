@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "577be07924fc",
+    "verdict": "drop",
+    "note": "Event promotion for the December 1 conference, rather than an observed product or design development. Exclude from the writing desk."
+  },
+  {
+    "id": "7a7c98e576ea",
+    "verdict": "drop",
+    "note": "Recruitment announcement. The senior-role keyword should not turn a job listing into a leadership provocation."
+  },
+  {
+    "id": "679cad795361",
+    "verdict": "retheme",
+    "theme": "Interfaces and attention",
+    "note": "The article examines how payment-state labels, checkmarks, timers and dispute visibility can obscure consequences. Interface attention is more specific than the generic Process fallback."
+  }
+]

@@ -31,6 +31,9 @@ const THEMES: Theme[] = [
       "When does consistency stop helping a team think clearly?",
       "What judgment should a design system preserve rather than automate?",
       "Who gets to decide when the system should be broken?",
+      "What does a team lose when every design-system exception looks like a mistake?",
+      "Which decision should a design system explain before it enforces a rule?",
+      "When does adopting a shared component make a product harder to understand?",
     ],
   },
   {
@@ -41,6 +44,9 @@ const THEMES: Theme[] = [
       "What makes an insight powerful enough to change a team's direction?",
       "When does research create understanding, and when does it merely create evidence?",
       "Which part of research work most often disappears between learning and deciding?",
+      "What would let a research finding survive the next planning meeting?",
+      "Which disagreement is your research plan avoiding?",
+      "When does a polished research artifact hide an unresolved question?",
     ],
   },
   {
@@ -51,6 +57,9 @@ const THEMES: Theme[] = [
       "What should a designer make legible when the system cannot promise the same answer twice?",
       "Where should human judgment remain visible in an AI-assisted workflow?",
       "How does product responsibility change when an interface can act on a person's behalf?",
+      "What should happen when an agent's next step is reasonable but unwanted?",
+      "Which part of an AI-assisted result needs a way to be checked?",
+      "Where does the work go when AI makes the visible task faster?",
     ],
   },
   {
@@ -130,7 +139,7 @@ const FALLBACKS: Record<Tag, { title: string; provocations: string[] }> = {
   Research: { title: "Evidence and conviction", provocations: ["What would have to be learned before your opinion on this should change?"] },
   AI: { title: "Human judgment in technology", provocations: ["Where should human judgment remain visible as this technology enters the work?"] },
   Leadership: { title: "The shape of responsibility", provocations: ["What responsibility becomes easier to overlook as this kind of work changes?"] },
-  Process: { title: "How the work gets made", provocations: ["Which assumption about how this work gets done deserves to be questioned?"] },
+  Process: { title: "How the work gets made", provocations: ["Which assumption about how this work gets done deserves to be questioned?", "Which status in your workflow records a claim rather than a checked fact?", "What should a product make easier to question when something goes wrong?", "Where should a workflow slow down so people can recover control?"] },
   Ethics: { title: "Product choices and power", provocations: ["Who gains agency from this product choice, and who quietly gives some up?"] },
 };
 

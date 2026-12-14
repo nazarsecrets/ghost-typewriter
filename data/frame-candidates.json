@@ -1,0 +1,164 @@
+{
+  "reviewedAt": "2026-12-14",
+  "status": "accepted",
+  "candidates": [
+    {
+      "id": "DS-1",
+      "theme": "Design systems and judgment",
+      "provocation": "What does a team lose when every design-system exception looks like a mistake?",
+      "guides": [
+        "Recall an exception that helped someone complete a real task.",
+        "What did the shared rule protect, and what did the exception reveal?",
+        "What happened after the exception was allowed or rejected?",
+        "How were exceptions recorded, reviewed, and shared with other teams?",
+        "Whose experience was missing when the rule was judged?"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "DS-2",
+      "theme": "Design systems and judgment",
+      "provocation": "Which decision should a design system explain before it enforces a rule?",
+      "guides": [
+        "Think of a rule whose reason you had to ask someone to explain.",
+        "Where did enforcing the rule conflict with understanding the problem?",
+        "What changed when the reasoning became visible?",
+        "Which document, review, or tool carried the reason behind the rule?",
+        "Who needed that explanation to make a sound decision?"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "DS-3",
+      "theme": "Design systems and judgment",
+      "provocation": "When does adopting a shared component make a product harder to understand?",
+      "guides": [
+        "Recall a shared component that did not fit a particular task.",
+        "What became consistent, and what became less clear?",
+        "What did people do differently after the component was introduced?",
+        "Which component assumption did the product inherit without discussing?",
+        "Who had to work around the mismatch, and how did you notice?"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "AI-1",
+      "theme": "Designing with uncertain systems",
+      "provocation": "What should happen when an agent's next step is reasonable but unwanted?",
+      "guides": [
+        "Recall an automated action that made sense but was not what you wanted.",
+        "Where did a plausible next step diverge from the intended one?",
+        "What happened when the person tried to stop or undo the action?",
+        "Which boundary made permission, timing, or recovery explicit?",
+        "Who carried the consequence of the unwanted action?"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "AI-2",
+      "theme": "Designing with uncertain systems",
+      "provocation": "Which part of an AI-assisted result needs a way to be checked?",
+      "guides": [
+        "Think of an output you could use only after checking one detail.",
+        "What looked convincing before you knew whether it was correct?",
+        "What changed after someone checked the result?",
+        "Where could evidence, limits, or an independent check be found?",
+        "Who had the knowledge and time to verify the result?"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "AI-3",
+      "theme": "Designing with uncertain systems",
+      "provocation": "Where does the work go when AI makes the visible task faster?",
+      "guides": [
+        "Recall a task that became quicker after an AI tool entered the work.",
+        "Which effort disappeared from view, and which effort remained?",
+        "What changed in the time spent checking, coordinating, or repairing?",
+        "Which handoff or measure counted speed without counting the added work?",
+        "Who took on the less visible work, and could they change it?"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "RES-1",
+      "theme": "Research that changes work",
+      "provocation": "What would let a research finding survive the next planning meeting?",
+      "guides": [
+        "Recall a finding that mattered during research but faded during planning.",
+        "What competed with the finding when the team chose its next step?",
+        "Which decision changed, or stayed the same, after the discussion?",
+        "How did the finding travel from its evidence into the planning process?",
+        "Who could carry the finding forward, and who was absent?"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "RES-2",
+      "theme": "Research that changes work",
+      "provocation": "Which disagreement is your research plan avoiding?",
+      "guides": [
+        "Think of a research plan written while the team disagreed about the problem.",
+        "Which assumption was easiest to leave outside the study?",
+        "What happened when the disagreement was addressed or left unresolved?",
+        "How did the brief, method, or timeline shape what could be questioned?",
+        "Whose account of the problem did the plan make hardest to hear?"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "RES-3",
+      "theme": "Research that changes work",
+      "provocation": "When does a polished research artifact hide an unresolved question?",
+      "guides": [
+        "Recall a diagram or report that looked clearer than the underlying evidence.",
+        "What uncertainty became less visible as the artifact became more polished?",
+        "How did the artifact affect the next discussion or decision?",
+        "Where could someone trace the artifact back to observations and limits?",
+        "Who understood the uncertainty, and who saw only the finished artifact?"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "WORK-1",
+      "theme": "How the work gets made",
+      "provocation": "Which status in your workflow records a claim rather than a checked fact?",
+      "guides": [
+        "Recall a status you trusted before learning what it actually recorded.",
+        "Where did a reported action look like a verified outcome?",
+        "What changed when the distinction became explicit?",
+        "Which state, label, or handoff needed a separate verification step?",
+        "Who relied on that status, and who could check it?"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "WORK-2",
+      "theme": "How the work gets made",
+      "provocation": "What should a product make easier to question when something goes wrong?",
+      "guides": [
+        "Think of a failure where the product made the next safe step hard to find.",
+        "Which default encouraged continuing when someone needed to question it?",
+        "What happened after the person challenged the apparent state?",
+        "How did escalation, dispute, or review fit into the main workflow?",
+        "Who could interrupt the process before the consequence became final?"
+      ],
+      "status": "accepted"
+    },
+    {
+      "id": "WORK-3",
+      "theme": "How the work gets made",
+      "provocation": "Where should a workflow slow down so people can recover control?",
+      "guides": [
+        "Recall a fast process that left someone without time to check or recover.",
+        "What did speed help, and what did it make harder to notice?",
+        "What changed when a pause or recovery step was introduced?",
+        "Which deadline, default, or dependency made slowing down difficult?",
+        "Who needed more time, and who set the pace?"
+      ],
+      "status": "accepted"
+    }
+  ],
+  "acceptedAt": "2026-12-14",
+  "acceptedBy": "author (explicit approval in this session)"
+}

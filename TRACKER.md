@@ -30,7 +30,8 @@ which has the step-by-step plan and the done-when check.
 logic built. Theme: Carriage + Query names, margin-query mark, the writing line,
 sustained-flow quieting and the desk (platen, ratchet feed, carriage-return cue,
 copy holder, labelled frame) are built locally and uncommitted. Author evidence
-(P1-1 verdicts, P1-3 ledger, P1-4/T4 comfort) has not started.
+(P1-3 ledger and P1-4/T4 comfort) remains pending. The first author-approved
+P1-1 frame/verdict review is complete (2026-12-14).
 
 ---
 
@@ -41,6 +42,7 @@ copy holder, labelled frame) are built locally and uncommitted. Author evidence
 ---
 
 ## 🔄 In progress
+
 
 
 
@@ -65,7 +67,7 @@ _Nothing in progress. P1-2, P1-3 implementation, and P1-1 desk logic are complet
 - ⬜ **[UX] P1-3 (author; awaiting real evidence)** Collect and assess two weeks of real writing using a dated baseline, day-7/day-14 backups and the revised `docs/proving-the-core.md` protocol. The author confirmed no two-week backups are available (2026-12-14). Synthetic validation and protocol review are complete in `docs/p1-3-evidence-review.md`; they establish no real-use improvement. Topic/blank comparisons remain inconclusive until each has enough observed starts, regardless of weeks elapsed.
 - ⬜ **[UX+Dev] Count failed starts (author decision first)** On this device only, count drafts opened and left before any word; the ledger cannot see them today (5% of starts for seasoned personas, 20–30% for novices in the synthetic study).
 
-- ⬜ **[UX] P1-1 (author)** Frames and verdicts: an agent may draft candidate frames into `data/frame-candidates.md` for the author to accept or strike (frames stay author-owned); the author runs `npm run topics:review` weekly and records ~3 verdicts in `data/editorial-verdicts.json` (still empty). Every accepted provocation needs five guide lines in `src/writingGuideCopy.json`. Replaces the earlier separate frames and verdicts items.
+- ⬜ **[UX] P1-1 weekly maintenance (author)** First review completed 2026-12-14: 12 frames and three verdicts explicitly accepted and applied. On the next weekly review, run `npm run topics:review`, inspect remaining reuse (currently 5/4/4 topics on three questions), and record ~3 source-grounded verdicts as warranted. `data/frame-candidates.md` retains the accepted packet and evidence; frames remain author-owned.
 - ⬜ **[UX] P1-4 (author; was on hold since 2026-11-11)** Long-session comfort on the desk (T5 replaced the open white canvas on 2026-12-14, so earlier impressions no longer count): three ≥25-minute real writing sessions (one with sound, one in the evening), five questions logged per session in `docs/comfort-log.md`; cut or halve any motion named distracting twice, otherwise close. Run before any theme work. Critique §5 P1-4.
 - ⬜ **[UX+Dev] P1-5** Ghost live quality and carried questions: 18-reading sampling rubric (5 lenses + Editor's slip × 3 real drafts) recorded in `GHOST_VALIDATION.md`, tightening `GHOST_SYSTEM` where under 75% pass; add **Keep this question** on slip questions, appending to the Park note without touching prose. Critique §5 P1-5.
 
@@ -113,6 +115,16 @@ Root cause: the theme was defined by props (typewriter, plume, diary), not one s
 ---
 
 ## ✅ Completed
+
+- ✅ **2026-12-14 [UX] P1-1 first author-approved editorial review**
+  ```text
+  Expand authored frames and apply three editorial verdicts
+
+  Add twelve author-approved provocations and their sixty guide lines.
+  Drop an event promotion and job listing; retheme the P2P interface story.
+  Retain the accepted candidate packet and source-grounded decision notes.
+  ```
+  `npm run topics:review` ran before and after; the author explicitly accepted all 12 frames and all three verdicts in this session. Rebuild produces 36 topics with 3 applied, 0 stale and 0 invalid verdicts. Build/guide check passes (72 sets), pipeline typecheck and all nine P1 tests pass; dropped IDs are absent and the retheme is verified. `data/frame-candidates.md` records source evidence and remaining 5/4/4 reuse; weekly maintenance remains pending, without claiming future reviews occurred. Existing author desk-trial next action confirmed. Local changes, uncommitted.
 
 - ✅ **2026-12-14 [UX+Dev] T5d Re-record the README clip on the desk**
   ```text

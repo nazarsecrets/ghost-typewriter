@@ -1,21 +1,16 @@
 {
-  "generatedAt": "2026-12-14T06:15:39.996Z",
+  "generatedAt": "2026-12-14T07:38:05.055Z",
   "summary": {
-    "topics": 38,
-    "flagged": 16,
+    "topics": 36,
+    "flagged": 14,
     "byFlag": {
-      "fallback-frame": 3,
+      "fallback-frame": 2,
       "thin-match": 10,
-      "ambiguous": 5
+      "ambiguous": 4
     },
     "weakKeywords": [
       {
         "keyword": "participant",
-        "theme": "Research that changes work",
-        "flagged": 3
-      },
-      {
-        "keyword": "usability",
         "theme": "Research that changes work",
         "flagged": 3
       },
@@ -25,14 +20,9 @@
         "flagged": 3
       },
       {
-        "keyword": "research",
+        "keyword": "usability",
         "theme": "Research that changes work",
-        "flagged": 2
-      },
-      {
-        "keyword": "interview",
-        "theme": "Research that changes work",
-        "flagged": 2
+        "flagged": 3
       },
       {
         "keyword": "app",
@@ -50,8 +40,13 @@
         "flagged": 2
       },
       {
-        "keyword": "ai",
-        "theme": "Designing with uncertain systems",
+        "keyword": "research",
+        "theme": "Research that changes work",
+        "flagged": 2
+      },
+      {
+        "keyword": "interview",
+        "theme": "Research that changes work",
         "flagged": 2
       },
       {
@@ -125,6 +120,11 @@
         "flagged": 1
       },
       {
+        "keyword": "ai",
+        "theme": "Designing with uncertain systems",
+        "flagged": 1
+      },
+      {
         "keyword": "model",
         "theme": "Designing with uncertain systems",
         "flagged": 1
@@ -137,77 +137,32 @@
     ],
     "overusedFrames": [
       {
-        "provocation": "Who gets to decide when the system should be broken?",
+        "provocation": "When does adopting a shared component make a product harder to understand?",
         "theme": "Design systems and judgment",
-        "topics": 7
-      },
-      {
-        "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
-        "theme": "Designing with uncertain systems",
-        "topics": 6
+        "topics": 5
       },
       {
         "provocation": "Which part of research work most often disappears between learning and deciding?",
         "theme": "Research that changes work",
-        "topics": 5
+        "topics": 4
       },
       {
-        "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
+        "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
         "theme": "Designing with uncertain systems",
-        "topics": 3
-      },
-      {
-        "provocation": "Which assumption about how this work gets done deserves to be questioned?",
-        "theme": "How the work gets made",
-        "topics": 3
+        "topics": 4
       }
     ],
     "verdicts": {
-      "applied": [],
+      "applied": [
+        "577be07924fc",
+        "7a7c98e576ea",
+        "679cad795361"
+      ],
       "stale": [],
       "invalid": []
     }
   },
   "entries": [
-    {
-      "id": "8c3d3bc63203",
-      "theme": "Research that changes work",
-      "provocation": "Which part of research work most often disappears between learning and deciding?",
-      "tag": "Research",
-      "source": "arxiv-hci",
-      "sourceTitle": "\"I Know My Method, but Not How to Show It\": Human-AI Collaborative Progressive Intent Specification for Methodology Figure Authoring",
-      "sourceUrl": "https://arxiv.org/abs/2612.18193v1",
-      "match": {
-        "theme": "Research that changes work",
-        "score": 4,
-        "hits": [
-          {
-            "keyword": "research",
-            "where": "description"
-          },
-          {
-            "keyword": "interview",
-            "where": "description"
-          },
-          {
-            "keyword": "participant",
-            "where": "description"
-          },
-          {
-            "keyword": "usability",
-            "where": "description"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Designing with uncertain systems",
-          "score": 3
-        },
-        "forced": false
-      },
-      "flags": [
-        "thin-match"
-      ]
-    },
     {
       "id": "ecc901f7bd6d",
       "theme": "Interfaces and attention",
@@ -254,7 +209,7 @@
     {
       "id": "d44298976488",
       "theme": "Research that changes work",
-      "provocation": "Which part of research work most often disappears between learning and deciding?",
+      "provocation": "When does a polished research artifact hide an unresolved question?",
       "tag": "Research",
       "source": "uxcollective",
       "sourceTitle": "AI won’t tell you what you need to hear. Your idea sucks.",
@@ -416,6 +371,64 @@
       ]
     },
     {
+      "id": "8c3d3bc63203",
+      "theme": "Research that changes work",
+      "provocation": "Which part of research work most often disappears between learning and deciding?",
+      "tag": "Research",
+      "source": "arxiv-hci",
+      "sourceTitle": "\"I Know My Method, but Not How to Show It\": Human-AI Collaborative Progressive Intent Specification for Methodology Figure Authoring",
+      "sourceUrl": "https://arxiv.org/abs/2612.18193v1",
+      "match": {
+        "theme": "Research that changes work",
+        "score": 4,
+        "hits": [
+          {
+            "keyword": "research",
+            "where": "description"
+          },
+          {
+            "keyword": "interview",
+            "where": "description"
+          },
+          {
+            "keyword": "participant",
+            "where": "description"
+          },
+          {
+            "keyword": "usability",
+            "where": "description"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Designing with uncertain systems",
+          "score": 3
+        },
+        "forced": false
+      },
+      "flags": [
+        "thin-match"
+      ]
+    },
+    {
+      "id": "4f5083c222db",
+      "theme": "How the work gets made",
+      "provocation": "What should a product make easier to question when something goes wrong?",
+      "tag": "Process",
+      "source": "devto-ux",
+      "sourceTitle": "Placeholder não é instrução: uma lição de UX no meu MVP",
+      "sourceUrl": "https://dev.to/he4rt/placeholder-nao-e-instrucao-uma-licao-de-ux-no-meu-mvp-2203",
+      "match": {
+        "theme": null,
+        "score": 0,
+        "hits": [],
+        "runnerUp": null,
+        "forced": false
+      },
+      "flags": [
+        "fallback-frame"
+      ]
+    },
+    {
       "id": "1d0f871230ae",
       "theme": "Designing with uncertain systems",
       "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
@@ -479,56 +492,9 @@
       ]
     },
     {
-      "id": "4f5083c222db",
-      "theme": "How the work gets made",
-      "provocation": "Which assumption about how this work gets done deserves to be questioned?",
-      "tag": "Process",
-      "source": "devto-ux",
-      "sourceTitle": "Placeholder não é instrução: uma lição de UX no meu MVP",
-      "sourceUrl": "https://dev.to/he4rt/placeholder-nao-e-instrucao-uma-licao-de-ux-no-meu-mvp-2203",
-      "match": {
-        "theme": null,
-        "score": 0,
-        "hits": [],
-        "runnerUp": null,
-        "forced": false
-      },
-      "flags": [
-        "fallback-frame"
-      ]
-    },
-    {
-      "id": "ca126f768d61",
-      "theme": "Research that changes work",
-      "provocation": "Which part of research work most often disappears between learning and deciding?",
-      "tag": "Research",
-      "source": "arxiv-hci",
-      "sourceTitle": "R3Coach: Reconstruction, Recommendation, and Responsive Guidance for In-situ XR Fitness Training",
-      "sourceUrl": "https://arxiv.org/abs/2612.17565v1",
-      "match": {
-        "theme": "Research that changes work",
-        "score": 1,
-        "hits": [
-          {
-            "keyword": "usability",
-            "where": "description"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Designing with uncertain systems",
-          "score": 1
-        },
-        "forced": false
-      },
-      "flags": [
-        "thin-match",
-        "ambiguous"
-      ]
-    },
-    {
       "id": "646ae5ddc978",
       "theme": "Design systems and judgment",
-      "provocation": "Who gets to decide when the system should be broken?",
+      "provocation": "When does adopting a shared component make a product harder to understand?",
       "tag": "Systems",
       "source": "hn-designsystem",
       "sourceTitle": "Teaching agents your design system",
@@ -586,7 +552,7 @@
     {
       "id": "504524f784c1",
       "theme": "How the work gets made",
-      "provocation": "Which assumption about how this work gets done deserves to be questioned?",
+      "provocation": "Where should a workflow slow down so people can recover control?",
       "tag": "Process",
       "source": "uxcollective",
       "sourceTitle": "Your plane is built to withstand the worst. Why isn’t your product?",
@@ -603,29 +569,30 @@
       ]
     },
     {
-      "id": "577be07924fc",
-      "theme": "Designing with uncertain systems",
-      "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
-      "tag": "Systems",
-      "source": "smashing",
-      "sourceTitle": "Meet AI 2027 Conference (Dec 1)",
-      "sourceUrl": "https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/",
+      "id": "ca126f768d61",
+      "theme": "Research that changes work",
+      "provocation": "Which part of research work most often disappears between learning and deciding?",
+      "tag": "Research",
+      "source": "arxiv-hci",
+      "sourceTitle": "R3Coach: Reconstruction, Recommendation, and Responsive Guidance for In-situ XR Fitness Training",
+      "sourceUrl": "https://arxiv.org/abs/2612.17565v1",
       "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 2,
+        "theme": "Research that changes work",
+        "score": 1,
         "hits": [
           {
-            "keyword": "ai",
-            "where": "headline"
+            "keyword": "usability",
+            "where": "description"
           }
         ],
         "runnerUp": {
-          "theme": "Design systems and judgment",
-          "score": 2
+          "theme": "Designing with uncertain systems",
+          "score": 1
         },
         "forced": false
       },
       "flags": [
+        "thin-match",
         "ambiguous"
       ]
     },
@@ -657,50 +624,9 @@
       ]
     },
     {
-      "id": "679cad795361",
-      "theme": "How the work gets made",
-      "provocation": "Which assumption about how this work gets done deserves to be questioned?",
-      "tag": "Process",
-      "source": "devto-ux",
-      "sourceTitle": "P2P Fraud Is a UX Problem: How One \"Payment Confirmed\" Button Empties Wallets",
-      "sourceUrl": "https://dev.to/unctech/p2p-fraud-is-a-ux-problem-how-one-payment-confirmed-button-empties-wallets-21ge",
-      "match": {
-        "theme": null,
-        "score": 0,
-        "hits": [],
-        "runnerUp": null,
-        "forced": false
-      },
-      "flags": [
-        "fallback-frame"
-      ]
-    },
-    {
-      "id": "94a3a7990442",
-      "theme": "Research that changes work",
-      "provocation": "When does research create understanding, and when does it merely create evidence?",
-      "tag": "Research",
-      "source": "hn-ux",
-      "sourceTitle": "How to get interviews as a UX designer in 2027 (new portfolio rules) [video]",
-      "sourceUrl": "https://www.youtube.com/watch?v=jQNDOvz_lv4",
-      "match": {
-        "theme": "Research that changes work",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "interview",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": null,
-        "forced": false
-      },
-      "flags": []
-    },
-    {
       "id": "5b24e2a52969",
       "theme": "Designing with uncertain systems",
-      "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
+      "provocation": "Where does the work go when AI makes the visible task faster?",
       "tag": "AI",
       "source": "uxcollective",
       "sourceTitle": "I’ve seen this movie before: what past technology waves tell us about AI",
@@ -739,9 +665,31 @@
       "flags": []
     },
     {
+      "id": "94a3a7990442",
+      "theme": "Research that changes work",
+      "provocation": "When does research create understanding, and when does it merely create evidence?",
+      "tag": "Research",
+      "source": "hn-ux",
+      "sourceTitle": "How to get interviews as a UX designer in 2027 (new portfolio rules) [video]",
+      "sourceUrl": "https://www.youtube.com/watch?v=jQNDOvz_lv4",
+      "match": {
+        "theme": "Research that changes work",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "interview",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": null,
+        "forced": false
+      },
+      "flags": []
+    },
+    {
       "id": "006a4dfb40f0",
       "theme": "Design systems and judgment",
-      "provocation": "Who gets to decide when the system should be broken?",
+      "provocation": "When does adopting a shared component make a product harder to understand?",
       "tag": "Systems",
       "source": "hn-designsystem",
       "sourceTitle": "Show HN: Design System Gallery – Compare 65 design systems on one page",
@@ -929,28 +877,6 @@
       "flags": []
     },
     {
-      "id": "7a7c98e576ea",
-      "theme": "Leadership through uncertainty",
-      "provocation": "What kind of clarity can a design leader provide without pretending to have certainty?",
-      "tag": "Process",
-      "source": "nngroup",
-      "sourceTitle": "Job Opening: Senior Experience Designer (Remote, Full-time; Europe)",
-      "sourceUrl": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-full/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-      "match": {
-        "theme": "Leadership through uncertainty",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "senior",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": null,
-        "forced": false
-      },
-      "flags": []
-    },
-    {
       "id": "d378be3097c3",
       "theme": "Designing with uncertain systems",
       "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
@@ -982,7 +908,7 @@
     {
       "id": "c368e95a8945",
       "theme": "Designing with uncertain systems",
-      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
+      "provocation": "Which part of an AI-assisted result needs a way to be checked?",
       "tag": "AI",
       "source": "devto-ux",
       "sourceTitle": "My AI Analysis Tab Has Four Checkboxes. Ticking 'Call Evaluation' Turns Off the Summaries.",
@@ -1004,7 +930,7 @@
     {
       "id": "c77974eb74b9",
       "theme": "Design systems and judgment",
-      "provocation": "Who gets to decide when the system should be broken?",
+      "provocation": "When does adopting a shared component make a product harder to understand?",
       "tag": "Systems",
       "source": "hn-designsystem",
       "sourceTitle": "Systomic: Turn your design system into lint rules",
@@ -1026,7 +952,7 @@
     {
       "id": "d922de9fa804",
       "theme": "Design systems and judgment",
-      "provocation": "Who gets to decide when the system should be broken?",
+      "provocation": "When does adopting a shared component make a product harder to understand?",
       "tag": "Systems",
       "source": "hn-ux",
       "sourceTitle": "U.S. Space Force design system",
@@ -1048,7 +974,7 @@
     {
       "id": "f6adbe2f4182",
       "theme": "Designing with uncertain systems",
-      "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
+      "provocation": "Where does the work go when AI makes the visible task faster?",
       "tag": "AI",
       "source": "nngroup",
       "sourceTitle": "AI for UX: Getting Started with 6 Core Proficiencies",
@@ -1070,7 +996,7 @@
     {
       "id": "f4e627d5129d",
       "theme": "Designing with uncertain systems",
-      "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
+      "provocation": "What should happen when an agent's next step is reasonable but unwanted?",
       "tag": "AI",
       "source": "devto-ux",
       "sourceTitle": "What a senior designer finds in an AI-built app that looks finished",
@@ -1099,7 +1025,7 @@
     {
       "id": "3cea851fe434",
       "theme": "Design systems and judgment",
-      "provocation": "Who gets to decide when the system should be broken?",
+      "provocation": "When does adopting a shared component make a product harder to understand?",
       "tag": "Systems",
       "source": "hn-designsystem",
       "sourceTitle": "An Open Letter on the Future of the U.S. Web Design System [pdf]",
@@ -1115,6 +1041,23 @@
         ],
         "runnerUp": null,
         "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "679cad795361",
+      "theme": "Interfaces and attention",
+      "provocation": "When does making an interaction easier also make its consequences harder to see?",
+      "tag": "Process",
+      "source": "devto-ux",
+      "sourceTitle": "P2P Fraud Is a UX Problem: How One \"Payment Confirmed\" Button Empties Wallets",
+      "sourceUrl": "https://dev.to/unctech/p2p-fraud-is-a-ux-problem-how-one-payment-confirmed-button-empties-wallets-21ge",
+      "match": {
+        "theme": "Interfaces and attention",
+        "score": 0,
+        "hits": [],
+        "runnerUp": null,
+        "forced": true
       },
       "flags": []
     },
