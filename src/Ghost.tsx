@@ -8,7 +8,9 @@ import { stopWritingScroll } from './motion';
 type Props = { onReading?: () => void; drafts: MemoryDraft[]; draftId: string; state: GhostState; onChange: (state: GhostState) => void; title: string; paragraphs: string[]; guides: WritingGuide[]; prompted: boolean; mode: string; tone: string; onMode: (mode: 'article' | 'linkedin') => void; onTone: (tone: 'reflective' | 'editorial') => void; configured: boolean; request: (system: string, content: string, signal: AbortSignal) => Promise<string> };
 const SETUP_KEY = 'svr-ghostwriter-ghost-setup';
 function setupSeen() { try { return localStorage.getItem(SETUP_KEY) === '1'; } catch { return false; } }
-function Plume() { return <svg aria-hidden="true" viewBox="0 0 32 32" fill="none"><path d="M5 28 22 8M10 23C5 13 19 2 28 3c1 9-5 21-18 20Z" stroke="currentColor" strokeWidth="1.3"/><path d="m12 20 9-1m-5-4 8-1m-5-3 6-1M12 20l-1-6" stroke="currentColor" strokeWidth="1.1"/></svg>; }
+/** Query's mark: an editor's margin query. Typed lines, a dotted leader, and a
+ * circled question in the margin; it points at the text and never enters it. */
+function QueryMark() { return <svg aria-hidden="true" viewBox="0 0 32 32" fill="none"><path d="M3 9h8M3 16h5M3 23h8" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"/><path d="M10 16h4" stroke="currentColor" strokeWidth="1.1" strokeLinecap="round" strokeDasharray="1.2 1.6"/><circle className="query-mark-ring" cx="21.5" cy="16" r="7.5" stroke="currentColor" strokeWidth="1.35"/><path d="M19.2 14.4a2.4 2.4 0 1 1 3.3 2.2c-.6.3-.9.8-.9 1.4v.4" stroke="currentColor" strokeWidth="1.35" strokeLinecap="round" fill="none"/><circle cx="21.6" cy="21" r=".9" fill="currentColor"/></svg>; }
 
 export default function Ghost(props: Props) {
   const { state, onChange, title, paragraphs, guides, prompted, configured } = props;
@@ -141,13 +143,13 @@ export default function Ghost(props: Props) {
 
   async function ask(action: GhostAction) {
     lastAction.current = action; setMessage(''); setError(false);
-    if (!state.reading) { setMessage("Ghost isn't reading this draft. Turn reading on to use lenses."); return; }
+    if (!state.reading) { setMessage("Query isn't reading this draft. Turn reading on to use lenses."); return; }
     if (locked) { setMessage("You asked to finish a first draft before editing. Mark it done when you're ready."); return; }
-    if (!configured) { setMessage('Ghost reading is not connected yet. Anchors, writing and exports still work.'); return; }
-    if (!navigator.onLine) { setMessage('Ghost needs a connection. Anchors, writing and exports still work.'); setError(true); setPanel('slip'); return; }
+    if (!configured) { setMessage('Query reading is not connected yet. Anchors, writing and exports still work.'); return; }
+    if (!navigator.onLine) { setMessage('Query needs a connection. Anchors, writing and exports still work.'); setError(true); setPanel('slip'); return; }
     const text = action === "Editor's slip" || action === 'Check my frame' ? source : passage.current || source;
-    if (!text.trim()) { setMessage('Write a little first, then invite Ghost to read.'); return; }
-    if (action === 'Check my frame' && !beats.length) { setMessage('Choose a frame before asking Ghost to check it.'); return; }
+    if (!text.trim()) { setMessage('Write a little first, then invite Query to read.'); return; }
+    if (action === 'Check my frame' && !beats.length) { setMessage('Choose a frame before asking Query to check it.'); return; }
     if (text.length > 45000) { setMessage('This draft is too long for one reading. Select a passage of up to 45,000 characters and choose a lens.'); return; }
     const controller = new AbortController(); request.current?.abort(); request.current = controller;
     setBusy(true); setPanel('slip');
@@ -163,7 +165,7 @@ export default function Ghost(props: Props) {
       latest.current.onReading?.();
       latest.current.onChange({ ...latest.current.state, slip: { result, source: snapshot.paragraphs.join('\n\n'), title: snapshot.title, action, scope: requestScope } });
     } catch (error) {
-      if (!controller.signal.aborted || controller.signal.reason === 'timeout') { setMessage(error instanceof Error && error.message === "reading-limit" ? "Ghost has reached its reading limit. Try again later. Your draft is safe." : "Ghost couldn't read this just now. Your draft is safe."); setError(true); }
+      if (!controller.signal.aborted || controller.signal.reason === 'timeout') { setMessage(error instanceof Error && error.message === "reading-limit" ? "Query has reached its reading limit. Try again later. Your draft is safe." : "Query couldn't read this just now. Your draft is safe."); setError(true); }
     } finally { window.clearTimeout(timeout); if (request.current === controller) setBusy(false); }
   }
 
@@ -181,7 +183,7 @@ export default function Ghost(props: Props) {
   }
   const frames = <label className="ghost-field">Writing frame<select value={state.frame} onChange={event => update({ frame: event.target.value, completed: [] })}><option value="">None for now</option>{prompted ? <option value="guides">Your five writing guides</option> : null}{FRAMES.map(f => <option value={f.id} key={f.id}>{f.name}</option>)}</select></label>;
   const habits = <div className="ghost-habits">{([['northStar', 'North star: say your point in one sentence first'], ['reader', 'Name your reader'], ['draftFirst', 'Draft before you edit'], ['park', 'Park the next line']] as const).map(([key, label]) => <label key={key} className="ghost-row"><input type="checkbox" checked={state.habits[key]} onChange={e => update({ habits: { ...state.habits, [key]: e.target.checked } })}/>{label}</label>)}{state.habits.northStar ? <label className="ghost-field">Your north star<input maxLength={350} value={state.northStar} onChange={e => update({ northStar: e.target.value })}/></label> : null}{state.habits.reader ? <label className="ghost-field">Who is this for?<input maxLength={350} value={state.reader} onChange={e => update({ reader: e.target.value })}/></label> : null}{state.habits.park ? <label className="ghost-field">Where will you pick up?<textarea rows={2} maxLength={1000} value={state.park} onChange={e => update({ park: e.target.value })}/></label> : null}</div>;
-  const reading = <label className="ghost-row ghost-reading"><input type="checkbox" checked={state.reading} onChange={e => update({ reading: e.target.checked })}/>Let Ghost read this draft <span>{state.reading ? 'On' : 'Off'}</span></label>;
+  const reading = <label className="ghost-row ghost-reading"><input type="checkbox" checked={state.reading} onChange={e => update({ reading: e.target.checked })}/>Let Query read this draft <span>{state.reading ? 'On' : 'Off'}</span></label>;
   const slip = state.slip;
   return <div className={`ghost-root ${panel ? 'is-open' : ''} ${panel === 'slip' ? 'has-slip' : ''}`} ref={root}>
     <aside className="ghost-anchors" aria-label="Writing anchors">
@@ -191,9 +193,9 @@ export default function Ghost(props: Props) {
       {beats.length ? <details><summary>{state.frame === 'guides' ? 'Writing guides' : FRAMES.find(f => f.id === state.frame)?.name}</summary>{beats.map(beat => <label key={beat.label} className="ghost-beat"><input type="checkbox" checked={state.completed.includes(beat.label)} onChange={e => tick(beat.label, e.target.checked, e.currentTarget.parentElement!)} /><svg className="ghost-tick" aria-hidden="true" viewBox="0 0 16 16"><path d="m3 8 3 3 7-7" fill="none" stroke="currentColor" strokeWidth="1.6" pathLength="1"/></svg><span>{beat.label}{currentBeat?.label === beat.label ? <small>{beat.question}</small> : null}</span></label>)}</details> : null}
       {!panel && message === 'First draft done. Lenses are open.' ? <p role="status">{message}</p> : null}
     </aside>
-    <button ref={trigger} className={`ghost-trigger ${state.reading ? 'is-reading' : ''}`} aria-label={state.reading ? `Ghost: anchors, lenses and review${!seen ? '. Set up' : ''}` : "Ghost isn't reading this draft. Anchors are still available."} aria-expanded={panel !== null} aria-controls={panel ? 'ghost-paper' : undefined} aria-haspopup="dialog" onPointerDown={remember} onClick={open}><Plume/><span>Ghost{!seen ? ' · Set up' : ''}</span></button>
-    {panel ? <section ref={paper} id="ghost-paper" className={`ghost-paper ghost-${panel}`} role="dialog" aria-label={panel === 'setup' ? 'Ghost setup' : panel === 'slip' ? "Editor's slip" : panel === 'recall' ? 'From your drafts' : 'Ghost'}>
-      <div className="ghost-paper-heading"><span>{panel === 'setup' ? `Ghost · Set up · ${step} of 3` : panel === 'slip' ? "Editor's slip" : panel === 'recall' ? 'From your drafts' : 'Ghost'}</span><button onClick={() => void close()} aria-label="Roll up Ghost">Roll up ↑</button></div>
+    <button ref={trigger} className={`ghost-trigger ${state.reading ? 'is-reading' : ''}`} aria-label={state.reading ? `Query: anchors, lenses and review${!seen ? '. Set up' : ''}` : "Query isn't reading this draft. Anchors are still available."} aria-expanded={panel !== null} aria-controls={panel ? 'ghost-paper' : undefined} aria-haspopup="dialog" onPointerDown={remember} onClick={open}><QueryMark/><span>Query{!seen ? ' · Set up' : ''}</span></button>
+    {panel ? <section ref={paper} id="ghost-paper" className={`ghost-paper ghost-${panel}`} role="dialog" aria-label={panel === 'setup' ? 'Query setup' : panel === 'slip' ? "Editor's slip" : panel === 'recall' ? 'From your drafts' : 'Query'}>
+      <div className="ghost-paper-heading"><span>{panel === 'setup' ? `Query · Set up · ${step} of 3` : panel === 'slip' ? "Editor's slip" : panel === 'recall' ? 'From your drafts' : 'Query'}</span><button onClick={() => void close()} aria-label="Roll up Query">Roll up ↑</button></div>
       {panel === 'setup' ? <>
         {step === 1 ? <><h2>An editor, when you ask.</h2><p>I read only when you let me, I never rewrite your words, and I speak only when you ask.</p>{reading}<p className="ghost-caption">Turning reading on sends nothing. Only a lens, frame check or review sends text.</p></> : null}
         {step === 2 ? <><h2>Give the page a foothold.</h2>{prompted ? <p>This draft already has its five writing guides as its frame.</p> : null}{frames}</> : null}

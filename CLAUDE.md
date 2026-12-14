@@ -53,6 +53,8 @@ tracker stale. If a task made no tracked progress, say so — don't silently ski
 
 ## Project conventions
 
+- **Names (2026-12-14):** user-facing product name is **Carriage**, the invited editor is **Query**. Use these in UI copy and docs. Keep internal identifiers (`Ghost.tsx`, `ghostModel`, `ghost-*` classes, `GHOST_*`), the Worker, the repo and every `svr-ghostwriter-*` storage key unchanged; renaming a key loses saved drafts.
+
 - **Cost & dependencies:** the `topics → select → write` flow must stay free and
   provider-independent. Topic discovery uses `public/topics.json` (built by the
   pipeline) with the Evergreen curated fallback — never a hosted LLM.
@@ -64,7 +66,7 @@ tracker stale. If a task made no tracked progress, say so — don't silently ski
   editor's slip, frame beats) use GSAP with calm motion plus about 3% overshoot
   personality (no idle or looping motion); see `GHOST_INVOCATION.md`. Writing-time
   motion stays on Anime.js. GSAP loads only when a Ghost interaction needs motion.
-- **Theme:** the instrument is a **typewriter**, not a quill. Ghost's static plume is the editor's emblem; the animated Plume cursor is muted
+- **Theme:** the instrument is a **typewriter**, not a quill. One scene, one prop per actor (see `docs/metaphor-system.md`): Query's emblem is the **margin query** (typed lines, a dotted leader, a circled question; since 2026-12-14, replacing the static plume); the animated Plume cursor is muted
   (unwired, files retained) by author decision — see `typewriting-feel.md` for the
   interaction model. Writing-time motion answers a keystroke; it never precedes or
   delays one, and the text model is always authoritative. On 2026-10-18 the

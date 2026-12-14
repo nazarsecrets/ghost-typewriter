@@ -1,5 +1,7 @@
 # Enchanted Diary — two-phase theme plan
 
+> **2026-12-14, theme strategy T2:** proposed recast, pending the author's review before Phase 1 resumes. The diary should not be a separate magical world: offer it as a **paper stock** of the same machine (paper tone, ribbon colour, typeface), so the one-scene rule in `docs/metaphor-system.md` holds. The preservation gates below still apply. Phase 1 stays on hold per `TRACKER.md`.
+
 _Planned: 2026-10-17 · Status: planning complete; implementation not started_
 
 ## Goal and boundaries

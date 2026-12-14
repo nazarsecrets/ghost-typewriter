@@ -41,7 +41,7 @@ function validGhost(v: unknown): boolean {
 
 export function parseBackup(raw: string): Draft[] {
   const value: unknown = JSON.parse(raw);
-  if (!record(value) || value.version !== 1 || !date(value.exportedAt) || !Array.isArray(value.drafts)) throw new Error('Expected a version 1 Ghostwriter drafts backup.');
+  if (!record(value) || value.version !== 1 || !date(value.exportedAt) || !Array.isArray(value.drafts)) throw new Error('Expected a version 1 Carriage drafts backup.');
   const ids = new Set<string>();
   for (const d of value.drafts) {
     if (!record(d) || !fields(d, ['id', 'title', 'content', 'updatedAt']) || !String(d.id).trim() || !date(d.updatedAt) || ids.has(String(d.id))

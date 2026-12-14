@@ -1,14 +1,16 @@
-# SVR Ghostwriter
+# SVR Carriage
+
+_Formerly SVR Ghostwriter. The invited editor, formerly Ghost, is now **Query**: it asks, and never writes your prose._
 
 An intentional writing environment with an optional AI collaborator for turning current UX ideas into grounded, reflective articles.
 
 The product loop is: **Discover → Choose → Guides or blank page → Write → Read through → Publish**.
 
-World supplies things worth noticing. You remain the author. Ghost questions and refines only when invited.
+World supplies things worth noticing. You remain the author. Query questions and refines only when invited.
 
 ## Start writing
 
-Open [Ghostwriter](https://nazarsecrets.github.io/ghost-typewriter/). Writing needs no account or AI key.
+Open [Carriage](https://nazarsecrets.github.io/ghost-typewriter/). Writing needs no account or AI key.
 
 1. Choose an idea from Today, or select **Start with a blank page →** if you already know what to write.
 2. With a topic, write directly beneath its prompt. **Memory, Tension, Outcome, System, and People are angles, not steps**—use any, in any order. You can leave the others alone. The empty first paragraph carries the topic's Memory cue to help you begin; typing replaces the placeholder.
@@ -21,9 +23,9 @@ Open [Ghostwriter](https://nazarsecrets.github.io/ghost-typewriter/). Writing ne
 
 Sound is optional and starts off. Use **Sound on/off** in the header to choose what feels comfortable.
 
-## Invite Ghost when you want a reading
+## Invite Query when you want a reading
 
-In the focused manuscript, open **Ghost**. Setup is optional; you can skip it and keep writing. Topic-based drafts start with reading off; blank-page drafts start with reading on. You can change **Let Ghost read this draft** for each draft.
+In the focused manuscript, open **Query**. Setup is optional; you can skip it and keep writing. Topic-based drafts start with reading off; blank-page drafts start with reading on. You can change **Let Ghost read this draft** for each draft.
 
 Turning reading on sends nothing. Choosing a lens, a frame check, or an editorial review sends the draft or selected passage to the hosted Cloudflare reading service. Choose **Question my argument**, for example, when you want a question about your reasoning. Ghost returns an editorial slip alongside your unchanged words. Static anchors remain available with reading off, and writing and export work without AI.
 
@@ -34,7 +36,7 @@ npm install
 npm run dev
 ```
 
-Topic discovery and writing do not require an API key. To enable optional hosted Ghost readings locally, copy `.env.example` to `.env`, set `VITE_GHOST_API_URL` to a Worker configured to allow your local app origin, and restart Vite. For a local Worker, use `GHOST_LOCAL=1` with Wrangler on port 8787. See [the Worker setup guide](./server/ghost/README.md). Never put a secret in a `VITE_` variable.
+Topic discovery and writing do not require an API key. To enable optional hosted Query readings locally, copy `.env.example` to `.env`, set `VITE_GHOST_API_URL` to a Worker configured to allow your local app origin, and restart Vite. For a local Worker, use `GHOST_LOCAL=1` with Wrangler on port 8787. See [the Worker setup guide](./server/ghost/README.md). Never put a secret in a `VITE_` variable.
 
 Current sources are converted into original, lens-based questions by a deterministic local pipeline. Article headlines are kept only as provenance behind each prompt; no hosted model is needed to generate the Today desk.
 
@@ -63,7 +65,7 @@ See [PRD.md](./PRD.md) for the complete product requirements, inspiration-intell
 ## Private outcome ledger
 
 New drafts retain creation and first-word dates, successful copy/download
-handoffs, successful Ghost reading counts, and later-session prose edits.
+handoffs, successful Query reading counts, and later-session prose edits.
 Each drawer row describes that draft in words. No analytics leaves the device.
 A handoff is not confirmation that a piece was published.
 

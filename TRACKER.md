@@ -17,7 +17,7 @@ Every agent and every session must keep this current (see the rule in `CLAUDE.md
 copy-ready commit message in a fenced `text` block, directly under its
 date/label line and before the outcome (format in `CLAUDE.md` / `AGENTS.md`).
 
-_Last updated: 2026-12-13_
+_Last updated: 2026-12-14_
 
 **Priority order (from [the 2026-12-13 critique](./docs/critique-2026-12-13.md)):**
 P0 integrity → P1 the ends of the loop (curiosity in, published piece out,
@@ -36,6 +36,7 @@ done-when check.
 ## 🔄 In progress
 
 _Nothing in progress. P1-2, P1-3 implementation, and P1-1 desk logic are complete locally; author evidence and calibration remain pending._
+
 
 ---
 
@@ -67,8 +68,14 @@ _Nothing in progress. P1-2, P1-3 implementation, and P1-1 desk logic are complet
 - ⬜ **[Dev] Research idea 5** Optional "Keep a copy in a folder" via the File System Access API where supported: one Markdown file per draft on each save, synced by the writer's own cloud app; manual backup remains the fallback. (Freewrite cloud backup.)
 - ⬜ **[UX+Dev] Research idea 4** When a topic is chosen, show at most one related earlier passage from `recallPassages` under the guides, and nothing without a strong match. Pairs with Draft memory Phase 2. (Day One On This Day.)
 
-- ⬜ **[UX] Theme decision (author)** Decide the product name against Ghost's rule ("Ghostwriter" means someone who writes for you): keep it with an inverting line such as "Ghost reads. You write.", or rename. Adopt one metaphor per actor in the PRD (typewriter = Me, editor's pen = Ghost, editorial desk = World; any Diary is a skin, not a fourth metaphor) and call the signature "the writing line" in copy. See the Theme section of the research page.
-- ⬜ **[UX+Dev] Make the novelty visible** Show each source-backed question's origin on Today ("From NN/g, 2 days ago"), add "Ghost reads when you ask. It never writes." to Ghost's first-run screen, and lead the README with World, Me and Ghost before the typewriter. Pairs with P1-1.
+### Theme strategy — one scene: a writer's desk with an editor on call (2026-12-14)
+
+Root cause: the theme is defined by props (typewriter, plume, diary), not one scene. Do T1–T3 in order; T4 runs in the background. Guardrail for every step: never rename storage keys (`svr-ghostwriter-session`, `svr-ghostwriter-drafts`, other `svr-ghostwriter-*`); a rename changes display text only. Use `impeccable`/`unslop` on this app, not `hallmark` (new sites only).
+
+- ⬜ **[UX] T2 follow-up (author)** Review the proposed Enchanted Diary recast as a paper stock of the same machine (note at the top of `ENCHANTED_DIARY_PLAN.md`) before Diary Phase 1 resumes. Optionally run `/impeccable document` to generate a full `DESIGN.md` that links `docs/metaphor-system.md`.
+- ⬜ **[UX+Dev] T3 Own "the writing line"** Name the signature "the writing line" in UI copy, README and PRD (caret line held at 30%, settles on pause, older paragraphs quiet); record a 10-second README clip comparing it with plain centred scrolling; complete FR-4.5's sustained-flow quieting within the motion rules (Anime.js, under 600ms, reduced motion). Skills: `design:ux-copy`, `impeccable` (motion polish), `impeccable-motion-reviewer` agent, `run` (capture). Done when the term is used consistently and the clip is in the README.
+- ⬜ **[UX] T4 Prove the core, not the theme (background)** Keep typewriter cues as a subtle opt-in layer; judge retention from the P1-3 ledger (week-2 return, published pieces) and the P1-4 comfort sessions; cut any theme element the evidence doesn't support. Skills: `design:user-research` (comfort and week-2 diary protocol), `design:research-synthesis` (logs), `impeccable` audit for decoration creep. Done when a keep-or-cut decision for each theme element is recorded after two weeks of use.
+- ⬜ **[UX+Dev] Make the novelty visible** Show each source-backed question's origin on Today ("From NN/g, 2 days ago"), add "Query reads when you ask. It never writes." (tagline: "You type. Query asks.") to Query's first-run screen, and lead the README with World, Me and Query before the typewriter. Pairs with P1-1.
 
 ### P2 — health that unblocks later work
 
@@ -92,6 +99,46 @@ _Nothing in progress. P1-2, P1-3 implementation, and P1-1 desk logic are complet
 ---
 
 ## ✅ Completed
+
+- ✅ **2026-12-14 [UX+Dev] T2**
+  ```text
+  Replace Query's plume with a margin-query mark
+
+  The quill-like plume clashed with the typewriter and suggested
+  writing. Query's trigger now shows a margin query: typed lines, a
+  dotted leader and a circled question in the margin, pointing at the
+  text without entering it. Reading on tints only the ring. Adds
+  docs/metaphor-system.md (one scene, one prop per actor) and points
+  CLAUDE.md, GHOST_INVOCATION.md and the Enchanted Diary plan at it.
+  ```
+  Six candidates drawn and rendered at 26px; pencil (reads as editing), plain circled question (reads as Help) and diagonal leader (reads as a magnifier) rejected; author chose the margin query. Static SVG, `currentColor`, no motion added. `npm run build` passes, `npm run ghost:check` 10/10; Chromium screenshots at 1440px and 390px confirmed legibility, the reading-on ring tint, the outline-only reading-off state and a forced-colors border, with no page errors. The Diary recast is a proposal awaiting author review (T2 follow-up); `DESIGN.md` not generated, `docs/metaphor-system.md` holds the system instead. Next action unchanged.
+
+- ✅ **2026-12-14 [UX+Dev] T1**
+  ```text
+  Rename the product to Carriage and the editor to Query
+
+  "Ghostwriter" and "Ghost" said the opposite of the editor's rule that
+  it never writes the author's prose. Carriage names the typewriter
+  part that carries the page past the still writing line; a query is
+  an editor's margin question to the author. Display text only: the
+  wordmark, page title, Query panel copy and labels, backup filename
+  and message, browser checks, README, PRD and agent guides change.
+  Storage keys, identifiers, CSS classes, the Worker and the repo keep
+  ghost/ghostwriter so saved drafts and the hosted reader are untouched.
+  ```
+  Author chose option C (rename both) and the pair Carriage + Query from a theme-derived shortlist checked for app-name clashes (Platen and Foolscap rejected as taken). `npm run build` passes; `npm run ghost:check` 10/10; the P1 publishing and recovery browser checks pass against the new labels; built assets show "SVR Carriage", "Let Query read this draft" and no visible "Ghost:" label. Not changed: the Worker's system prompt and server error copy (still say Ghost; the client shows its own Query copy), the static plume icon (T2), and the 5-second naming test, which was not run. Next action unchanged.
+
+- ✅ **2026-12-14 [UX]**
+  ```text
+  Add the theme strategy to the tracker
+
+  Replace the single theme-decision item with four ordered steps that
+  answer the research's "working against you" points: name decision,
+  one-scene metaphor system with a new Ghost mark, owning "the writing
+  line", and proving the core through the ledger and comfort sessions.
+  Each step names the skills to use and a done-when check.
+  ```
+  Strategy only; no runtime code changed. Records the storage-key guardrail for any rename. Next action unchanged.
 
 - ✅ **2026-12-13 [UX+Dev] P1-2**
   ```text

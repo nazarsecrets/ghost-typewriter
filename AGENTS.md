@@ -3,6 +3,8 @@
 Follow the product and engineering guidance in [CLAUDE.md](./CLAUDE.md). The
 rules below are mandatory for Codex and any sub-agent working in this repo.
 
+**Names (2026-12-14):** the user-facing product name is **Carriage** and the invited editor is **Query** (formerly Ghostwriter and Ghost). Use them in UI copy and docs; keep internal identifiers, the Worker, the repo and every `svr-ghostwriter-*` storage key unchanged, since renaming a key loses saved drafts.
+
 ## Canonical docs (read before non-trivial work)
 
 - **[PRD.md](./PRD.md)** — product requirements (authoritative).

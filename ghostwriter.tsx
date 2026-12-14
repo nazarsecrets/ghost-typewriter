@@ -600,7 +600,7 @@ export default function Ghostwriter() {
     const url = URL.createObjectURL(blob);
     const anchor = document.createElement("a");
     anchor.href = url;
-    anchor.download = `ghostwriter-drafts-${new Date().toLocaleDateString("en-CA")}.json`;
+    anchor.download = `carriage-drafts-${new Date().toLocaleDateString("en-CA")}.json`;
     anchor.click();
     window.setTimeout(() => URL.revokeObjectURL(url), 1000);
     setBackupMessage(`Backed up ${allDrafts.length} drafts. Keep this file somewhere safe.`);
@@ -798,7 +798,7 @@ export default function Ghostwriter() {
   return <div className={`app view-${view}`} data-theme="typewriter">
     <a className="skip-link" href="#main-content">Skip to main content</a>
     <header className="app-header">
-      <button className="wordmark" onClick={() => setView("today")}><span>SVR</span><i>/</i><span>Ghostwriter</span></button>
+      <button className="wordmark" onClick={() => setView("today")}><span>SVR</span><i>/</i><span>Carriage</span></button>
       <nav>
         {view !== "today" ? <button onClick={() => setView("today")}>Today</button> : null}
         {view !== "write" && view !== "reflect" && (title.trim() || manuscript.trim()) ? <button onClick={() => setView("write")}>Write</button> : null}

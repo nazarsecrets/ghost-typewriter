@@ -15,7 +15,7 @@ async (basePage) => {
   check(draft.handoffs.length === 4 && draft.createdAt && draft.firstWordAt, 'Restore lost history');
   await page.getByRole('button', { name: 'Open draft: A title', exact: true }).click();
   await page.getByRole('textbox', { name: 'Paragraph 1', exact: true }).fill('The chart was right. The question was stale.');
-  await page.getByRole('button', { name: /^Ghost: anchors/ }).click();
+  await page.getByRole('button', { name: /^Query: anchors/ }).click();
   await page.getByRole('button', { name: /Question my argument/ }).click();
   await page.getByText('The team needs a better question.', { exact: true }).waitFor();
   await page.waitForTimeout(850);
@@ -24,10 +24,10 @@ async (basePage) => {
   failed = true;
   await page.getByRole('button', { name: '← Anchors and lenses', exact: true }).click();
   await page.getByRole('button', { name: /Question my argument/ }).click();
-  await page.getByText(/Ghost couldn't read this just now/).waitFor();
+  await page.getByText(/Query couldn't read this just now/).waitFor();
   await page.waitForTimeout(800);
   check(await page.evaluate(() => JSON.parse(localStorage.getItem('svr-ghostwriter-drafts')).data[0].ghostReadings) === 1, 'Failed reading counted');
-  await page.getByRole('button', { name: 'Roll up Ghost', exact: true }).click();
+  await page.getByRole('button', { name: 'Roll up Query', exact: true }).click();
   await page.waitForTimeout(100);
   await page.getByRole('button', { name: 'Read through', exact: true }).click();
   await page.waitForTimeout(800);

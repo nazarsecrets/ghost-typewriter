@@ -1,5 +1,7 @@
 # Ghost — Invocation, Frames, Lenses & the Editor's Slip (draft v2)
 
+> **2026-12-14:** Ghost is now shown as **Query**, and its mark is the **margin query** (typed lines, a dotted leader and a circled question), not the plume. Where this document says plume or Ghost, read the margin query and Query; placement, states and interactions are unchanged. See `docs/metaphor-system.md`.
+
 _Status: implementation authorized 2026-11-11. UI and proxy template implemented; build, automated contract tests and browser UI checks pass (see `GHOST_VALIDATION.md`). Production deployment and real-provider sampling are not complete. Defines PRD FR-5.0 and extends it; covers log.md ideas 6, 11 and 12._
 
 **Author decisions applied in v2**

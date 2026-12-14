@@ -2,7 +2,8 @@
 .ghost-root { --ghost-left: calc(max(28px, 4vw) + 672px + 56px); --ghost-keyboard: 0px; color: var(--ink); }
 .ghost-trigger { position: fixed; z-index: 42; left: var(--ghost-left); bottom: 32px; display: flex; align-items: center; gap: 7px; min-height: 44px; padding: 4px 8px; color: var(--graphite); background: var(--sheet); font: 12px "Avenir Next", Avenir, sans-serif; border: 0; cursor: pointer; }
 .ghost-trigger svg { width: 26px; height: 30px; flex: none; }
-.ghost-trigger.is-reading svg { fill: var(--signal); fill-opacity: .12; }
+/* Reading on: the margin query's ring takes a faint signal tint. */
+.ghost-trigger.is-reading .query-mark-ring { fill: var(--signal); fill-opacity: .12; }
 .ghost-anchors { position: fixed; z-index: 10; left: var(--ghost-left); bottom: 92px; width: min(230px, calc(100vw - var(--ghost-left) - 28px)); max-height: 30vh; overflow-y: auto; color: var(--graphite); font-size: 12px; line-height: 1.6; overflow-wrap: anywhere; }
 .ghost-anchors:empty { display: none; }
 .ghost-anchors p { margin: 0 0 14px; }

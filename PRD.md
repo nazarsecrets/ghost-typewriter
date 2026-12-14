@@ -1,4 +1,6 @@
-# Product Requirements Document: SVR Ghostwriter
+# Product Requirements Document: SVR Carriage (formerly SVR Ghostwriter)
+
+> **Naming (author decision 2026-12-14):** the product is now **Carriage** (shown as SVR / Carriage) and the invited editor is **Query**, replacing "Ghostwriter" and "Ghost", whose name contradicted the rule that the editor never writes the author's prose. A carriage carries the page past the still writing line; a query is an editor's margin question to the author. Display text only: storage keys (`svr-ghostwriter-*`), file and component names, CSS classes, the Worker and the repository keep `ghost`/`ghostwriter`. Elsewhere in this document, Ghost means Query.
 
 > **Guidance clarification (September 28):** Memory, Tension, Outcome, System, and People are passive, prompt-specific bullet guides for the main prompt, not separate questions or steps. Guide copy is selected by the exact provocation (or stable Evergreen ID), with separate authored sets for all current prompts; topic changes and restored drafts derive guides from their selected topic. One continuous manuscript sits beneath them and is shared with the focused writing view. Earlier reflection notes remain recoverable. This supersedes the step-based guided-editor description below.
 
@@ -1028,6 +1030,8 @@ The target V1 is accepted when:
 14. Do the visible Design, Technology, Industry, Ways of Working, and Self lenses improve scanning enough to keep?
 
 ## 20. Decisions already made
+
+- 2026-12-14: Product renamed to Carriage and the editor to Query (display text only; see the naming note at the top).
 
 - The product is personal and single-author first.
 - Writing is the central interface.
