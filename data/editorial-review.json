@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-16T03:36:50.925Z",
+  "generatedAt": "2026-12-16T18:47:02.480Z",
   "summary": {
     "topics": 39,
-    "flagged": 10,
+    "flagged": 11,
     "byFlag": {
       "fallback-frame": 1,
-      "thin-match": 6,
-      "ambiguous": 6
+      "thin-match": 7,
+      "ambiguous": 7
     },
     "weakKeywords": [
       {
@@ -28,6 +28,11 @@
         "keyword": "design system",
         "theme": "Design systems and judgment",
         "flagged": 2
+      },
+      {
+        "keyword": "component",
+        "theme": "Design systems and judgment",
+        "flagged": 1
       },
       {
         "keyword": "interaction",
@@ -72,24 +77,19 @@
     ],
     "overusedFrames": [
       {
-        "provocation": "What should happen when an agent's next step is reasonable but unwanted?",
-        "theme": "Designing with uncertain systems",
-        "topics": 5
-      },
-      {
         "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
         "theme": "Designing with uncertain systems",
-        "topics": 5
+        "topics": 6
+      },
+      {
+        "provocation": "What should happen when an agent's next step is reasonable but unwanted?",
+        "theme": "Designing with uncertain systems",
+        "topics": 6
       },
       {
         "provocation": "When does adopting a shared component make a product harder to understand?",
         "theme": "Design systems and judgment",
         "topics": 5
-      },
-      {
-        "provocation": "Where does the work go when AI makes the visible task faster?",
-        "theme": "Designing with uncertain systems",
-        "topics": 4
       }
     ],
     "verdicts": {
@@ -131,6 +131,34 @@
         "forced": false
       },
       "flags": [
+        "ambiguous"
+      ]
+    },
+    {
+      "id": "28d8fe1bba05",
+      "theme": "Design systems and judgment",
+      "provocation": "What does a team lose when every design-system exception looks like a mistake?",
+      "tag": "Systems",
+      "source": "arxiv-hci",
+      "sourceTitle": "A Lightweight Standalone VR Environment for Procedural Lunar Gateway Training: Design, Implementation and Preliminary Evaluation",
+      "sourceUrl": "https://arxiv.org/abs/2612.24266v1",
+      "match": {
+        "theme": "Design systems and judgment",
+        "score": 1,
+        "hits": [
+          {
+            "keyword": "component",
+            "where": "description"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Research that changes work",
+          "score": 1
+        },
+        "forced": false
+      },
+      "flags": [
+        "thin-match",
         "ambiguous"
       ]
     },
@@ -210,6 +238,25 @@
       ]
     },
     {
+      "id": "4f5083c222db",
+      "theme": "How the work gets made",
+      "provocation": "What should a product make easier to question when something goes wrong?",
+      "tag": "Process",
+      "source": "devto-ux",
+      "sourceTitle": "Placeholder não é instrução: uma lição de UX no meu MVP",
+      "sourceUrl": "https://dev.to/he4rt/placeholder-nao-e-instrucao-uma-licao-de-ux-no-meu-mvp-2203",
+      "match": {
+        "theme": null,
+        "score": 0,
+        "hits": [],
+        "runnerUp": null,
+        "forced": false
+      },
+      "flags": [
+        "fallback-frame"
+      ]
+    },
+    {
       "id": "bdea68ed8fe6",
       "theme": "Access as a product choice",
       "provocation": "When does an accessibility compromise become a product decision rather than a technical constraint?",
@@ -263,25 +310,6 @@
       },
       "flags": [
         "thin-match"
-      ]
-    },
-    {
-      "id": "4f5083c222db",
-      "theme": "How the work gets made",
-      "provocation": "What should a product make easier to question when something goes wrong?",
-      "tag": "Process",
-      "source": "devto-ux",
-      "sourceTitle": "Placeholder não é instrução: uma lição de UX no meu MVP",
-      "sourceUrl": "https://dev.to/he4rt/placeholder-nao-e-instrucao-uma-licao-de-ux-no-meu-mvp-2203",
-      "match": {
-        "theme": null,
-        "score": 0,
-        "hits": [],
-        "runnerUp": null,
-        "forced": false
-      },
-      "flags": [
-        "fallback-frame"
       ]
     },
     {
@@ -398,6 +426,43 @@
       ]
     },
     {
+      "id": "1350da8a55b9",
+      "theme": "Designing with uncertain systems",
+      "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
+      "tag": "AI",
+      "source": "uxcollective",
+      "sourceTitle": "AI isn’t to blame. The people who own it are.",
+      "sourceUrl": "https://uxdesign.cc/ai-isnt-to-blame-the-people-who-own-it-are-919b53be234f?source=rss----138adf9c44c---4",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 5,
+        "hits": [
+          {
+            "keyword": "ai",
+            "where": "headline"
+          },
+          {
+            "keyword": "agent",
+            "where": "description"
+          },
+          {
+            "keyword": "model",
+            "where": "description"
+          },
+          {
+            "keyword": "machine learning",
+            "where": "description"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Consent and product incentives",
+          "score": 3
+        },
+        "forced": false
+      },
+      "flags": []
+    },
+    {
       "id": "527305c49274",
       "theme": "Designing with uncertain systems",
       "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
@@ -482,35 +547,6 @@
       "flags": []
     },
     {
-      "id": "0e30841589c6",
-      "theme": "Automation and control",
-      "provocation": "Which part of the work should automation make more visible rather than remove?",
-      "tag": "Research",
-      "source": "arxiv-hci",
-      "sourceTitle": "Resonating with Machinelike Bodies: The Human-Robot Experience (HRX) Theatre Methodology for Embodied, More-than-Human Prototyping",
-      "sourceUrl": "https://arxiv.org/abs/2612.23233v1",
-      "match": {
-        "theme": "Automation and control",
-        "score": 3,
-        "hits": [
-          {
-            "keyword": "robot",
-            "where": "headline"
-          },
-          {
-            "keyword": "tool",
-            "where": "description"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Prototypes as decisions",
-          "score": 2
-        },
-        "forced": false
-      },
-      "flags": []
-    },
-    {
       "id": "006a4dfb40f0",
       "theme": "Design systems and judgment",
       "provocation": "When does adopting a shared component make a product harder to understand?",
@@ -533,40 +569,11 @@
       "flags": []
     },
     {
-      "id": "179481bf030c",
-      "theme": "Designing with uncertain systems",
-      "provocation": "Where does the work go when AI makes the visible task faster?",
-      "tag": "AI",
-      "source": "devto-ux",
-      "sourceTitle": "UI UX AI AX: the era of Artificial Experience",
-      "sourceUrl": "https://dev.to/diegoprieri/ui-ux-ai-ax-the-era-of-artificial-experience-20c5",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 3,
-        "hits": [
-          {
-            "keyword": "ai",
-            "where": "headline"
-          },
-          {
-            "keyword": "agent",
-            "where": "description"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Interfaces and attention",
-          "score": 2
-        },
-        "forced": false
-      },
-      "flags": []
-    },
-    {
       "id": "c2b89fb69411",
       "theme": "Designing with uncertain systems",
       "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
       "tag": "AI",
-      "source": "devto-design",
+      "source": "devto-ux",
       "sourceTitle": "Agent UX: designing for delegation, notes from Deva and 10Planet",
       "sourceUrl": "https://dev.to/andyur/agent-ux-designing-for-delegation-notes-from-deva-and-10planet-4f3p",
       "match": {
@@ -575,28 +582,6 @@
         "hits": [
           {
             "keyword": "agent",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": null,
-        "forced": false
-      },
-      "flags": []
-    },
-    {
-      "id": "cc9f5a8b2c40",
-      "theme": "Designing with uncertain systems",
-      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
-      "tag": "AI",
-      "source": "uxcollective",
-      "sourceTitle": "How a 40-year-old design solution can help a new AI problem",
-      "sourceUrl": "https://uxdesign.cc/how-a-40-year-old-design-solution-can-help-a-new-ai-problem-c15fd3f0965f?source=rss----138adf9c44c---4",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "ai",
             "where": "headline"
           }
         ],
@@ -619,115 +604,6 @@
         "hits": [
           {
             "keyword": "design system",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": null,
-        "forced": false
-      },
-      "flags": []
-    },
-    {
-      "id": "3611c6d4d229",
-      "theme": "Research that changes work",
-      "provocation": "Which disagreement is your research plan avoiding?",
-      "tag": "Research",
-      "source": "arxiv-hci",
-      "sourceTitle": "Accessible Slide Presentation via Intelligent Real-time Editing: Insights from a Wizard-of-Oz Study",
-      "sourceUrl": "https://arxiv.org/abs/2612.23923v1",
-      "match": {
-        "theme": "Research that changes work",
-        "score": 4,
-        "hits": [
-          {
-            "keyword": "interview",
-            "where": "description"
-          },
-          {
-            "keyword": "insight",
-            "where": "headline"
-          },
-          {
-            "keyword": "participant",
-            "where": "description"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Access as a product choice",
-          "score": 3
-        },
-        "forced": false
-      },
-      "flags": []
-    },
-    {
-      "id": "66709003961b",
-      "theme": "Access as a product choice",
-      "provocation": "Whose experience reveals the assumptions hidden in a supposedly simple flow?",
-      "tag": "Research",
-      "source": "arxiv-hci",
-      "sourceTitle": "Enhancing Slide Presentation Accessibility for Blind and Low-Vision Audiences Through Delay-Buffered Editing",
-      "sourceUrl": "https://arxiv.org/abs/2612.23879v1",
-      "match": {
-        "theme": "Access as a product choice",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "accessibility",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Research that changes work",
-          "score": 1
-        },
-        "forced": false
-      },
-      "flags": []
-    },
-    {
-      "id": "1da2da85f6e8",
-      "theme": "Designing with uncertain systems",
-      "provocation": "Where does the work go when AI makes the visible task faster?",
-      "tag": "AI",
-      "source": "arxiv-hci",
-      "sourceTitle": "Mining Sparse Intent Prototypes from Desktop Activity for Proactive Agent Intervention",
-      "sourceUrl": "https://arxiv.org/abs/2612.21785v1",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 3,
-        "hits": [
-          {
-            "keyword": "agent",
-            "where": "headline"
-          },
-          {
-            "keyword": "llm",
-            "where": "description"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Prototypes as decisions",
-          "score": 2
-        },
-        "forced": false
-      },
-      "flags": []
-    },
-    {
-      "id": "6eb8d2000e1c",
-      "theme": "Designing with uncertain systems",
-      "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
-      "tag": "AI",
-      "source": "uxcollective",
-      "sourceTitle": "How learning about code changed the way I design with AI",
-      "sourceUrl": "https://uxdesign.cc/how-learning-about-code-changed-the-way-i-design-with-ai-30031194c958?source=rss----138adf9c44c---4",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "ai",
             "where": "headline"
           }
         ],
@@ -805,6 +681,144 @@
           }
         ],
         "runnerUp": null,
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "f4e627d5129d",
+      "theme": "Designing with uncertain systems",
+      "provocation": "What should happen when an agent's next step is reasonable but unwanted?",
+      "tag": "AI",
+      "source": "devto-ux",
+      "sourceTitle": "What a senior designer finds in an AI-built app that looks finished",
+      "sourceUrl": "https://dev.to/andyur/what-a-senior-designer-finds-in-an-ai-built-app-that-looks-finished-4473",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 3,
+        "hits": [
+          {
+            "keyword": "ai",
+            "where": "headline"
+          },
+          {
+            "keyword": "agent",
+            "where": "description"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Leadership through uncertainty",
+          "score": 2
+        },
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "0e30841589c6",
+      "theme": "Automation and control",
+      "provocation": "Which part of the work should automation make more visible rather than remove?",
+      "tag": "Research",
+      "source": "arxiv-hci",
+      "sourceTitle": "Resonating with Machinelike Bodies: The Human-Robot Experience (HRX) Theatre Methodology for Embodied, More-than-Human Prototyping",
+      "sourceUrl": "https://arxiv.org/abs/2612.23233v1",
+      "match": {
+        "theme": "Automation and control",
+        "score": 3,
+        "hits": [
+          {
+            "keyword": "robot",
+            "where": "headline"
+          },
+          {
+            "keyword": "tool",
+            "where": "description"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Prototypes as decisions",
+          "score": 2
+        },
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "cc9f5a8b2c40",
+      "theme": "Designing with uncertain systems",
+      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
+      "tag": "AI",
+      "source": "uxcollective",
+      "sourceTitle": "How a 40-year-old design solution can help a new AI problem",
+      "sourceUrl": "https://uxdesign.cc/how-a-40-year-old-design-solution-can-help-a-new-ai-problem-c15fd3f0965f?source=rss----138adf9c44c---4",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "ai",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": null,
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "3611c6d4d229",
+      "theme": "Research that changes work",
+      "provocation": "Which disagreement is your research plan avoiding?",
+      "tag": "Research",
+      "source": "arxiv-hci",
+      "sourceTitle": "Accessible Slide Presentation via Intelligent Real-time Editing: Insights from a Wizard-of-Oz Study",
+      "sourceUrl": "https://arxiv.org/abs/2612.23923v1",
+      "match": {
+        "theme": "Research that changes work",
+        "score": 4,
+        "hits": [
+          {
+            "keyword": "interview",
+            "where": "description"
+          },
+          {
+            "keyword": "insight",
+            "where": "headline"
+          },
+          {
+            "keyword": "participant",
+            "where": "description"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Access as a product choice",
+          "score": 3
+        },
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "66709003961b",
+      "theme": "Access as a product choice",
+      "provocation": "Whose experience reveals the assumptions hidden in a supposedly simple flow?",
+      "tag": "Research",
+      "source": "arxiv-hci",
+      "sourceTitle": "Enhancing Slide Presentation Accessibility for Blind and Low-Vision Audiences Through Delay-Buffered Editing",
+      "sourceUrl": "https://arxiv.org/abs/2612.23879v1",
+      "match": {
+        "theme": "Access as a product choice",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "accessibility",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Research that changes work",
+          "score": 1
+        },
         "forced": false
       },
       "flags": []
@@ -927,23 +941,6 @@
       "flags": []
     },
     {
-      "id": "679cad795361",
-      "theme": "Interfaces and attention",
-      "provocation": "When does making an interaction easier also make its consequences harder to see?",
-      "tag": "Process",
-      "source": "devto-ux",
-      "sourceTitle": "P2P Fraud Is a UX Problem: How One \"Payment Confirmed\" Button Empties Wallets",
-      "sourceUrl": "https://dev.to/unctech/p2p-fraud-is-a-ux-problem-how-one-payment-confirmed-button-empties-wallets-21ge",
-      "match": {
-        "theme": "Interfaces and attention",
-        "score": 0,
-        "hits": [],
-        "runnerUp": null,
-        "forced": true
-      },
-      "flags": []
-    },
-    {
       "id": "d922de9fa804",
       "theme": "Design systems and judgment",
       "provocation": "When does adopting a shared component make a product harder to understand?",
@@ -1006,6 +1003,23 @@
         ],
         "runnerUp": null,
         "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "679cad795361",
+      "theme": "Interfaces and attention",
+      "provocation": "When does making an interaction easier also make its consequences harder to see?",
+      "tag": "Process",
+      "source": "devto-ux",
+      "sourceTitle": "P2P Fraud Is a UX Problem: How One \"Payment Confirmed\" Button Empties Wallets",
+      "sourceUrl": "https://dev.to/unctech/p2p-fraud-is-a-ux-problem-how-one-payment-confirmed-button-empties-wallets-21ge",
+      "match": {
+        "theme": "Interfaces and attention",
+        "score": 0,
+        "hits": [],
+        "runnerUp": null,
+        "forced": true
       },
       "flags": []
     },
