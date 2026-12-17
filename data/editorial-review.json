@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T14:58:30.452Z",
+  "generatedAt": "2026-12-17T20:25:39.630Z",
   "summary": {
     "topics": 38,
     "flagged": 14,
@@ -168,33 +168,6 @@
       ]
     },
     {
-      "id": "aee2c1ab5743",
-      "theme": "Access as a product choice",
-      "provocation": "When does an accessibility compromise become a product decision rather than a technical constraint?",
-      "tag": "AI",
-      "source": "smashing",
-      "sourceTitle": "The Accessibility Debt Of Vibe Coding",
-      "sourceUrl": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
-      "match": {
-        "theme": "Access as a product choice",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "accessibility",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Automation and control",
-          "score": 2
-        },
-        "forced": false
-      },
-      "flags": [
-        "ambiguous"
-      ]
-    },
-    {
       "id": "5e03a3959b71",
       "theme": "Designing with uncertain systems",
       "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
@@ -297,6 +270,33 @@
       },
       "flags": [
         "fallback-frame"
+      ]
+    },
+    {
+      "id": "aee2c1ab5743",
+      "theme": "Access as a product choice",
+      "provocation": "When does an accessibility compromise become a product decision rather than a technical constraint?",
+      "tag": "AI",
+      "source": "smashing",
+      "sourceTitle": "The Accessibility Debt Of Vibe Coding",
+      "sourceUrl": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+      "match": {
+        "theme": "Access as a product choice",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "accessibility",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Automation and control",
+          "score": 2
+        },
+        "forced": false
+      },
+      "flags": [
+        "ambiguous"
       ]
     },
     {

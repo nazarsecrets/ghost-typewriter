@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-17T14:58:30.452Z",
-  "windowStart": "2026-11-17T14:58:30.452Z",
-  "windowEnd": "2026-12-17T14:58:30.452Z",
+  "generatedAt": "2026-12-17T20:25:39.630Z",
+  "windowStart": "2026-11-17T20:25:39.630Z",
+  "windowEnd": "2026-12-17T20:25:39.630Z",
   "topics": [
     {
       "id": "1350da8a55b9",
@@ -14,9 +14,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-16T07:34:32.000Z",
-      "since": "yesterday",
+      "since": "2 days ago",
       "relevanceScore": 1,
-      "categoryReason": "Published 1 days ago",
+      "categoryReason": "Published 2 days ago",
       "sources": [
         {
           "name": "uxcollective",
@@ -93,28 +93,6 @@
       ]
     },
     {
-      "id": "aee2c1ab5743",
-      "title": "Access as a product choice",
-      "provocation": "When does an accessibility compromise become a product decision rather than a technical constraint?",
-      "whyNow": "1 source item from Smashing Magazine; published within the day before this edition.",
-      "lens": "Industry",
-      "tag": "AI",
-      "origin": "source-backed",
-      "category": "Latest",
-      "publishedAt": "2026-12-17T08:00:00.000Z",
-      "since": "today",
-      "relevanceScore": 0.571,
-      "categoryReason": "Published 0 days ago",
-      "sources": [
-        {
-          "name": "smashing",
-          "title": "The Accessibility Debt Of Vibe Coding",
-          "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
-          "publishedAt": "2026-12-17T08:00:00.000Z"
-        }
-      ]
-    },
-    {
       "id": "94a3a7990442",
       "title": "Research that changes work",
       "provocation": "When does research create understanding, and when does it merely create evidence?",
@@ -124,9 +102,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-14T03:14:28.000Z",
-      "since": "3 days ago",
+      "since": "4 days ago",
       "relevanceScore": 0.714,
-      "categoryReason": "Published 3 days ago",
+      "categoryReason": "Published 4 days ago",
       "sources": [
         {
           "name": "hn-ux",
@@ -212,9 +190,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-16T06:01:14.000Z",
-      "since": "yesterday",
+      "since": "2 days ago",
       "relevanceScore": 0.714,
-      "categoryReason": "Published 1 days ago",
+      "categoryReason": "Published 2 days ago",
       "sources": [
         {
           "name": "arxiv-hci",
@@ -272,7 +250,7 @@
       "id": "4f5083c222db",
       "title": "How the work gets made",
       "provocation": "What should a product make easier to question when something goes wrong?",
-      "whyNow": "1 source item from DEV · ux; published within the 17 days before this edition.",
+      "whyNow": "1 source item from DEV · ux; published within the 18 days before this edition.",
       "lens": "Ways of Working",
       "tag": "Process",
       "origin": "source-backed",
@@ -294,7 +272,7 @@
       "id": "d1d4658c68a6",
       "title": "Designing with uncertain systems",
       "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
-      "whyNow": "1 source item from DEV · design; published within the 15 days before this edition.",
+      "whyNow": "1 source item from DEV · design; published within the 16 days before this edition.",
       "lens": "Technology",
       "tag": "AI",
       "origin": "source-backed",
@@ -309,6 +287,28 @@
           "title": "AI Automated My Work. So Why Did I Burn Out? 2026 Through the Eyes of a UX Engineer",
           "url": "https://dev.to/kavitasystems/ai-automated-my-work-so-why-did-i-burn-out-2026-through-the-eyes-of-a-ux-engineer-3ea3",
           "publishedAt": "2026-12-02T16:41:39.000Z"
+        }
+      ]
+    },
+    {
+      "id": "aee2c1ab5743",
+      "title": "Access as a product choice",
+      "provocation": "When does an accessibility compromise become a product decision rather than a technical constraint?",
+      "whyNow": "1 source item from Smashing Magazine; published within the day before this edition.",
+      "lens": "Industry",
+      "tag": "AI",
+      "origin": "source-backed",
+      "category": "Latest",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "since": "yesterday",
+      "relevanceScore": 0.571,
+      "categoryReason": "Published 1 days ago",
+      "sources": [
+        {
+          "name": "smashing",
+          "title": "The Accessibility Debt Of Vibe Coding",
+          "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+          "publishedAt": "2026-12-17T08:00:00.000Z"
         }
       ]
     },
@@ -338,7 +338,7 @@
       "id": "4aff5f2ed1b5",
       "title": "Design systems and judgment",
       "provocation": "Who gets to decide when the system should be broken?",
-      "whyNow": "1 source item from Nielsen Norman Group; published within the 13 days before this edition.",
+      "whyNow": "1 source item from Nielsen Norman Group; published within the 14 days before this edition.",
       "lens": "Design",
       "tag": "Systems",
       "origin": "source-backed",
@@ -360,7 +360,7 @@
       "id": "18f391ca99ad",
       "title": "Research that changes work",
       "provocation": "Which part of research work most often disappears between learning and deciding?",
-      "whyNow": "1 source item from Nielsen Norman Group; published within the 13 days before this edition.",
+      "whyNow": "1 source item from Nielsen Norman Group; published within the 14 days before this edition.",
       "lens": "Design",
       "tag": "Research",
       "origin": "source-backed",
@@ -426,7 +426,7 @@
       "id": "5501517c26f2",
       "title": "Research that changes work",
       "provocation": "What makes an insight powerful enough to change a team's direction?",
-      "whyNow": "1 source item from arXiv · Human-Computer Interaction; published within the day before this edition.",
+      "whyNow": "1 source item from arXiv · Human-Computer Interaction; published within the 2 days before this edition.",
       "lens": "Design",
       "tag": "Research",
       "origin": "source-backed",
@@ -624,7 +624,7 @@
       "id": "c77974eb74b9",
       "title": "Design systems and judgment",
       "provocation": "When does adopting a shared component make a product harder to understand?",
-      "whyNow": "1 source item from Hacker News · design systems; published within the 10 days before this edition.",
+      "whyNow": "1 source item from Hacker News · design systems; published within the 11 days before this edition.",
       "lens": "Design",
       "tag": "Systems",
       "origin": "source-backed",
@@ -668,7 +668,7 @@
       "id": "f6adbe2f4182",
       "title": "Designing with uncertain systems",
       "provocation": "Where does the work go when AI makes the visible task faster?",
-      "whyNow": "1 source item from Nielsen Norman Group; published within the 6 days before this edition.",
+      "whyNow": "1 source item from Nielsen Norman Group; published within the 7 days before this edition.",
       "lens": "Technology",
       "tag": "AI",
       "origin": "source-backed",
@@ -756,7 +756,7 @@
       "id": "679cad795361",
       "title": "Interfaces and attention",
       "provocation": "When does making an interaction easier also make its consequences harder to see?",
-      "whyNow": "1 source item from DEV · ux; published within the 24 days before this edition.",
+      "whyNow": "1 source item from DEV · ux; published within the 25 days before this edition.",
       "lens": "Design",
       "tag": "Process",
       "origin": "source-backed",
@@ -778,7 +778,7 @@
       "id": "72a4217d7866",
       "title": "Research that changes work",
       "provocation": "When does research create understanding, and when does it merely create evidence?",
-      "whyNow": "1 source item from Nielsen Norman Group; published within the 20 days before this edition.",
+      "whyNow": "1 source item from Nielsen Norman Group; published within the 21 days before this edition.",
       "lens": "Design",
       "tag": "Research",
       "origin": "source-backed",
@@ -800,7 +800,7 @@
       "id": "944288ee6ef1",
       "title": "Research that changes work",
       "provocation": "What makes an insight powerful enough to change a team's direction?",
-      "whyNow": "1 source item from DEV · ux; published within the 25 days before this edition.",
+      "whyNow": "1 source item from DEV · ux; published within the 26 days before this edition.",
       "lens": "Design",
       "tag": "Research",
       "origin": "source-backed",
@@ -822,7 +822,7 @@
       "id": "88c5db26f9b5",
       "title": "Research that changes work",
       "provocation": "Which part of research work most often disappears between learning and deciding?",
-      "whyNow": "1 source item from Nielsen Norman Group; published within the 27 days before this edition.",
+      "whyNow": "1 source item from Nielsen Norman Group; published within the 28 days before this edition.",
       "lens": "Design",
       "tag": "Research",
       "origin": "source-backed",
@@ -846,73 +846,73 @@
       "source": "smashing",
       "ok": true,
       "items": 40,
-      "fetchedAt": "2026-12-17T14:58:30.452Z"
+      "fetchedAt": "2026-12-17T20:25:39.630Z"
     },
     {
       "source": "nngroup",
       "ok": true,
       "items": 20,
-      "fetchedAt": "2026-12-17T14:58:30.489Z"
+      "fetchedAt": "2026-12-17T20:25:39.667Z"
     },
     {
       "source": "uxcollective",
       "ok": true,
       "items": 10,
-      "fetchedAt": "2026-12-17T14:58:30.490Z"
+      "fetchedAt": "2026-12-17T20:25:39.668Z"
     },
     {
       "source": "alistapart",
       "ok": true,
       "items": 20,
-      "fetchedAt": "2026-12-17T14:58:30.491Z"
+      "fetchedAt": "2026-12-17T20:25:39.669Z"
     },
     {
       "source": "uxmatters",
       "ok": true,
       "items": 10,
-      "fetchedAt": "2026-12-17T14:58:30.491Z"
+      "fetchedAt": "2026-12-17T20:25:39.670Z"
     },
     {
       "source": "devto-ux",
       "ok": true,
       "items": 30,
-      "fetchedAt": "2026-12-17T14:58:30.492Z"
+      "fetchedAt": "2026-12-17T20:25:39.671Z"
     },
     {
       "source": "devto-design",
       "ok": true,
       "items": 30,
-      "fetchedAt": "2026-12-17T14:58:30.493Z"
+      "fetchedAt": "2026-12-17T20:25:39.672Z"
     },
     {
       "source": "hn-ux",
       "ok": true,
       "items": 9,
-      "fetchedAt": "2026-12-17T14:58:30.493Z"
+      "fetchedAt": "2026-12-17T20:25:39.672Z"
     },
     {
       "source": "hn-designsystem",
       "ok": true,
-      "items": 35,
-      "fetchedAt": "2026-12-17T14:58:30.494Z"
+      "items": 36,
+      "fetchedAt": "2026-12-17T20:25:39.673Z"
     },
     {
       "source": "arxiv-hci",
       "ok": true,
       "items": 30,
-      "fetchedAt": "2026-12-17T14:58:30.495Z"
+      "fetchedAt": "2026-12-17T20:25:39.674Z"
     },
     {
       "source": "gh-radix",
       "ok": true,
       "items": 0,
-      "fetchedAt": "2026-12-17T14:58:30.496Z"
+      "fetchedAt": "2026-12-17T20:25:39.674Z"
     },
     {
       "source": "gh-storybook",
       "ok": true,
       "items": 8,
-      "fetchedAt": "2026-12-17T14:58:30.496Z"
+      "fetchedAt": "2026-12-17T20:25:39.675Z"
     }
   ]
 }
