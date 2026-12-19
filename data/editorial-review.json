@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T20:25:33.767Z",
+  "generatedAt": "2026-12-19T04:44:09.125Z",
   "summary": {
     "topics": 39,
     "flagged": 12,
@@ -62,19 +62,24 @@
     ],
     "overusedFrames": [
       {
-        "provocation": "What should happen when an agent's next step is reasonable but unwanted?",
-        "theme": "Designing with uncertain systems",
-        "topics": 5
-      },
-      {
         "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
         "theme": "Designing with uncertain systems",
         "topics": 5
       },
       {
+        "provocation": "What should happen when an agent's next step is reasonable but unwanted?",
+        "theme": "Designing with uncertain systems",
+        "topics": 4
+      },
+      {
         "provocation": "When does adopting a shared component make a product harder to understand?",
         "theme": "Design systems and judgment",
         "topics": 4
+      },
+      {
+        "provocation": "When does an accessibility compromise become a product decision rather than a technical constraint?",
+        "theme": "Access as a product choice",
+        "topics": 3
       },
       {
         "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
@@ -105,33 +110,6 @@
   },
   "entries": [
     {
-      "id": "5e03a3959b71",
-      "theme": "Designing with uncertain systems",
-      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
-      "tag": "AI",
-      "source": "devto-ux",
-      "sourceTitle": "I'm a UX designer who vibe codes MVPs. Here's what the agent keeps getting wrong in the UI",
-      "sourceUrl": "https://dev.to/sarauix/im-a-ux-designer-who-vibe-codes-mvps-heres-what-the-agent-keeps-getting-wrong-in-the-ui-2a4c",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "agent",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Interfaces and attention",
-          "score": 2
-        },
-        "forced": false
-      },
-      "flags": [
-        "ambiguous"
-      ]
-    },
-    {
       "id": "289568c16e44",
       "theme": "Designing with uncertain systems",
       "provocation": "What should happen when an agent's next step is reasonable but unwanted?",
@@ -155,6 +133,33 @@
         "runnerUp": {
           "theme": "The work around the artifact",
           "score": 3
+        },
+        "forced": false
+      },
+      "flags": [
+        "ambiguous"
+      ]
+    },
+    {
+      "id": "5e03a3959b71",
+      "theme": "Designing with uncertain systems",
+      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
+      "tag": "AI",
+      "source": "devto-ux",
+      "sourceTitle": "I'm a UX designer who vibe codes MVPs. Here's what the agent keeps getting wrong in the UI",
+      "sourceUrl": "https://dev.to/sarauix/im-a-ux-designer-who-vibe-codes-mvps-heres-what-the-agent-keeps-getting-wrong-in-the-ui-2a4c",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "agent",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Interfaces and attention",
+          "score": 2
         },
         "forced": false
       },
@@ -429,6 +434,28 @@
       "flags": [
         "ambiguous"
       ]
+    },
+    {
+      "id": "d4257250658f",
+      "theme": "Access as a product choice",
+      "provocation": "When does an accessibility compromise become a product decision rather than a technical constraint?",
+      "tag": "Ethics",
+      "source": "uxcollective",
+      "sourceTitle": "DOJ’s ADA Title II web accessibility rule explained",
+      "sourceUrl": "https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4",
+      "match": {
+        "theme": "Access as a product choice",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "accessibility",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": null,
+        "forced": false
+      },
+      "flags": []
     },
     {
       "id": "56b4009dcd59",
@@ -852,28 +879,6 @@
       "source": "uxcollective",
       "sourceTitle": "Behind the curtain: the importance of transparency in gamification and AI",
       "sourceUrl": "https://uxdesign.cc/seeing-the-system-behind-the-curtain-the-importance-of-transparency-in-gamification-and-ai-ead3c0fe52b7?source=rss----138adf9c44c---4",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "ai",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": null,
-        "forced": false
-      },
-      "flags": []
-    },
-    {
-      "id": "59e188bd33ea",
-      "theme": "Designing with uncertain systems",
-      "provocation": "What should happen when an agent's next step is reasonable but unwanted?",
-      "tag": "AI",
-      "source": "uxcollective",
-      "sourceTitle": "Designing with AI: what I learned at Design Matters Tokyo 2026",
-      "sourceUrl": "https://uxdesign.cc/designing-with-ai-what-i-learned-at-design-matters-tokyo-2026-c721e05e0398?source=rss----138adf9c44c---4",
       "match": {
         "theme": "Designing with uncertain systems",
         "score": 2,
