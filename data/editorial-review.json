@@ -1,27 +1,37 @@
 {
-  "generatedAt": "2026-12-20T04:33:03.687Z",
+  "generatedAt": "2026-12-20T14:14:06.177Z",
   "summary": {
-    "topics": 32,
-    "flagged": 8,
+    "topics": 38,
+    "flagged": 12,
     "byFlag": {
-      "fallback-frame": 2,
-      "thin-match": 2,
-      "ambiguous": 5
+      "fallback-frame": 3,
+      "thin-match": 4,
+      "ambiguous": 7
     },
     "weakKeywords": [
+      {
+        "keyword": "ai",
+        "theme": "Designing with uncertain systems",
+        "flagged": 2
+      },
+      {
+        "keyword": "agent",
+        "theme": "Designing with uncertain systems",
+        "flagged": 2
+      },
       {
         "keyword": "accessibility",
         "theme": "Access as a product choice",
         "flagged": 2
       },
       {
-        "keyword": "ai",
-        "theme": "Designing with uncertain systems",
+        "keyword": "research",
+        "theme": "Research that changes work",
         "flagged": 1
       },
       {
-        "keyword": "agent",
-        "theme": "Designing with uncertain systems",
+        "keyword": "discovery",
+        "theme": "Research that changes work",
         "flagged": 1
       },
       {
@@ -57,18 +67,23 @@
         "topics": 5
       },
       {
-        "provocation": "What should happen when an agent's next step is reasonable but unwanted?",
-        "theme": "Designing with uncertain systems",
-        "topics": 4
-      },
-      {
         "provocation": "When does adopting a shared component make a product harder to understand?",
         "theme": "Design systems and judgment",
         "topics": 4
       },
       {
+        "provocation": "Which part of research work most often disappears between learning and deciding?",
+        "theme": "Research that changes work",
+        "topics": 3
+      },
+      {
         "provocation": "When does an accessibility compromise become a product decision rather than a technical constraint?",
         "theme": "Access as a product choice",
+        "topics": 3
+      },
+      {
+        "provocation": "What makes an insight powerful enough to change a team's direction?",
+        "theme": "Research that changes work",
         "topics": 3
       }
     ],
@@ -108,6 +123,111 @@
         "runnerUp": {
           "theme": "The work around the artifact",
           "score": 3
+        },
+        "forced": false
+      },
+      "flags": [
+        "ambiguous"
+      ]
+    },
+    {
+      "id": "0588c8e88e0f",
+      "theme": "Research that changes work",
+      "provocation": "What makes an insight powerful enough to change a team's direction?",
+      "tag": "Research",
+      "source": "arxiv-hci",
+      "sourceTitle": "A Dataset Catalog for Scientific Visualization",
+      "sourceUrl": "https://arxiv.org/abs/2612.27821v1",
+      "match": {
+        "theme": "Research that changes work",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "research",
+            "where": "description"
+          },
+          {
+            "keyword": "discovery",
+            "where": "description"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Prototypes as decisions",
+          "score": 1
+        },
+        "forced": false
+      },
+      "flags": [
+        "thin-match"
+      ]
+    },
+    {
+      "id": "8e899b760dd7",
+      "theme": "How the work gets made",
+      "provocation": "What should a product make easier to question when something goes wrong?",
+      "tag": "Process",
+      "source": "uxcollective",
+      "sourceTitle": "The rules we cite but never read",
+      "sourceUrl": "https://uxdesign.cc/the-rules-we-cite-but-never-read-7e779d9e3801?source=rss----138adf9c44c---4",
+      "match": {
+        "theme": null,
+        "score": 0,
+        "hits": [],
+        "runnerUp": null,
+        "forced": false
+      },
+      "flags": [
+        "fallback-frame"
+      ]
+    },
+    {
+      "id": "b52afb9c03e7",
+      "theme": "Designing with uncertain systems",
+      "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
+      "tag": "AI",
+      "source": "arxiv-hci",
+      "sourceTitle": "Quantifying Modality Contribution in Continuous User Memory",
+      "sourceUrl": "https://arxiv.org/abs/2612.29118v1",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 1,
+        "hits": [
+          {
+            "keyword": "agent",
+            "where": "description"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Access as a product choice",
+          "score": 1
+        },
+        "forced": false
+      },
+      "flags": [
+        "thin-match",
+        "ambiguous"
+      ]
+    },
+    {
+      "id": "cae3de5ecd57",
+      "theme": "Designing with uncertain systems",
+      "provocation": "Which part of an AI-assisted result needs a way to be checked?",
+      "tag": "Process",
+      "source": "arxiv-hci",
+      "sourceTitle": "Embedding Human Spatial Experience in Architectural Design Tools: An HCI Bridging Lens across Cognitive Science, Neuroscience, AI and Design",
+      "sourceUrl": "https://arxiv.org/abs/2612.27567v1",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "ai",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Automation and control",
+          "score": 2
         },
         "forced": false
       },
@@ -339,6 +459,43 @@
       "flags": []
     },
     {
+      "id": "5aaec6da8f01",
+      "theme": "Research that changes work",
+      "provocation": "Which part of research work most often disappears between learning and deciding?",
+      "tag": "Research",
+      "source": "arxiv-hci",
+      "sourceTitle": "MARSAD: A Multilingual NLP Workbench for Traceable and Reproducible Research",
+      "sourceUrl": "https://arxiv.org/abs/2612.28355v1",
+      "match": {
+        "theme": "Research that changes work",
+        "score": 5,
+        "hits": [
+          {
+            "keyword": "research",
+            "where": "headline"
+          },
+          {
+            "keyword": "discovery",
+            "where": "description"
+          },
+          {
+            "keyword": "participant",
+            "where": "description"
+          },
+          {
+            "keyword": "usability",
+            "where": "description"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Designing with uncertain systems",
+          "score": 1
+        },
+        "forced": false
+      },
+      "flags": []
+    },
+    {
       "id": "1350da8a55b9",
       "theme": "Designing with uncertain systems",
       "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
@@ -404,6 +561,32 @@
           "theme": "Research that changes work",
           "score": 2
         },
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "0b8221df39f8",
+      "theme": "Interfaces and attention",
+      "provocation": "When does making an interaction easier also make its consequences harder to see?",
+      "tag": "Process",
+      "source": "devto-ux",
+      "sourceTitle": "UI Is Just Another API: How Backend Instincts Shaped My UX Decisions",
+      "sourceUrl": "https://dev.to/wamzii/ui-is-just-another-api-how-backend-instincts-shaped-my-ux-decisions-1b7n",
+      "match": {
+        "theme": "Interfaces and attention",
+        "score": 3,
+        "hits": [
+          {
+            "keyword": "website",
+            "where": "description"
+          },
+          {
+            "keyword": "ui",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": null,
         "forced": false
       },
       "flags": []
@@ -475,6 +658,35 @@
       "flags": []
     },
     {
+      "id": "353fef8de1e3",
+      "theme": "Designing with uncertain systems",
+      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
+      "tag": "AI",
+      "source": "arxiv-hci",
+      "sourceTitle": "EduAgent: A Visual Feedback Agent for Teaching Python to Novices",
+      "sourceUrl": "https://arxiv.org/abs/2612.28067v1",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 3,
+        "hits": [
+          {
+            "keyword": "ai",
+            "where": "description"
+          },
+          {
+            "keyword": "agent",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Research that changes work",
+          "score": 1
+        },
+        "forced": false
+      },
+      "flags": []
+    },
+    {
       "id": "c2b89fb69411",
       "theme": "Designing with uncertain systems",
       "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
@@ -520,6 +732,31 @@
         "runnerUp": {
           "theme": "Prototypes as decisions",
           "score": 2
+        },
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "5501517c26f2",
+      "theme": "Research that changes work",
+      "provocation": "What makes an insight powerful enough to change a team's direction?",
+      "tag": "Research",
+      "source": "arxiv-hci",
+      "sourceTitle": "Student Perceptions of QMplus Usability in a Sino-British Transnational Education Programme",
+      "sourceUrl": "https://arxiv.org/abs/2612.26878v1",
+      "match": {
+        "theme": "Research that changes work",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "usability",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Access as a product choice",
+          "score": 1
         },
         "forced": false
       },
@@ -628,28 +865,6 @@
       "source": "uxcollective",
       "sourceTitle": "How a 40-year-old design solution can help a new AI problem",
       "sourceUrl": "https://uxdesign.cc/how-a-40-year-old-design-solution-can-help-a-new-ai-problem-c15fd3f0965f?source=rss----138adf9c44c---4",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "ai",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": null,
-        "forced": false
-      },
-      "flags": []
-    },
-    {
-      "id": "6f7fce57c54b",
-      "theme": "Designing with uncertain systems",
-      "provocation": "What should happen when an agent's next step is reasonable but unwanted?",
-      "tag": "AI",
-      "source": "uxcollective",
-      "sourceTitle": "Behind the curtain: the importance of transparency in gamification and AI",
-      "sourceUrl": "https://uxdesign.cc/seeing-the-system-behind-the-curtain-the-importance-of-transparency-in-gamification-and-ai-ead3c0fe52b7?source=rss----138adf9c44c---4",
       "match": {
         "theme": "Designing with uncertain systems",
         "score": 2,
@@ -777,35 +992,6 @@
           }
         ],
         "runnerUp": null,
-        "forced": false
-      },
-      "flags": []
-    },
-    {
-      "id": "f4e627d5129d",
-      "theme": "Designing with uncertain systems",
-      "provocation": "What should happen when an agent's next step is reasonable but unwanted?",
-      "tag": "AI",
-      "source": "devto-ux",
-      "sourceTitle": "What a senior designer finds in an AI-built app that looks finished",
-      "sourceUrl": "https://dev.to/andyur/what-a-senior-designer-finds-in-an-ai-built-app-that-looks-finished-4473",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 3,
-        "hits": [
-          {
-            "keyword": "ai",
-            "where": "headline"
-          },
-          {
-            "keyword": "agent",
-            "where": "description"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Leadership through uncertainty",
-          "score": 2
-        },
         "forced": false
       },
       "flags": []
