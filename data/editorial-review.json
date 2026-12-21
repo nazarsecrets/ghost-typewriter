@@ -1,19 +1,14 @@
 {
-  "generatedAt": "2026-12-21T04:58:46.103Z",
+  "generatedAt": "2026-12-21T17:45:23.078Z",
   "summary": {
-    "topics": 36,
-    "flagged": 12,
+    "topics": 40,
+    "flagged": 15,
     "byFlag": {
       "fallback-frame": 3,
-      "thin-match": 4,
-      "ambiguous": 7
+      "thin-match": 6,
+      "ambiguous": 9
     },
     "weakKeywords": [
-      {
-        "keyword": "ai",
-        "theme": "Designing with uncertain systems",
-        "flagged": 2
-      },
       {
         "keyword": "agent",
         "theme": "Designing with uncertain systems",
@@ -25,18 +20,33 @@
         "flagged": 2
       },
       {
-        "keyword": "robot",
-        "theme": "Automation and control",
+        "keyword": "career",
+        "theme": "Leadership through uncertainty",
         "flagged": 1
       },
       {
-        "keyword": "generative",
-        "theme": "Designing with uncertain systems",
+        "keyword": "team",
+        "theme": "Leadership through uncertainty",
+        "flagged": 1
+      },
+      {
+        "keyword": "organization",
+        "theme": "Leadership through uncertainty",
+        "flagged": 1
+      },
+      {
+        "keyword": "ui",
+        "theme": "Interfaces and attention",
         "flagged": 1
       },
       {
         "keyword": "prototype",
         "theme": "Prototypes as decisions",
+        "flagged": 1
+      },
+      {
+        "keyword": "figma",
+        "theme": "Design systems and judgment",
         "flagged": 1
       },
       {
@@ -52,6 +62,21 @@
       {
         "keyword": "software",
         "theme": "Automation and control",
+        "flagged": 1
+      },
+      {
+        "keyword": "robot",
+        "theme": "Automation and control",
+        "flagged": 1
+      },
+      {
+        "keyword": "ai",
+        "theme": "Designing with uncertain systems",
+        "flagged": 1
+      },
+      {
+        "keyword": "generative",
+        "theme": "Designing with uncertain systems",
         "flagged": 1
       },
       {
@@ -90,55 +115,60 @@
   },
   "entries": [
     {
-      "id": "289568c16e44",
-      "theme": "Designing with uncertain systems",
-      "provocation": "What should happen when an agent's next step is reasonable but unwanted?",
-      "tag": "Process",
+      "id": "a07b9e9c1dd7",
+      "theme": "Leadership through uncertainty",
+      "provocation": "What kind of clarity can a design leader provide without pretending to have certainty?",
+      "tag": "Systems",
       "source": "uxcollective",
-      "sourceTitle": "Human-in-the-loop AI needs more than an “Approve” button",
-      "sourceUrl": "https://uxdesign.cc/human-in-the-loop-ai-needs-more-than-an-approve-button-682a1b9e45d3?source=rss----138adf9c44c---4",
+      "sourceTitle": "Human in the loop, GTA VI, Your idea sucks",
+      "sourceUrl": "https://uxdesign.cc/human-in-the-loop-gta-vi-your-idea-sucks-8583397916e3?source=rss----138adf9c44c---4",
       "match": {
-        "theme": "Designing with uncertain systems",
+        "theme": "Leadership through uncertainty",
         "score": 3,
         "hits": [
           {
-            "keyword": "ai",
-            "where": "headline"
+            "keyword": "career",
+            "where": "description"
           },
           {
-            "keyword": "agent",
+            "keyword": "team",
+            "where": "description"
+          },
+          {
+            "keyword": "organization",
             "where": "description"
           }
         ],
         "runnerUp": {
-          "theme": "The work around the artifact",
+          "theme": "Interfaces and attention",
           "score": 3
         },
         "forced": false
       },
       "flags": [
+        "thin-match",
         "ambiguous"
       ]
     },
     {
-      "id": "cee2c4de302e",
-      "theme": "Automation and control",
-      "provocation": "When does convenience make a system's judgment harder to question?",
-      "tag": "Research",
-      "source": "arxiv-hci",
-      "sourceTitle": "Failure Has a Footprint: Rethinking Sidewalk Robot Failure in Public Space",
-      "sourceUrl": "https://arxiv.org/abs/2612.29962v1",
+      "id": "5e03a3959b71",
+      "theme": "Designing with uncertain systems",
+      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
+      "tag": "AI",
+      "source": "devto-ux",
+      "sourceTitle": "I'm a UX designer who vibe codes MVPs. Here's what the agent keeps getting wrong in the UI",
+      "sourceUrl": "https://dev.to/sarauix/im-a-ux-designer-who-vibe-codes-mvps-heres-what-the-agent-keeps-getting-wrong-in-the-ui-2a4c",
       "match": {
-        "theme": "Automation and control",
+        "theme": "Designing with uncertain systems",
         "score": 2,
         "hits": [
           {
-            "keyword": "robot",
+            "keyword": "agent",
             "where": "headline"
           }
         ],
         "runnerUp": {
-          "theme": "Access as a product choice",
+          "theme": "Interfaces and attention",
           "score": 2
         },
         "forced": false
@@ -148,30 +178,23 @@
       ]
     },
     {
-      "id": "18f0096aa0da",
-      "theme": "Designing with uncertain systems",
-      "provocation": "Which part of an AI-assisted result needs a way to be checked?",
-      "tag": "AI",
-      "source": "arxiv-hci",
-      "sourceTitle": "Educators as Evaluators: Designing for Educator-Led Evaluation of GenAI in Education",
-      "sourceUrl": "https://arxiv.org/abs/2612.29754v1",
+      "id": "abd3f556ade7",
+      "theme": "Interfaces and attention",
+      "provocation": "Which interface choice quietly determines how a person understands the whole product?",
+      "tag": "Process",
+      "source": "uxcollective",
+      "sourceTitle": "Speech is the next major frontier for UX and design",
+      "sourceUrl": "https://uxdesign.cc/speech-is-the-next-major-frontier-for-ux-and-design-4fd277226e94?source=rss----138adf9c44c---4",
       "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 2,
+        "theme": "Interfaces and attention",
+        "score": 1,
         "hits": [
           {
-            "keyword": "ai",
-            "where": "description"
-          },
-          {
-            "keyword": "generative",
+            "keyword": "ui",
             "where": "description"
           }
         ],
-        "runnerUp": {
-          "theme": "Research that changes work",
-          "score": 1
-        },
+        "runnerUp": null,
         "forced": false
       },
       "flags": [
@@ -222,6 +245,33 @@
       },
       "flags": [
         "fallback-frame"
+      ]
+    },
+    {
+      "id": "538bce62c244",
+      "theme": "Design systems and judgment",
+      "provocation": "Which decision should a design system explain before it enforces a rule?",
+      "tag": "AI",
+      "source": "devto-design",
+      "sourceTitle": "Our coding agents outran our designer. So we made the code update Figma.",
+      "sourceUrl": "https://dev.to/orkestralai/our-coding-agents-outran-our-designer-so-we-made-the-code-update-figma-9np",
+      "match": {
+        "theme": "Design systems and judgment",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "figma",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Designing with uncertain systems",
+          "score": 2
+        },
+        "forced": false
+      },
+      "flags": [
+        "ambiguous"
       ]
     },
     {
@@ -331,6 +381,64 @@
       "flags": [
         "thin-match",
         "ambiguous"
+      ]
+    },
+    {
+      "id": "cee2c4de302e",
+      "theme": "Automation and control",
+      "provocation": "When does convenience make a system's judgment harder to question?",
+      "tag": "Research",
+      "source": "arxiv-hci",
+      "sourceTitle": "Failure Has a Footprint: Rethinking Sidewalk Robot Failure in Public Space",
+      "sourceUrl": "https://arxiv.org/abs/2612.29962v1",
+      "match": {
+        "theme": "Automation and control",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "robot",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Access as a product choice",
+          "score": 2
+        },
+        "forced": false
+      },
+      "flags": [
+        "ambiguous"
+      ]
+    },
+    {
+      "id": "18f0096aa0da",
+      "theme": "Designing with uncertain systems",
+      "provocation": "Which part of an AI-assisted result needs a way to be checked?",
+      "tag": "AI",
+      "source": "arxiv-hci",
+      "sourceTitle": "Educators as Evaluators: Designing for Educator-Led Evaluation of GenAI in Education",
+      "sourceUrl": "https://arxiv.org/abs/2612.29754v1",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "ai",
+            "where": "description"
+          },
+          {
+            "keyword": "generative",
+            "where": "description"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Research that changes work",
+          "score": 1
+        },
+        "forced": false
+      },
+      "flags": [
+        "thin-match"
       ]
     },
     {
@@ -449,6 +557,28 @@
       "flags": []
     },
     {
+      "id": "c2b89fb69411",
+      "theme": "Designing with uncertain systems",
+      "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
+      "tag": "AI",
+      "source": "devto-ux",
+      "sourceTitle": "Agent UX: designing for delegation, notes from Deva and 10Planet",
+      "sourceUrl": "https://dev.to/andyur/agent-ux-designing-for-delegation-notes-from-deva-and-10planet-4f3p",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "agent",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": null,
+        "forced": false
+      },
+      "flags": []
+    },
+    {
       "id": "1350da8a55b9",
       "theme": "Designing with uncertain systems",
       "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
@@ -486,39 +616,6 @@
       "flags": []
     },
     {
-      "id": "527305c49274",
-      "theme": "Designing with uncertain systems",
-      "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
-      "tag": "AI",
-      "source": "uxcollective",
-      "sourceTitle": "GTA 6 and what AI doesn’t design",
-      "sourceUrl": "https://uxdesign.cc/gta-6-and-what-ai-doesnt-design-3ef7e2210675?source=rss----138adf9c44c---4",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 4,
-        "hits": [
-          {
-            "keyword": "ai",
-            "where": "headline"
-          },
-          {
-            "keyword": "model",
-            "where": "description"
-          },
-          {
-            "keyword": "generative",
-            "where": "description"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Research that changes work",
-          "score": 2
-        },
-        "forced": false
-      },
-      "flags": []
-    },
-    {
       "id": "d4257250658f",
       "theme": "Access as a product choice",
       "provocation": "When does an accessibility compromise become a product decision rather than a technical constraint?",
@@ -532,6 +629,28 @@
         "hits": [
           {
             "keyword": "accessibility",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": null,
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "08211e886741",
+      "theme": "Interfaces and attention",
+      "provocation": "What is the interface asking people to notice, and what does it teach them to ignore?",
+      "tag": "Process",
+      "source": "uxcollective",
+      "sourceTitle": "How to engineer brand visual design",
+      "sourceUrl": "https://uxdesign.cc/how-to-engineer-brand-visual-design-28827d8fbff5?source=rss----138adf9c44c---4",
+      "match": {
+        "theme": "Interfaces and attention",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "visual design",
             "where": "headline"
           }
         ],
@@ -580,31 +699,6 @@
           }
         ],
         "runnerUp": null,
-        "forced": false
-      },
-      "flags": []
-    },
-    {
-      "id": "82faf55b74dd",
-      "theme": "Consent and product incentives",
-      "provocation": "Which product incentive makes an ethical design choice hardest to defend?",
-      "tag": "Research",
-      "source": "arxiv-hci",
-      "sourceTitle": "\"I Don't Like That, Show Me Less\": Why Adolescent's Attempts to Manage Personalization on Social Media Backfire, and How Design and Policy Can Support Them Better",
-      "sourceUrl": "https://arxiv.org/abs/2612.30589v1",
-      "match": {
-        "theme": "Consent and product incentives",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "personalization",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Research that changes work",
-          "score": 1
-        },
         "forced": false
       },
       "flags": []
@@ -797,6 +891,60 @@
       "flags": []
     },
     {
+      "id": "f4e627d5129d",
+      "theme": "Designing with uncertain systems",
+      "provocation": "What should happen when an agent's next step is reasonable but unwanted?",
+      "tag": "AI",
+      "source": "devto-ux",
+      "sourceTitle": "What a senior designer finds in an AI-built app that looks finished",
+      "sourceUrl": "https://dev.to/andyur/what-a-senior-designer-finds-in-an-ai-built-app-that-looks-finished-4473",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 3,
+        "hits": [
+          {
+            "keyword": "ai",
+            "where": "headline"
+          },
+          {
+            "keyword": "agent",
+            "where": "description"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Leadership through uncertainty",
+          "score": 2
+        },
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "82faf55b74dd",
+      "theme": "Consent and product incentives",
+      "provocation": "Which product incentive makes an ethical design choice hardest to defend?",
+      "tag": "Research",
+      "source": "arxiv-hci",
+      "sourceTitle": "\"I Don't Like That, Show Me Less\": Why Adolescent's Attempts to Manage Personalization on Social Media Backfire, and How Design and Policy Can Support Them Better",
+      "sourceUrl": "https://arxiv.org/abs/2612.30589v1",
+      "match": {
+        "theme": "Consent and product incentives",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "personalization",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Research that changes work",
+          "score": 1
+        },
+        "forced": false
+      },
+      "flags": []
+    },
+    {
       "id": "353fef8de1e3",
       "theme": "Designing with uncertain systems",
       "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
@@ -821,28 +969,6 @@
           "theme": "Research that changes work",
           "score": 1
         },
-        "forced": false
-      },
-      "flags": []
-    },
-    {
-      "id": "cc9f5a8b2c40",
-      "theme": "Designing with uncertain systems",
-      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
-      "tag": "AI",
-      "source": "uxcollective",
-      "sourceTitle": "How a 40-year-old design solution can help a new AI problem",
-      "sourceUrl": "https://uxdesign.cc/how-a-40-year-old-design-solution-can-help-a-new-ai-problem-c15fd3f0965f?source=rss----138adf9c44c---4",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "ai",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": null,
         "forced": false
       },
       "flags": []
