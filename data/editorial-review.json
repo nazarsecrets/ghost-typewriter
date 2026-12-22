@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T15:42:46.715Z",
+  "generatedAt": "2026-12-22T21:19:44.790Z",
   "summary": {
-    "topics": 39,
+    "topics": 38,
     "flagged": 14,
     "byFlag": {
       "fallback-frame": 3,
@@ -92,19 +92,14 @@
     ],
     "overusedFrames": [
       {
-        "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
-        "theme": "Designing with uncertain systems",
-        "topics": 4
-      },
-      {
         "provocation": "When does adopting a shared component make a product harder to understand?",
         "theme": "Design systems and judgment",
         "topics": 4
       },
       {
-        "provocation": "What should happen when an agent's next step is reasonable but unwanted?",
+        "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
         "theme": "Designing with uncertain systems",
-        "topics": 3
+        "topics": 4
       },
       {
         "provocation": "Which part of an AI-assisted result needs a way to be checked?",
@@ -124,37 +119,6 @@
     }
   },
   "entries": [
-    {
-      "id": "bc51049588be",
-      "theme": "Designing with uncertain systems",
-      "provocation": "Where does the work go when AI makes the visible task faster?",
-      "tag": "Research",
-      "source": "arxiv-hci",
-      "sourceTitle": "Parallax: Addressing Grounding Asymmetry in Human-Agent Collaboration Across Conversation and Applications",
-      "sourceUrl": "https://arxiv.org/abs/2612.33706v1",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 3,
-        "hits": [
-          {
-            "keyword": "agent",
-            "where": "headline"
-          },
-          {
-            "keyword": "llm",
-            "where": "description"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Research that changes work",
-          "score": 3
-        },
-        "forced": false
-      },
-      "flags": [
-        "ambiguous"
-      ]
-    },
     {
       "id": "e2740810fea7",
       "theme": "Research that changes work",
@@ -228,30 +192,33 @@
       ]
     },
     {
-      "id": "a40f1a889904",
+      "id": "bc51049588be",
       "theme": "Designing with uncertain systems",
-      "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
-      "tag": "AI",
+      "provocation": "Where does the work go when AI makes the visible task faster?",
+      "tag": "Research",
       "source": "arxiv-hci",
-      "sourceTitle": "V2B: Quantized Bimanual Gesture Input for Precision Spatial Editing in Extended Reality",
-      "sourceUrl": "https://arxiv.org/abs/2612.34538v1",
+      "sourceTitle": "Parallax: Addressing Grounding Asymmetry in Human-Agent Collaboration Across Conversation and Applications",
+      "sourceUrl": "https://arxiv.org/abs/2612.33706v1",
       "match": {
         "theme": "Designing with uncertain systems",
-        "score": 1,
+        "score": 3,
         "hits": [
           {
-            "keyword": "model",
+            "keyword": "agent",
+            "where": "headline"
+          },
+          {
+            "keyword": "llm",
             "where": "description"
           }
         ],
         "runnerUp": {
-          "theme": "Prototypes as decisions",
-          "score": 1
+          "theme": "Research that changes work",
+          "score": 3
         },
         "forced": false
       },
       "flags": [
-        "thin-match",
         "ambiguous"
       ]
     },
@@ -283,38 +250,6 @@
       ]
     },
     {
-      "id": "8cd8f5723ec5",
-      "theme": "Designing with uncertain systems",
-      "provocation": "Which part of an AI-assisted result needs a way to be checked?",
-      "tag": "AI",
-      "source": "arxiv-hci",
-      "sourceTitle": "Thinking More, Fixing Less? Experiences from Using SocratesLLM in SE Education",
-      "sourceUrl": "https://arxiv.org/abs/2612.34103v1",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "model",
-            "where": "description"
-          },
-          {
-            "keyword": "llm",
-            "where": "description"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Automation and control",
-          "score": 2
-        },
-        "forced": false
-      },
-      "flags": [
-        "thin-match",
-        "ambiguous"
-      ]
-    },
-    {
       "id": "e7d05f3a9a72",
       "theme": "Prototypes as decisions",
       "provocation": "What becomes easier to misunderstand when a prototype feels complete?",
@@ -338,6 +273,34 @@
         "forced": false
       },
       "flags": [
+        "ambiguous"
+      ]
+    },
+    {
+      "id": "a40f1a889904",
+      "theme": "Designing with uncertain systems",
+      "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
+      "tag": "AI",
+      "source": "arxiv-hci",
+      "sourceTitle": "V2B: Quantized Bimanual Gesture Input for Precision Spatial Editing in Extended Reality",
+      "sourceUrl": "https://arxiv.org/abs/2612.34538v1",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 1,
+        "hits": [
+          {
+            "keyword": "model",
+            "where": "description"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Prototypes as decisions",
+          "score": 1
+        },
+        "forced": false
+      },
+      "flags": [
+        "thin-match",
         "ambiguous"
       ]
     },
@@ -444,6 +407,38 @@
       },
       "flags": [
         "thin-match"
+      ]
+    },
+    {
+      "id": "8cd8f5723ec5",
+      "theme": "Designing with uncertain systems",
+      "provocation": "Which part of an AI-assisted result needs a way to be checked?",
+      "tag": "AI",
+      "source": "arxiv-hci",
+      "sourceTitle": "Thinking More, Fixing Less? Experiences from Using SocratesLLM in SE Education",
+      "sourceUrl": "https://arxiv.org/abs/2612.34103v1",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "model",
+            "where": "description"
+          },
+          {
+            "keyword": "llm",
+            "where": "description"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Automation and control",
+          "score": 2
+        },
+        "forced": false
+      },
+      "flags": [
+        "thin-match",
+        "ambiguous"
       ]
     },
     {
@@ -582,72 +577,6 @@
       "flags": []
     },
     {
-      "id": "0d81c2a5e7fd",
-      "theme": "Designing with uncertain systems",
-      "provocation": "What should happen when an agent's next step is reasonable but unwanted?",
-      "tag": "AI",
-      "source": "arxiv-hci",
-      "sourceTitle": "ClarifyVA: Uncertainty-Aware Proactive Clarification for Human-LLM Agent Collaborative Visual Analytics",
-      "sourceUrl": "https://arxiv.org/abs/2612.34785v1",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 5,
-        "hits": [
-          {
-            "keyword": "agent",
-            "where": "headline"
-          },
-          {
-            "keyword": "model",
-            "where": "description"
-          },
-          {
-            "keyword": "llm",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": {
-          "theme": "The work around the artifact",
-          "score": 3
-        },
-        "forced": false
-      },
-      "flags": []
-    },
-    {
-      "id": "e9665822af30",
-      "theme": "Designing with uncertain systems",
-      "provocation": "Which part of an AI-assisted result needs a way to be checked?",
-      "tag": "AI",
-      "source": "arxiv-hci",
-      "sourceTitle": "Real-Time Adaptive Tour Recommendation with Agentic AI",
-      "sourceUrl": "https://arxiv.org/abs/2612.34647v1",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 5,
-        "hits": [
-          {
-            "keyword": "ai",
-            "where": "headline"
-          },
-          {
-            "keyword": "agent",
-            "where": "headline"
-          },
-          {
-            "keyword": "llm",
-            "where": "description"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Access as a product choice",
-          "score": 1
-        },
-        "forced": false
-      },
-      "flags": []
-    },
-    {
       "id": "d4257250658f",
       "theme": "Access as a product choice",
       "provocation": "When does an accessibility compromise become a product decision rather than a technical constraint?",
@@ -670,54 +599,25 @@
       "flags": []
     },
     {
-      "id": "cc961ffdfb07",
-      "theme": "Automation and control",
-      "provocation": "Which part of the work should automation make more visible rather than remove?",
-      "tag": "Research",
-      "source": "arxiv-hci",
-      "sourceTitle": "Sharing the Sidewalk by Design: Exploring Universal Design Principles for Last-Mile Delivery Robots with and for People of Diverse Abilities",
-      "sourceUrl": "https://arxiv.org/abs/2612.35364v1",
+      "id": "78d1e84e467a",
+      "theme": "Designing with uncertain systems",
+      "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
+      "tag": "AI",
+      "source": "smashing",
+      "sourceTitle": "Designing AI Recommendations Users Can Own",
+      "sourceUrl": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
       "match": {
-        "theme": "Automation and control",
+        "theme": "Designing with uncertain systems",
         "score": 2,
         "hits": [
           {
-            "keyword": "robot",
+            "keyword": "ai",
             "where": "headline"
           }
         ],
         "runnerUp": {
-          "theme": "Research that changes work",
+          "theme": "Interfaces and attention",
           "score": 1
-        },
-        "forced": false
-      },
-      "flags": []
-    },
-    {
-      "id": "d7f14368a78d",
-      "theme": "Automation and control",
-      "provocation": "What control should never disappear simply because a task can be automated?",
-      "tag": "AI",
-      "source": "arxiv-hci",
-      "sourceTitle": "Whose Abilities, Whose Accountability?: Understanding ADHD Software Developers' Strengths, Burdens, and Steadiness in Vibe Coding",
-      "sourceUrl": "https://arxiv.org/abs/2612.34561v1",
-      "match": {
-        "theme": "Automation and control",
-        "score": 3,
-        "hits": [
-          {
-            "keyword": "tool",
-            "where": "description"
-          },
-          {
-            "keyword": "software",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": {
-          "theme": "The work around the artifact",
-          "score": 2
         },
         "forced": false
       },
@@ -785,6 +685,72 @@
           }
         ],
         "runnerUp": null,
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "0d81c2a5e7fd",
+      "theme": "Designing with uncertain systems",
+      "provocation": "What should happen when an agent's next step is reasonable but unwanted?",
+      "tag": "AI",
+      "source": "arxiv-hci",
+      "sourceTitle": "ClarifyVA: Uncertainty-Aware Proactive Clarification for Human-LLM Agent Collaborative Visual Analytics",
+      "sourceUrl": "https://arxiv.org/abs/2612.34785v1",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 5,
+        "hits": [
+          {
+            "keyword": "agent",
+            "where": "headline"
+          },
+          {
+            "keyword": "model",
+            "where": "description"
+          },
+          {
+            "keyword": "llm",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": {
+          "theme": "The work around the artifact",
+          "score": 3
+        },
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "e9665822af30",
+      "theme": "Designing with uncertain systems",
+      "provocation": "Which part of an AI-assisted result needs a way to be checked?",
+      "tag": "AI",
+      "source": "arxiv-hci",
+      "sourceTitle": "Real-Time Adaptive Tour Recommendation with Agentic AI",
+      "sourceUrl": "https://arxiv.org/abs/2612.34647v1",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 5,
+        "hits": [
+          {
+            "keyword": "ai",
+            "where": "headline"
+          },
+          {
+            "keyword": "agent",
+            "where": "headline"
+          },
+          {
+            "keyword": "llm",
+            "where": "description"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Access as a product choice",
+          "score": 1
+        },
         "forced": false
       },
       "flags": []
@@ -906,6 +872,60 @@
           }
         ],
         "runnerUp": null,
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "cc961ffdfb07",
+      "theme": "Automation and control",
+      "provocation": "Which part of the work should automation make more visible rather than remove?",
+      "tag": "Research",
+      "source": "arxiv-hci",
+      "sourceTitle": "Sharing the Sidewalk by Design: Exploring Universal Design Principles for Last-Mile Delivery Robots with and for People of Diverse Abilities",
+      "sourceUrl": "https://arxiv.org/abs/2612.35364v1",
+      "match": {
+        "theme": "Automation and control",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "robot",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Research that changes work",
+          "score": 1
+        },
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "d7f14368a78d",
+      "theme": "Automation and control",
+      "provocation": "What control should never disappear simply because a task can be automated?",
+      "tag": "AI",
+      "source": "arxiv-hci",
+      "sourceTitle": "Whose Abilities, Whose Accountability?: Understanding ADHD Software Developers' Strengths, Burdens, and Steadiness in Vibe Coding",
+      "sourceUrl": "https://arxiv.org/abs/2612.34561v1",
+      "match": {
+        "theme": "Automation and control",
+        "score": 3,
+        "hits": [
+          {
+            "keyword": "tool",
+            "where": "description"
+          },
+          {
+            "keyword": "software",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": {
+          "theme": "The work around the artifact",
+          "score": 2
+        },
         "forced": false
       },
       "flags": []
@@ -1050,35 +1070,6 @@
       "flags": []
     },
     {
-      "id": "f4e627d5129d",
-      "theme": "Designing with uncertain systems",
-      "provocation": "What should happen when an agent's next step is reasonable but unwanted?",
-      "tag": "AI",
-      "source": "devto-ux",
-      "sourceTitle": "What a senior designer finds in an AI-built app that looks finished",
-      "sourceUrl": "https://dev.to/andyur/what-a-senior-designer-finds-in-an-ai-built-app-that-looks-finished-4473",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 3,
-        "hits": [
-          {
-            "keyword": "ai",
-            "where": "headline"
-          },
-          {
-            "keyword": "agent",
-            "where": "description"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Leadership through uncertainty",
-          "score": 2
-        },
-        "forced": false
-      },
-      "flags": []
-    },
-    {
       "id": "679cad795361",
       "theme": "Interfaces and attention",
       "provocation": "When does making an interaction easier also make its consequences harder to see?",
@@ -1116,28 +1107,6 @@
           "theme": "Leadership through uncertainty",
           "score": 1
         },
-        "forced": false
-      },
-      "flags": []
-    },
-    {
-      "id": "944288ee6ef1",
-      "theme": "Research that changes work",
-      "provocation": "What makes an insight powerful enough to change a team's direction?",
-      "tag": "Research",
-      "source": "devto-ux",
-      "sourceTitle": "Your usability test is incomplete if you can't see how the tester reacts",
-      "sourceUrl": "https://dev.to/asiboy6789/your-usability-test-is-incomplete-if-you-cant-see-how-the-tester-reacts-4935",
-      "match": {
-        "theme": "Research that changes work",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "usability",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": null,
         "forced": false
       },
       "flags": []
