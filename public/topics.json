@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-23T15:39:03.335Z",
-  "windowStart": "2026-11-23T15:39:03.335Z",
-  "windowEnd": "2026-12-23T15:39:03.335Z",
+  "generatedAt": "2026-12-23T21:10:28.548Z",
+  "windowStart": "2026-11-23T21:10:28.548Z",
+  "windowEnd": "2026-12-23T21:10:28.548Z",
   "topics": [
     {
       "id": "a30b2e66a0b0",
@@ -96,7 +96,7 @@
       "id": "d4257250658f",
       "title": "Access as a product choice",
       "provocation": "When does an accessibility compromise become a product decision rather than a technical constraint?",
-      "whyNow": "1 source item from UX Collective; published within the 5 days before this edition.",
+      "whyNow": "1 source item from UX Collective; published within the 6 days before this edition.",
       "lens": "Industry",
       "tag": "Ethics",
       "origin": "source-backed",
@@ -126,35 +126,13 @@
       "publishedAt": "2026-12-14T08:56:19.000Z",
       "since": "1 week ago",
       "relevanceScore": 0.714,
-      "categoryReason": "High relevance (0.71) with limited coverage over 9 days",
+      "categoryReason": "High relevance (0.71) with limited coverage over 10 days",
       "sources": [
         {
           "name": "devto-ux",
           "title": "I'm a UX designer who vibe codes MVPs. Here's what the agent keeps getting wrong in the UI",
           "url": "https://dev.to/sarauix/im-a-ux-designer-who-vibe-codes-mvps-heres-what-the-agent-keeps-getting-wrong-in-the-ui-2a4c",
           "publishedAt": "2026-12-14T08:56:19.000Z"
-        }
-      ]
-    },
-    {
-      "id": "0c014777a2aa",
-      "title": "Designing with uncertain systems",
-      "provocation": "Where does the work go when AI makes the visible task faster?",
-      "whyNow": "1 source item from arXiv · Human-Computer Interaction; published within the day before this edition.",
-      "lens": "Technology",
-      "tag": "Research",
-      "origin": "source-backed",
-      "category": "Latest",
-      "publishedAt": "2026-12-22T16:35:05.000Z",
-      "since": "yesterday",
-      "relevanceScore": 0.429,
-      "categoryReason": "Published 1 days ago",
-      "sources": [
-        {
-          "name": "arxiv-hci",
-          "title": "This Decision Could Have Gone Either Way: Communicating Decision Stability in AI-Assisted Decision-Making",
-          "url": "https://arxiv.org/abs/2612.37433v1",
-          "publishedAt": "2026-12-22T16:35:05.000Z"
         }
       ]
     },
@@ -206,7 +184,7 @@
       "id": "e7d05f3a9a72",
       "title": "Prototypes as decisions",
       "provocation": "What becomes easier to misunderstand when a prototype feels complete?",
-      "whyNow": "1 source item from Hacker News · design systems; published within the 5 days before this edition.",
+      "whyNow": "1 source item from Hacker News · design systems; published within the 6 days before this edition.",
       "lens": "Design",
       "tag": "AI",
       "origin": "source-backed",
@@ -250,7 +228,7 @@
       "id": "d1d4658c68a6",
       "title": "Designing with uncertain systems",
       "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
-      "whyNow": "1 source item from DEV · design; published within the 21 days before this edition.",
+      "whyNow": "1 source item from DEV · design; published within the 22 days before this edition.",
       "lens": "Technology",
       "tag": "AI",
       "origin": "source-backed",
@@ -278,9 +256,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-20T06:46:26.000Z",
-      "since": "3 days ago",
+      "since": "4 days ago",
       "relevanceScore": 0.429,
-      "categoryReason": "Published 3 days ago",
+      "categoryReason": "Published 4 days ago",
       "sources": [
         {
           "name": "devto-ux",
@@ -294,7 +272,7 @@
       "id": "4f5083c222db",
       "title": "How the work gets made",
       "provocation": "What should a product make easier to question when something goes wrong?",
-      "whyNow": "1 source item from DEV · ux; published within the 23 days before this edition.",
+      "whyNow": "1 source item from DEV · ux; published within the 24 days before this edition.",
       "lens": "Ways of Working",
       "tag": "Process",
       "origin": "source-backed",
@@ -313,28 +291,6 @@
       ]
     },
     {
-      "id": "538bce62c244",
-      "title": "Design systems and judgment",
-      "provocation": "Which decision should a design system explain before it enforces a rule?",
-      "whyNow": "1 source item from DEV · design; published within the 25 days before this edition.",
-      "lens": "Design",
-      "tag": "AI",
-      "origin": "source-backed",
-      "category": "Under the Radar",
-      "publishedAt": "2026-11-28T16:43:30.000Z",
-      "since": "4 weeks ago",
-      "relevanceScore": 0.571,
-      "categoryReason": "High relevance (0.57) with limited coverage over 25 days",
-      "sources": [
-        {
-          "name": "devto-design",
-          "title": "Our coding agents outran our designer. So we made the code update Figma.",
-          "url": "https://dev.to/orkestralai/our-coding-agents-outran-our-designer-so-we-made-the-code-update-figma-9np",
-          "publishedAt": "2026-11-28T16:43:30.000Z"
-        }
-      ]
-    },
-    {
       "id": "aee2c1ab5743",
       "title": "Access as a product choice",
       "provocation": "When does an accessibility compromise become a product decision rather than a technical constraint?",
@@ -344,9 +300,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-17T08:00:00.000Z",
-      "since": "6 days ago",
+      "since": "1 week ago",
       "relevanceScore": 0.571,
-      "categoryReason": "Published 6 days ago",
+      "categoryReason": "Published 7 days ago",
       "sources": [
         {
           "name": "smashing",
@@ -426,7 +382,7 @@
       "id": "4aff5f2ed1b5",
       "title": "Design systems and judgment",
       "provocation": "Who gets to decide when the system should be broken?",
-      "whyNow": "1 source item from Nielsen Norman Group; published within the 19 days before this edition.",
+      "whyNow": "1 source item from Nielsen Norman Group; published within the 20 days before this edition.",
       "lens": "Design",
       "tag": "Systems",
       "origin": "source-backed",
@@ -448,7 +404,7 @@
       "id": "18f391ca99ad",
       "title": "Research that changes work",
       "provocation": "Which part of research work most often disappears between learning and deciding?",
-      "whyNow": "1 source item from Nielsen Norman Group; published within the 19 days before this edition.",
+      "whyNow": "1 source item from Nielsen Norman Group; published within the 20 days before this edition.",
       "lens": "Design",
       "tag": "Research",
       "origin": "source-backed",
@@ -463,6 +419,28 @@
           "title": "UX Research Cheat Sheet",
           "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
           "publishedAt": "2026-12-04T18:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "0c014777a2aa",
+      "title": "Designing with uncertain systems",
+      "provocation": "Where does the work go when AI makes the visible task faster?",
+      "whyNow": "1 source item from arXiv · Human-Computer Interaction; published within the 2 days before this edition.",
+      "lens": "Technology",
+      "tag": "Research",
+      "origin": "source-backed",
+      "category": "Latest",
+      "publishedAt": "2026-12-22T16:35:05.000Z",
+      "since": "yesterday",
+      "relevanceScore": 0.429,
+      "categoryReason": "Published 1 days ago",
+      "sources": [
+        {
+          "name": "arxiv-hci",
+          "title": "This Decision Could Have Gone Either Way: Communicating Decision Stability in AI-Assisted Decision-Making",
+          "url": "https://arxiv.org/abs/2612.37433v1",
+          "publishedAt": "2026-12-22T16:35:05.000Z"
         }
       ]
     },
@@ -520,9 +498,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-22T08:28:02.000Z",
-      "since": "yesterday",
+      "since": "2 days ago",
       "relevanceScore": 0.429,
-      "categoryReason": "Published 1 days ago",
+      "categoryReason": "Published 2 days ago",
       "sources": [
         {
           "name": "arxiv-hci",
@@ -542,9 +520,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-21T07:56:42.000Z",
-      "since": "2 days ago",
+      "since": "3 days ago",
       "relevanceScore": 0.429,
-      "categoryReason": "Published 2 days ago",
+      "categoryReason": "Published 3 days ago",
       "sources": [
         {
           "name": "uxcollective",
@@ -564,9 +542,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-21T07:55:56.000Z",
-      "since": "2 days ago",
+      "since": "3 days ago",
       "relevanceScore": 0.429,
-      "categoryReason": "Published 2 days ago",
+      "categoryReason": "Published 3 days ago",
       "sources": [
         {
           "name": "uxcollective",
@@ -668,7 +646,7 @@
       "id": "c77974eb74b9",
       "title": "Design systems and judgment",
       "provocation": "When does adopting a shared component make a product harder to understand?",
-      "whyNow": "1 source item from Hacker News · design systems; published within the 16 days before this edition.",
+      "whyNow": "1 source item from Hacker News · design systems; published within the 17 days before this edition.",
       "lens": "Design",
       "tag": "Systems",
       "origin": "source-backed",
@@ -683,6 +661,28 @@
           "title": "Systomic: Turn your design system into lint rules",
           "url": "https://systomic.dev/",
           "publishedAt": "2026-12-07T18:06:06.000Z"
+        }
+      ]
+    },
+    {
+      "id": "538bce62c244",
+      "title": "Design systems and judgment",
+      "provocation": "Which decision should a design system explain before it enforces a rule?",
+      "whyNow": "1 source item from DEV · design; published within the 26 days before this edition.",
+      "lens": "Design",
+      "tag": "AI",
+      "origin": "source-backed",
+      "category": "Under the Radar",
+      "publishedAt": "2026-11-28T16:43:30.000Z",
+      "since": "4 weeks ago",
+      "relevanceScore": 0.571,
+      "categoryReason": "High relevance (0.57) with limited coverage over 25 days",
+      "sources": [
+        {
+          "name": "devto-design",
+          "title": "Our coding agents outran our designer. So we made the code update Figma.",
+          "url": "https://dev.to/orkestralai/our-coding-agents-outran-our-designer-so-we-made-the-code-update-figma-9np",
+          "publishedAt": "2026-11-28T16:43:30.000Z"
         }
       ]
     },
@@ -712,7 +712,7 @@
       "id": "f6adbe2f4182",
       "title": "Designing with uncertain systems",
       "provocation": "Where does the work go when AI makes the visible task faster?",
-      "whyNow": "1 source item from Nielsen Norman Group; published within the 12 days before this edition.",
+      "whyNow": "1 source item from Nielsen Norman Group; published within the 13 days before this edition.",
       "lens": "Technology",
       "tag": "AI",
       "origin": "source-backed",
@@ -753,32 +753,10 @@
       ]
     },
     {
-      "id": "679cad795361",
-      "title": "Interfaces and attention",
-      "provocation": "When does making an interaction easier also make its consequences harder to see?",
-      "whyNow": "1 source item from DEV · ux; published within the 30 days before this edition.",
-      "lens": "Design",
-      "tag": "Process",
-      "origin": "source-backed",
-      "category": "Under the Radar",
-      "publishedAt": "2026-11-23T17:04:59.000Z",
-      "since": "4 weeks ago",
-      "relevanceScore": 0.429,
-      "categoryReason": "High relevance (0.43) with limited coverage over 30 days",
-      "sources": [
-        {
-          "name": "devto-ux",
-          "title": "P2P Fraud Is a UX Problem: How One \"Payment Confirmed\" Button Empties Wallets",
-          "url": "https://dev.to/unctech/p2p-fraud-is-a-ux-problem-how-one-payment-confirmed-button-empties-wallets-21ge",
-          "publishedAt": "2026-11-23T17:04:59.000Z"
-        }
-      ]
-    },
-    {
       "id": "72a4217d7866",
       "title": "Research that changes work",
       "provocation": "When does research create understanding, and when does it merely create evidence?",
-      "whyNow": "1 source item from Nielsen Norman Group; published within the 26 days before this edition.",
+      "whyNow": "1 source item from Nielsen Norman Group; published within the 27 days before this edition.",
       "lens": "Design",
       "tag": "Research",
       "origin": "source-backed",
@@ -802,73 +780,73 @@
       "source": "smashing",
       "ok": true,
       "items": 40,
-      "fetchedAt": "2026-12-23T15:39:03.336Z"
+      "fetchedAt": "2026-12-23T21:10:28.549Z"
     },
     {
       "source": "nngroup",
       "ok": true,
       "items": 20,
-      "fetchedAt": "2026-12-23T15:39:03.390Z"
+      "fetchedAt": "2026-12-23T21:10:28.593Z"
     },
     {
       "source": "uxcollective",
       "ok": true,
       "items": 10,
-      "fetchedAt": "2026-12-23T15:39:03.391Z"
+      "fetchedAt": "2026-12-23T21:10:28.594Z"
     },
     {
       "source": "alistapart",
       "ok": true,
       "items": 20,
-      "fetchedAt": "2026-12-23T15:39:03.393Z"
+      "fetchedAt": "2026-12-23T21:10:28.595Z"
     },
     {
       "source": "uxmatters",
       "ok": true,
       "items": 10,
-      "fetchedAt": "2026-12-23T15:39:03.394Z"
+      "fetchedAt": "2026-12-23T21:10:28.596Z"
     },
     {
       "source": "devto-ux",
       "ok": true,
       "items": 30,
-      "fetchedAt": "2026-12-23T15:39:03.396Z"
+      "fetchedAt": "2026-12-23T21:10:28.597Z"
     },
     {
       "source": "devto-design",
       "ok": true,
       "items": 30,
-      "fetchedAt": "2026-12-23T15:39:03.397Z"
+      "fetchedAt": "2026-12-23T21:10:28.598Z"
     },
     {
       "source": "hn-ux",
       "ok": true,
       "items": 13,
-      "fetchedAt": "2026-12-23T15:39:03.398Z"
+      "fetchedAt": "2026-12-23T21:10:28.599Z"
     },
     {
       "source": "hn-designsystem",
       "ok": true,
       "items": 37,
-      "fetchedAt": "2026-12-23T15:39:03.399Z"
+      "fetchedAt": "2026-12-23T21:10:28.600Z"
     },
     {
       "source": "arxiv-hci",
       "ok": true,
       "items": 30,
-      "fetchedAt": "2026-12-23T15:39:03.401Z"
+      "fetchedAt": "2026-12-23T21:10:28.600Z"
     },
     {
       "source": "gh-radix",
       "ok": true,
       "items": 0,
-      "fetchedAt": "2026-12-23T15:39:03.402Z"
+      "fetchedAt": "2026-12-23T21:10:28.601Z"
     },
     {
       "source": "gh-storybook",
       "ok": true,
       "items": 5,
-      "fetchedAt": "2026-12-23T15:39:03.404Z"
+      "fetchedAt": "2026-12-23T21:10:28.602Z"
     }
   ]
 }
