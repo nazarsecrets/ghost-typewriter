@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-23T05:38:24.434Z",
+  "generatedAt": "2026-12-23T15:39:03.335Z",
   "summary": {
-    "topics": 35,
-    "flagged": 12,
+    "topics": 36,
+    "flagged": 13,
     "byFlag": {
       "fallback-frame": 4,
       "thin-match": 4,
-      "ambiguous": 6
+      "ambiguous": 7
     },
     "weakKeywords": [
       {
@@ -45,6 +45,21 @@
         "flagged": 1
       },
       {
+        "keyword": "prototype",
+        "theme": "Prototypes as decisions",
+        "flagged": 1
+      },
+      {
+        "keyword": "figma",
+        "theme": "Design systems and judgment",
+        "flagged": 1
+      },
+      {
+        "keyword": "accessibility",
+        "theme": "Access as a product choice",
+        "flagged": 1
+      },
+      {
         "keyword": "app",
         "theme": "Interfaces and attention",
         "flagged": 1
@@ -52,16 +67,6 @@
       {
         "keyword": "onboarding",
         "theme": "Interfaces and attention",
-        "flagged": 1
-      },
-      {
-        "keyword": "prototype",
-        "theme": "Prototypes as decisions",
-        "flagged": 1
-      },
-      {
-        "keyword": "accessibility",
-        "theme": "Access as a product choice",
         "flagged": 1
       },
       {
@@ -77,19 +82,14 @@
     ],
     "overusedFrames": [
       {
-        "provocation": "When does making an interaction easier also make its consequences harder to see?",
-        "theme": "Interfaces and attention",
-        "topics": 4
-      },
-      {
         "provocation": "When does adopting a shared component make a product harder to understand?",
         "theme": "Design systems and judgment",
         "topics": 4
       },
       {
-        "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
-        "theme": "Designing with uncertain systems",
-        "topics": 3
+        "provocation": "When does making an interaction easier also make its consequences harder to see?",
+        "theme": "Interfaces and attention",
+        "topics": 4
       }
     ],
     "verdicts": {
@@ -204,6 +204,106 @@
       ]
     },
     {
+      "id": "e7d05f3a9a72",
+      "theme": "Prototypes as decisions",
+      "provocation": "What becomes easier to misunderstand when a prototype feels complete?",
+      "tag": "AI",
+      "source": "hn-designsystem",
+      "sourceTitle": "Show HN: Sapphire, static language with arena-scoped prototypes (Python/Lua)",
+      "sourceUrl": "https://sapphire-lang.org/playground/",
+      "match": {
+        "theme": "Prototypes as decisions",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "prototype",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Designing with uncertain systems",
+          "score": 2
+        },
+        "forced": false
+      },
+      "flags": [
+        "ambiguous"
+      ]
+    },
+    {
+      "id": "4f5083c222db",
+      "theme": "How the work gets made",
+      "provocation": "What should a product make easier to question when something goes wrong?",
+      "tag": "Process",
+      "source": "devto-ux",
+      "sourceTitle": "Placeholder não é instrução: uma lição de UX no meu MVP",
+      "sourceUrl": "https://dev.to/he4rt/placeholder-nao-e-instrucao-uma-licao-de-ux-no-meu-mvp-2203",
+      "match": {
+        "theme": null,
+        "score": 0,
+        "hits": [],
+        "runnerUp": null,
+        "forced": false
+      },
+      "flags": [
+        "fallback-frame"
+      ]
+    },
+    {
+      "id": "538bce62c244",
+      "theme": "Design systems and judgment",
+      "provocation": "Which decision should a design system explain before it enforces a rule?",
+      "tag": "AI",
+      "source": "devto-design",
+      "sourceTitle": "Our coding agents outran our designer. So we made the code update Figma.",
+      "sourceUrl": "https://dev.to/orkestralai/our-coding-agents-outran-our-designer-so-we-made-the-code-update-figma-9np",
+      "match": {
+        "theme": "Design systems and judgment",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "figma",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Designing with uncertain systems",
+          "score": 2
+        },
+        "forced": false
+      },
+      "flags": [
+        "ambiguous"
+      ]
+    },
+    {
+      "id": "aee2c1ab5743",
+      "theme": "Access as a product choice",
+      "provocation": "When does an accessibility compromise become a product decision rather than a technical constraint?",
+      "tag": "AI",
+      "source": "smashing",
+      "sourceTitle": "The Accessibility Debt Of Vibe Coding",
+      "sourceUrl": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+      "match": {
+        "theme": "Access as a product choice",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "accessibility",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Automation and control",
+          "score": 2
+        },
+        "forced": false
+      },
+      "flags": [
+        "ambiguous"
+      ]
+    },
+    {
       "id": "03377e4d5d42",
       "theme": "How the work gets made",
       "provocation": "Which status in your workflow records a claim rather than a checked fact?",
@@ -270,79 +370,6 @@
       },
       "flags": [
         "thin-match"
-      ]
-    },
-    {
-      "id": "e7d05f3a9a72",
-      "theme": "Prototypes as decisions",
-      "provocation": "What becomes easier to misunderstand when a prototype feels complete?",
-      "tag": "AI",
-      "source": "hn-designsystem",
-      "sourceTitle": "Show HN: Sapphire, static language with arena-scoped prototypes (Python/Lua)",
-      "sourceUrl": "https://sapphire-lang.org/playground/",
-      "match": {
-        "theme": "Prototypes as decisions",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "prototype",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Designing with uncertain systems",
-          "score": 2
-        },
-        "forced": false
-      },
-      "flags": [
-        "ambiguous"
-      ]
-    },
-    {
-      "id": "4f5083c222db",
-      "theme": "How the work gets made",
-      "provocation": "What should a product make easier to question when something goes wrong?",
-      "tag": "Process",
-      "source": "devto-ux",
-      "sourceTitle": "Placeholder não é instrução: uma lição de UX no meu MVP",
-      "sourceUrl": "https://dev.to/he4rt/placeholder-nao-e-instrucao-uma-licao-de-ux-no-meu-mvp-2203",
-      "match": {
-        "theme": null,
-        "score": 0,
-        "hits": [],
-        "runnerUp": null,
-        "forced": false
-      },
-      "flags": [
-        "fallback-frame"
-      ]
-    },
-    {
-      "id": "aee2c1ab5743",
-      "theme": "Access as a product choice",
-      "provocation": "When does an accessibility compromise become a product decision rather than a technical constraint?",
-      "tag": "AI",
-      "source": "smashing",
-      "sourceTitle": "The Accessibility Debt Of Vibe Coding",
-      "sourceUrl": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
-      "match": {
-        "theme": "Access as a product choice",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "accessibility",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Automation and control",
-          "score": 2
-        },
-        "forced": false
-      },
-      "flags": [
-        "ambiguous"
       ]
     },
     {
@@ -500,70 +527,29 @@
       "flags": []
     },
     {
-      "id": "e73a1d5be523",
-      "theme": "Interfaces and attention",
-      "provocation": "When does making an interaction easier also make its consequences harder to see?",
-      "tag": "AI",
-      "source": "arxiv-hci",
-      "sourceTitle": "The Intimacy Recognition Gap: Tracing Policy, User Control, and Accountability in Romantic AI Companion Apps",
-      "sourceUrl": "https://arxiv.org/abs/2612.36989v1",
-      "match": {
-        "theme": "Interfaces and attention",
-        "score": 5,
-        "hits": [
-          {
-            "keyword": "interface",
-            "where": "description"
-          },
-          {
-            "keyword": "interaction",
-            "where": "description"
-          },
-          {
-            "keyword": "app",
-            "where": "headline"
-          },
-          {
-            "keyword": "ui",
-            "where": "description"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Designing with uncertain systems",
-          "score": 2
-        },
-        "forced": false
-      },
-      "flags": []
-    },
-    {
-      "id": "ec73574d1fdb",
-      "theme": "Automation and control",
-      "provocation": "Which part of the work should automation make more visible rather than remove?",
+      "id": "0c014777a2aa",
+      "theme": "Designing with uncertain systems",
+      "provocation": "Where does the work go when AI makes the visible task faster?",
       "tag": "Research",
       "source": "arxiv-hci",
-      "sourceTitle": "Designing Accessible Oversight of Household Robots with Blind and Low-Vision People",
-      "sourceUrl": "https://arxiv.org/abs/2612.36538v1",
+      "sourceTitle": "This Decision Could Have Gone Either Way: Communicating Decision Stability in AI-Assisted Decision-Making",
+      "sourceUrl": "https://arxiv.org/abs/2612.37433v1",
       "match": {
-        "theme": "Automation and control",
-        "score": 4,
+        "theme": "Designing with uncertain systems",
+        "score": 3,
         "hits": [
           {
-            "keyword": "autonomous",
-            "where": "description"
-          },
-          {
-            "keyword": "robot",
+            "keyword": "ai",
             "where": "headline"
           },
           {
-            "keyword": "tool",
+            "keyword": "model",
             "where": "description"
           }
         ],
         "runnerUp": {
-          "theme": "Access as a product choice",
-          "score": 3
+          "theme": "Research that changes work",
+          "score": 2
         },
         "forced": false
       },
@@ -614,28 +600,6 @@
       "flags": []
     },
     {
-      "id": "c2b89fb69411",
-      "theme": "Designing with uncertain systems",
-      "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
-      "tag": "AI",
-      "source": "devto-ux",
-      "sourceTitle": "Agent UX: designing for delegation, notes from Deva and 10Planet",
-      "sourceUrl": "https://dev.to/andyur/agent-ux-designing-for-delegation-notes-from-deva-and-10planet-4f3p",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "agent",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": null,
-        "forced": false
-      },
-      "flags": []
-    },
-    {
       "id": "ff923311af71",
       "theme": "Design systems and judgment",
       "provocation": "What judgment should a design system preserve rather than automate?",
@@ -649,32 +613,6 @@
         "hits": [
           {
             "keyword": "design system",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": null,
-        "forced": false
-      },
-      "flags": []
-    },
-    {
-      "id": "0b8221df39f8",
-      "theme": "Interfaces and attention",
-      "provocation": "When does making an interaction easier also make its consequences harder to see?",
-      "tag": "Process",
-      "source": "devto-ux",
-      "sourceTitle": "UI Is Just Another API: How Backend Instincts Shaped My UX Decisions",
-      "sourceUrl": "https://dev.to/wamzii/ui-is-just-another-api-how-backend-instincts-shaped-my-ux-decisions-1b7n",
-      "match": {
-        "theme": "Interfaces and attention",
-        "score": 3,
-        "hits": [
-          {
-            "keyword": "website",
-            "where": "description"
-          },
-          {
-            "keyword": "ui",
             "where": "headline"
           }
         ],
@@ -708,6 +646,32 @@
           "theme": "Automation and control",
           "score": 2
         },
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "0b8221df39f8",
+      "theme": "Interfaces and attention",
+      "provocation": "When does making an interaction easier also make its consequences harder to see?",
+      "tag": "Process",
+      "source": "devto-ux",
+      "sourceTitle": "UI Is Just Another API: How Backend Instincts Shaped My UX Decisions",
+      "sourceUrl": "https://dev.to/wamzii/ui-is-just-another-api-how-backend-instincts-shaped-my-ux-decisions-1b7n",
+      "match": {
+        "theme": "Interfaces and attention",
+        "score": 3,
+        "hits": [
+          {
+            "keyword": "website",
+            "where": "description"
+          },
+          {
+            "keyword": "ui",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": null,
         "forced": false
       },
       "flags": []
@@ -757,6 +721,43 @@
       "flags": []
     },
     {
+      "id": "e73a1d5be523",
+      "theme": "Interfaces and attention",
+      "provocation": "When does making an interaction easier also make its consequences harder to see?",
+      "tag": "AI",
+      "source": "arxiv-hci",
+      "sourceTitle": "The Intimacy Recognition Gap: Tracing Policy, User Control, and Accountability in Romantic AI Companion Apps",
+      "sourceUrl": "https://arxiv.org/abs/2612.36989v1",
+      "match": {
+        "theme": "Interfaces and attention",
+        "score": 5,
+        "hits": [
+          {
+            "keyword": "interface",
+            "where": "description"
+          },
+          {
+            "keyword": "interaction",
+            "where": "description"
+          },
+          {
+            "keyword": "app",
+            "where": "headline"
+          },
+          {
+            "keyword": "ui",
+            "where": "description"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Designing with uncertain systems",
+          "score": 2
+        },
+        "forced": false
+      },
+      "flags": []
+    },
+    {
       "id": "78d1e84e467a",
       "theme": "Designing with uncertain systems",
       "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
@@ -782,29 +783,33 @@
       "flags": []
     },
     {
-      "id": "f4e627d5129d",
-      "theme": "Designing with uncertain systems",
-      "provocation": "What should happen when an agent's next step is reasonable but unwanted?",
-      "tag": "AI",
-      "source": "devto-ux",
-      "sourceTitle": "What a senior designer finds in an AI-built app that looks finished",
-      "sourceUrl": "https://dev.to/andyur/what-a-senior-designer-finds-in-an-ai-built-app-that-looks-finished-4473",
+      "id": "ec73574d1fdb",
+      "theme": "Automation and control",
+      "provocation": "Which part of the work should automation make more visible rather than remove?",
+      "tag": "Research",
+      "source": "arxiv-hci",
+      "sourceTitle": "Designing Accessible Oversight of Household Robots with Blind and Low-Vision People",
+      "sourceUrl": "https://arxiv.org/abs/2612.36538v1",
       "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 3,
+        "theme": "Automation and control",
+        "score": 4,
         "hits": [
           {
-            "keyword": "ai",
+            "keyword": "autonomous",
+            "where": "description"
+          },
+          {
+            "keyword": "robot",
             "where": "headline"
           },
           {
-            "keyword": "agent",
+            "keyword": "tool",
             "where": "description"
           }
         ],
         "runnerUp": {
-          "theme": "Leadership through uncertainty",
-          "score": 2
+          "theme": "Access as a product choice",
+          "score": 3
         },
         "forced": false
       },
@@ -945,6 +950,35 @@
           }
         ],
         "runnerUp": null,
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "f4e627d5129d",
+      "theme": "Designing with uncertain systems",
+      "provocation": "What should happen when an agent's next step is reasonable but unwanted?",
+      "tag": "AI",
+      "source": "devto-ux",
+      "sourceTitle": "What a senior designer finds in an AI-built app that looks finished",
+      "sourceUrl": "https://dev.to/andyur/what-a-senior-designer-finds-in-an-ai-built-app-that-looks-finished-4473",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 3,
+        "hits": [
+          {
+            "keyword": "ai",
+            "where": "headline"
+          },
+          {
+            "keyword": "agent",
+            "where": "description"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Leadership through uncertainty",
+          "score": 2
+        },
         "forced": false
       },
       "flags": []
