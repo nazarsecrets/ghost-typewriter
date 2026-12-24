@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-24T05:41:13.596Z",
+  "generatedAt": "2026-12-24T15:34:32.843Z",
   "summary": {
-    "topics": 38,
+    "topics": 36,
     "flagged": 17,
     "byFlag": {
-      "fallback-frame": 5,
-      "thin-match": 7,
+      "fallback-frame": 4,
+      "thin-match": 8,
       "ambiguous": 10
     },
     "weakKeywords": [
       {
         "keyword": "career",
         "theme": "Leadership through uncertainty",
-        "flagged": 2
+        "flagged": 3
       },
       {
         "keyword": "team",
         "theme": "Leadership through uncertainty",
-        "flagged": 2
+        "flagged": 3
       },
       {
         "keyword": "organization",
@@ -65,13 +65,13 @@
         "flagged": 1
       },
       {
-        "keyword": "discovery",
-        "theme": "Research that changes work",
+        "keyword": "agent",
+        "theme": "Designing with uncertain systems",
         "flagged": 1
       },
       {
-        "keyword": "agent",
-        "theme": "Designing with uncertain systems",
+        "keyword": "discovery",
+        "theme": "Research that changes work",
         "flagged": 1
       },
       {
@@ -120,11 +120,6 @@
         "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
         "theme": "Designing with uncertain systems",
         "topics": 3
-      },
-      {
-        "provocation": "Where does the work go when AI makes the visible task faster?",
-        "theme": "Designing with uncertain systems",
-        "topics": 3
       }
     ],
     "verdicts": {
@@ -139,6 +134,37 @@
     }
   },
   "entries": [
+    {
+      "id": "97d9d6be7c83",
+      "theme": "Leadership through uncertainty",
+      "provocation": "Which part of senior design work is important precisely because it is hard to point to?",
+      "tag": "Leadership",
+      "source": "uxcollective",
+      "sourceTitle": "Good enough for whom?",
+      "sourceUrl": "https://uxdesign.cc/good-enough-for-whom-bdfeab70dd3a?source=rss----138adf9c44c---4",
+      "match": {
+        "theme": "Leadership through uncertainty",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "career",
+            "where": "description"
+          },
+          {
+            "keyword": "team",
+            "where": "description"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Research that changes work",
+          "score": 1
+        },
+        "forced": false
+      },
+      "flags": [
+        "thin-match"
+      ]
+    },
     {
       "id": "5e7ff79ac7b6",
       "theme": "Leadership through uncertainty",
@@ -291,6 +317,33 @@
       ]
     },
     {
+      "id": "5e03a3959b71",
+      "theme": "Designing with uncertain systems",
+      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
+      "tag": "AI",
+      "source": "devto-ux",
+      "sourceTitle": "I'm a UX designer who vibe codes MVPs. Here's what the agent keeps getting wrong in the UI",
+      "sourceUrl": "https://dev.to/sarauix/im-a-ux-designer-who-vibe-codes-mvps-heres-what-the-agent-keeps-getting-wrong-in-the-ui-2a4c",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "agent",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Interfaces and attention",
+          "score": 2
+        },
+        "forced": false
+      },
+      "flags": [
+        "ambiguous"
+      ]
+    },
+    {
       "id": "d9ef020bb703",
       "theme": "Research that changes work",
       "provocation": "When does research create understanding, and when does it merely create evidence?",
@@ -344,52 +397,6 @@
       "flags": [
         "thin-match",
         "ambiguous"
-      ]
-    },
-    {
-      "id": "5e03a3959b71",
-      "theme": "Designing with uncertain systems",
-      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
-      "tag": "AI",
-      "source": "devto-ux",
-      "sourceTitle": "I'm a UX designer who vibe codes MVPs. Here's what the agent keeps getting wrong in the UI",
-      "sourceUrl": "https://dev.to/sarauix/im-a-ux-designer-who-vibe-codes-mvps-heres-what-the-agent-keeps-getting-wrong-in-the-ui-2a4c",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "agent",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Interfaces and attention",
-          "score": 2
-        },
-        "forced": false
-      },
-      "flags": [
-        "ambiguous"
-      ]
-    },
-    {
-      "id": "09241b8c65ed",
-      "theme": "Evidence and conviction",
-      "provocation": "What would have to be learned before your opinion on this should change?",
-      "tag": "Research",
-      "source": "arxiv-hci",
-      "sourceTitle": "asEars: Designing and Evaluating the User Experience of Wearable Assistive Devices for Single-Sided Deafness",
-      "sourceUrl": "https://arxiv.org/abs/2612.38281v1",
-      "match": {
-        "theme": null,
-        "score": 0,
-        "hits": [],
-        "runnerUp": null,
-        "forced": false
-      },
-      "flags": [
-        "fallback-frame"
       ]
     },
     {
@@ -463,6 +470,25 @@
       },
       "flags": [
         "ambiguous"
+      ]
+    },
+    {
+      "id": "09241b8c65ed",
+      "theme": "Evidence and conviction",
+      "provocation": "What would have to be learned before your opinion on this should change?",
+      "tag": "Research",
+      "source": "arxiv-hci",
+      "sourceTitle": "asEars: Designing and Evaluating the User Experience of Wearable Assistive Devices for Single-Sided Deafness",
+      "sourceUrl": "https://arxiv.org/abs/2612.38281v1",
+      "match": {
+        "theme": null,
+        "score": 0,
+        "hits": [],
+        "runnerUp": null,
+        "forced": false
+      },
+      "flags": [
+        "fallback-frame"
       ]
     },
     {
@@ -559,25 +585,6 @@
       ]
     },
     {
-      "id": "8e899b760dd7",
-      "theme": "How the work gets made",
-      "provocation": "What should a product make easier to question when something goes wrong?",
-      "tag": "Process",
-      "source": "uxcollective",
-      "sourceTitle": "The rules we cite but never read",
-      "sourceUrl": "https://uxdesign.cc/the-rules-we-cite-but-never-read-7e779d9e3801?source=rss----138adf9c44c---4",
-      "match": {
-        "theme": null,
-        "score": 0,
-        "hits": [],
-        "runnerUp": null,
-        "forced": false
-      },
-      "flags": [
-        "fallback-frame"
-      ]
-    },
-    {
       "id": "646ae5ddc978",
       "theme": "Design systems and judgment",
       "provocation": "When does adopting a shared component make a product harder to understand?",
@@ -634,86 +641,6 @@
       "flags": []
     },
     {
-      "id": "c2b89fb69411",
-      "theme": "Designing with uncertain systems",
-      "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
-      "tag": "AI",
-      "source": "devto-design",
-      "sourceTitle": "Agent UX: designing for delegation, notes from Deva and 10Planet",
-      "sourceUrl": "https://dev.to/andyur/agent-ux-designing-for-delegation-notes-from-deva-and-10planet-4f3p",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "agent",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": null,
-        "forced": false
-      },
-      "flags": []
-    },
-    {
-      "id": "9b5750227935",
-      "theme": "Access as a product choice",
-      "provocation": "When does an accessibility compromise become a product decision rather than a technical constraint?",
-      "tag": "AI",
-      "source": "arxiv-hci",
-      "sourceTitle": "Towards ADA Title II Compliance: Pareto-Efficient PDF Accessibility for Blind and Low-Vision Users",
-      "sourceUrl": "https://arxiv.org/abs/2612.38002v1",
-      "match": {
-        "theme": "Access as a product choice",
-        "score": 3,
-        "hits": [
-          {
-            "keyword": "accessibility",
-            "where": "headline"
-          },
-          {
-            "keyword": "wcag",
-            "where": "description"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Designing with uncertain systems",
-          "score": 1
-        },
-        "forced": false
-      },
-      "flags": []
-    },
-    {
-      "id": "efaa672777c9",
-      "theme": "Designing with uncertain systems",
-      "provocation": "Where does the work go when AI makes the visible task faster?",
-      "tag": "AI",
-      "source": "arxiv-hci",
-      "sourceTitle": "Making Co-Creativity Observable: Mapping Claims to Evidence in Evaluations of Generative AI Creativity Support Tools at CHI",
-      "sourceUrl": "https://arxiv.org/abs/2612.38000v1",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 4,
-        "hits": [
-          {
-            "keyword": "ai",
-            "where": "headline"
-          },
-          {
-            "keyword": "generative",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Automation and control",
-          "score": 2
-        },
-        "forced": false
-      },
-      "flags": []
-    },
-    {
       "id": "94a3a7990442",
       "theme": "Research that changes work",
       "provocation": "When does research create understanding, and when does it merely create evidence?",
@@ -749,6 +676,28 @@
         "hits": [
           {
             "keyword": "design system",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": null,
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "c2b89fb69411",
+      "theme": "Designing with uncertain systems",
+      "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
+      "tag": "AI",
+      "source": "devto-design",
+      "sourceTitle": "Agent UX: designing for delegation, notes from Deva and 10Planet",
+      "sourceUrl": "https://dev.to/andyur/agent-ux-designing-for-delegation-notes-from-deva-and-10planet-4f3p",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "agent",
             "where": "headline"
           }
         ],
@@ -835,6 +784,64 @@
       "flags": []
     },
     {
+      "id": "9b5750227935",
+      "theme": "Access as a product choice",
+      "provocation": "When does an accessibility compromise become a product decision rather than a technical constraint?",
+      "tag": "AI",
+      "source": "arxiv-hci",
+      "sourceTitle": "Towards ADA Title II Compliance: Pareto-Efficient PDF Accessibility for Blind and Low-Vision Users",
+      "sourceUrl": "https://arxiv.org/abs/2612.38002v1",
+      "match": {
+        "theme": "Access as a product choice",
+        "score": 3,
+        "hits": [
+          {
+            "keyword": "accessibility",
+            "where": "headline"
+          },
+          {
+            "keyword": "wcag",
+            "where": "description"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Designing with uncertain systems",
+          "score": 1
+        },
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "efaa672777c9",
+      "theme": "Designing with uncertain systems",
+      "provocation": "Where does the work go when AI makes the visible task faster?",
+      "tag": "AI",
+      "source": "arxiv-hci",
+      "sourceTitle": "Making Co-Creativity Observable: Mapping Claims to Evidence in Evaluations of Generative AI Creativity Support Tools at CHI",
+      "sourceUrl": "https://arxiv.org/abs/2612.38000v1",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 4,
+        "hits": [
+          {
+            "keyword": "ai",
+            "where": "headline"
+          },
+          {
+            "keyword": "generative",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Automation and control",
+          "score": 2
+        },
+        "forced": false
+      },
+      "flags": []
+    },
+    {
       "id": "4aff5f2ed1b5",
       "theme": "Design systems and judgment",
       "provocation": "Who gets to decide when the system should be broken?",
@@ -874,35 +881,6 @@
           }
         ],
         "runnerUp": null,
-        "forced": false
-      },
-      "flags": []
-    },
-    {
-      "id": "0c014777a2aa",
-      "theme": "Designing with uncertain systems",
-      "provocation": "Where does the work go when AI makes the visible task faster?",
-      "tag": "Research",
-      "source": "arxiv-hci",
-      "sourceTitle": "This Decision Could Have Gone Either Way: Communicating Decision Stability in AI-Assisted Decision-Making",
-      "sourceUrl": "https://arxiv.org/abs/2612.37433v1",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 3,
-        "hits": [
-          {
-            "keyword": "ai",
-            "where": "headline"
-          },
-          {
-            "keyword": "model",
-            "where": "description"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Research that changes work",
-          "score": 2
-        },
         "forced": false
       },
       "flags": []
@@ -1067,35 +1045,6 @@
           }
         ],
         "runnerUp": null,
-        "forced": false
-      },
-      "flags": []
-    },
-    {
-      "id": "f4e627d5129d",
-      "theme": "Designing with uncertain systems",
-      "provocation": "What should happen when an agent's next step is reasonable but unwanted?",
-      "tag": "AI",
-      "source": "devto-ux",
-      "sourceTitle": "What a senior designer finds in an AI-built app that looks finished",
-      "sourceUrl": "https://dev.to/andyur/what-a-senior-designer-finds-in-an-ai-built-app-that-looks-finished-4473",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 3,
-        "hits": [
-          {
-            "keyword": "ai",
-            "where": "headline"
-          },
-          {
-            "keyword": "agent",
-            "where": "description"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Leadership through uncertainty",
-          "score": 2
-        },
         "forced": false
       },
       "flags": []
