@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-24T15:34:32.843Z",
+  "generatedAt": "2026-12-24T21:11:57.698Z",
   "summary": {
     "topics": 36,
-    "flagged": 17,
+    "flagged": 16,
     "byFlag": {
       "fallback-frame": 4,
-      "thin-match": 8,
+      "thin-match": 7,
       "ambiguous": 10
     },
     "weakKeywords": [
@@ -91,11 +91,6 @@
       },
       {
         "keyword": "onboarding",
-        "theme": "Interfaces and attention",
-        "flagged": 1
-      },
-      {
-        "keyword": "ui",
         "theme": "Interfaces and attention",
         "flagged": 1
       },
@@ -561,30 +556,6 @@
       ]
     },
     {
-      "id": "abd3f556ade7",
-      "theme": "Interfaces and attention",
-      "provocation": "Which interface choice quietly determines how a person understands the whole product?",
-      "tag": "Process",
-      "source": "uxcollective",
-      "sourceTitle": "Speech is the next major frontier for UX and design",
-      "sourceUrl": "https://uxdesign.cc/speech-is-the-next-major-frontier-for-ux-and-design-4fd277226e94?source=rss----138adf9c44c---4",
-      "match": {
-        "theme": "Interfaces and attention",
-        "score": 1,
-        "hits": [
-          {
-            "keyword": "ui",
-            "where": "description"
-          }
-        ],
-        "runnerUp": null,
-        "forced": false
-      },
-      "flags": [
-        "thin-match"
-      ]
-    },
-    {
       "id": "646ae5ddc978",
       "theme": "Design systems and judgment",
       "provocation": "When does adopting a shared component make a product harder to understand?",
@@ -636,6 +607,28 @@
           "theme": "Access as a product choice",
           "score": 2
         },
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "72f00a4650fb",
+      "theme": "Automation and control",
+      "provocation": "Which part of the work should automation make more visible rather than remove?",
+      "tag": "Process",
+      "source": "uxcollective",
+      "sourceTitle": "What happens when our tools start thinking with us?",
+      "sourceUrl": "https://uxdesign.cc/what-happens-when-our-tools-start-thinking-with-us-f18eefa17e6c?source=rss----138adf9c44c---4",
+      "match": {
+        "theme": "Automation and control",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "tool",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": null,
         "forced": false
       },
       "flags": []

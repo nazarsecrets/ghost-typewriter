@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-24T15:34:32.843Z",
-  "windowStart": "2026-11-24T15:34:32.843Z",
-  "windowEnd": "2026-12-24T15:34:32.843Z",
+  "generatedAt": "2026-12-24T21:11:57.698Z",
+  "windowStart": "2026-11-24T21:11:57.698Z",
+  "windowEnd": "2026-12-24T21:11:57.698Z",
   "topics": [
     {
       "id": "97d9d6be7c83",
@@ -137,6 +137,28 @@
       ]
     },
     {
+      "id": "72f00a4650fb",
+      "title": "Automation and control",
+      "provocation": "Which part of the work should automation make more visible rather than remove?",
+      "whyNow": "1 source item from UX Collective; published within the day before this edition.",
+      "lens": "Technology",
+      "tag": "Process",
+      "origin": "source-backed",
+      "category": "Latest",
+      "publishedAt": "2026-12-24T16:51:28.000Z",
+      "since": "today",
+      "relevanceScore": 0.429,
+      "categoryReason": "Published 0 days ago",
+      "sources": [
+        {
+          "name": "uxcollective",
+          "title": "What happens when our tools start thinking with us?",
+          "url": "https://uxdesign.cc/what-happens-when-our-tools-start-thinking-with-us-f18eefa17e6c?source=rss----138adf9c44c---4",
+          "publishedAt": "2026-12-24T16:51:28.000Z"
+        }
+      ]
+    },
+    {
       "id": "5e03a3959b71",
       "title": "Designing with uncertain systems",
       "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
@@ -146,9 +168,9 @@
       "origin": "source-backed",
       "category": "Under the Radar",
       "publishedAt": "2026-12-14T08:56:19.000Z",
-      "since": "1 week ago",
+      "since": "2 weeks ago",
       "relevanceScore": 0.714,
-      "categoryReason": "High relevance (0.71) with limited coverage over 10 days",
+      "categoryReason": "High relevance (0.71) with limited coverage over 11 days",
       "sources": [
         {
           "name": "devto-ux",
@@ -234,9 +256,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-23T07:07:25.000Z",
-      "since": "yesterday",
+      "since": "2 days ago",
       "relevanceScore": 0.571,
-      "categoryReason": "Published 1 days ago",
+      "categoryReason": "Published 2 days ago",
       "sources": [
         {
           "name": "arxiv-hci",
@@ -272,7 +294,7 @@
       "id": "e7d05f3a9a72",
       "title": "Prototypes as decisions",
       "provocation": "What becomes easier to misunderstand when a prototype feels complete?",
-      "whyNow": "1 source item from Hacker News · design systems; published within the 6 days before this edition.",
+      "whyNow": "1 source item from Hacker News · design systems; published within the 7 days before this edition.",
       "lens": "Design",
       "tag": "AI",
       "origin": "source-backed",
@@ -316,7 +338,7 @@
       "id": "d1d4658c68a6",
       "title": "Designing with uncertain systems",
       "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
-      "whyNow": "1 source item from DEV · design; published within the 22 days before this edition.",
+      "whyNow": "1 source item from DEV · design; published within the 23 days before this edition.",
       "lens": "Technology",
       "tag": "AI",
       "origin": "source-backed",
@@ -344,9 +366,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-20T06:46:26.000Z",
-      "since": "4 days ago",
+      "since": "5 days ago",
       "relevanceScore": 0.429,
-      "categoryReason": "Published 4 days ago",
+      "categoryReason": "Published 5 days ago",
       "sources": [
         {
           "name": "devto-ux",
@@ -360,7 +382,7 @@
       "id": "4f5083c222db",
       "title": "How the work gets made",
       "provocation": "What should a product make easier to question when something goes wrong?",
-      "whyNow": "1 source item from DEV · ux; published within the 24 days before this edition.",
+      "whyNow": "1 source item from DEV · ux; published within the 25 days before this edition.",
       "lens": "Ways of Working",
       "tag": "Process",
       "origin": "source-backed",
@@ -386,11 +408,11 @@
       "lens": "Industry",
       "tag": "AI",
       "origin": "source-backed",
-      "category": "Latest",
+      "category": "Under the Radar",
       "publishedAt": "2026-12-17T08:00:00.000Z",
       "since": "1 week ago",
       "relevanceScore": 0.571,
-      "categoryReason": "Published 7 days ago",
+      "categoryReason": "High relevance (0.57) with limited coverage over 8 days",
       "sources": [
         {
           "name": "smashing",
@@ -410,9 +432,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-23T04:08:51.000Z",
-      "since": "yesterday",
+      "since": "2 days ago",
       "relevanceScore": 0.429,
-      "categoryReason": "Published 1 days ago",
+      "categoryReason": "Published 2 days ago",
       "sources": [
         {
           "name": "arxiv-hci",
@@ -536,7 +558,7 @@
       "id": "4aff5f2ed1b5",
       "title": "Design systems and judgment",
       "provocation": "Who gets to decide when the system should be broken?",
-      "whyNow": "1 source item from Nielsen Norman Group; published within the 20 days before this edition.",
+      "whyNow": "1 source item from Nielsen Norman Group; published within the 21 days before this edition.",
       "lens": "Design",
       "tag": "Systems",
       "origin": "source-backed",
@@ -558,7 +580,7 @@
       "id": "18f391ca99ad",
       "title": "Research that changes work",
       "provocation": "Which part of research work most often disappears between learning and deciding?",
-      "whyNow": "1 source item from Nielsen Norman Group; published within the 20 days before this edition.",
+      "whyNow": "1 source item from Nielsen Norman Group; published within the 21 days before this edition.",
       "lens": "Design",
       "tag": "Research",
       "origin": "source-backed",
@@ -608,37 +630,15 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-21T07:56:42.000Z",
-      "since": "3 days ago",
+      "since": "4 days ago",
       "relevanceScore": 0.429,
-      "categoryReason": "Published 3 days ago",
+      "categoryReason": "Published 4 days ago",
       "sources": [
         {
           "name": "uxcollective",
           "title": "How to engineer brand visual design",
           "url": "https://uxdesign.cc/how-to-engineer-brand-visual-design-28827d8fbff5?source=rss----138adf9c44c---4",
           "publishedAt": "2026-12-21T07:56:42.000Z"
-        }
-      ]
-    },
-    {
-      "id": "abd3f556ade7",
-      "title": "Interfaces and attention",
-      "provocation": "Which interface choice quietly determines how a person understands the whole product?",
-      "whyNow": "1 source item from UX Collective; published within the 4 days before this edition.",
-      "lens": "Design",
-      "tag": "Process",
-      "origin": "source-backed",
-      "category": "Latest",
-      "publishedAt": "2026-12-21T07:55:56.000Z",
-      "since": "3 days ago",
-      "relevanceScore": 0.429,
-      "categoryReason": "Published 3 days ago",
-      "sources": [
-        {
-          "name": "uxcollective",
-          "title": "Speech is the next major frontier for UX and design",
-          "url": "https://uxdesign.cc/speech-is-the-next-major-frontier-for-ux-and-design-4fd277226e94?source=rss----138adf9c44c---4",
-          "publishedAt": "2026-12-21T07:55:56.000Z"
         }
       ]
     },
@@ -712,7 +712,7 @@
       "id": "c77974eb74b9",
       "title": "Design systems and judgment",
       "provocation": "When does adopting a shared component make a product harder to understand?",
-      "whyNow": "1 source item from Hacker News · design systems; published within the 17 days before this edition.",
+      "whyNow": "1 source item from Hacker News · design systems; published within the 18 days before this edition.",
       "lens": "Design",
       "tag": "Systems",
       "origin": "source-backed",
@@ -756,7 +756,7 @@
       "id": "f6adbe2f4182",
       "title": "Designing with uncertain systems",
       "provocation": "Where does the work go when AI makes the visible task faster?",
-      "whyNow": "1 source item from Nielsen Norman Group; published within the 13 days before this edition.",
+      "whyNow": "1 source item from Nielsen Norman Group; published within the 14 days before this edition.",
       "lens": "Technology",
       "tag": "AI",
       "origin": "source-backed",
@@ -778,7 +778,7 @@
       "id": "72a4217d7866",
       "title": "Research that changes work",
       "provocation": "When does research create understanding, and when does it merely create evidence?",
-      "whyNow": "1 source item from Nielsen Norman Group; published within the 27 days before this edition.",
+      "whyNow": "1 source item from Nielsen Norman Group; published within the 28 days before this edition.",
       "lens": "Design",
       "tag": "Research",
       "origin": "source-backed",
@@ -802,73 +802,74 @@
       "source": "smashing",
       "ok": true,
       "items": 40,
-      "fetchedAt": "2026-12-24T15:34:32.843Z"
+      "fetchedAt": "2026-12-24T21:11:57.698Z"
     },
     {
       "source": "nngroup",
       "ok": true,
       "items": 20,
-      "fetchedAt": "2026-12-24T15:34:32.895Z"
+      "fetchedAt": "2026-12-24T21:11:57.738Z"
     },
     {
       "source": "uxcollective",
       "ok": true,
       "items": 10,
-      "fetchedAt": "2026-12-24T15:34:32.897Z"
+      "fetchedAt": "2026-12-24T21:11:57.739Z"
     },
     {
       "source": "alistapart",
       "ok": true,
       "items": 20,
-      "fetchedAt": "2026-12-24T15:34:32.898Z"
+      "fetchedAt": "2026-12-24T21:11:57.740Z"
     },
     {
       "source": "uxmatters",
-      "ok": true,
-      "items": 10,
-      "fetchedAt": "2026-12-24T15:34:32.899Z"
+      "ok": false,
+      "items": 0,
+      "fetchedAt": "2026-12-24T21:11:57.740Z",
+      "error": "This operation was aborted"
     },
     {
       "source": "devto-ux",
       "ok": true,
       "items": 30,
-      "fetchedAt": "2026-12-24T15:34:32.900Z"
+      "fetchedAt": "2026-12-24T21:11:57.741Z"
     },
     {
       "source": "devto-design",
       "ok": true,
       "items": 30,
-      "fetchedAt": "2026-12-24T15:34:32.901Z"
+      "fetchedAt": "2026-12-24T21:11:57.742Z"
     },
     {
       "source": "hn-ux",
       "ok": true,
       "items": 13,
-      "fetchedAt": "2026-12-24T15:34:32.902Z"
+      "fetchedAt": "2026-12-24T21:11:57.742Z"
     },
     {
       "source": "hn-designsystem",
       "ok": true,
       "items": 37,
-      "fetchedAt": "2026-12-24T15:34:32.903Z"
+      "fetchedAt": "2026-12-24T21:11:57.743Z"
     },
     {
       "source": "arxiv-hci",
       "ok": true,
       "items": 30,
-      "fetchedAt": "2026-12-24T15:34:32.904Z"
+      "fetchedAt": "2026-12-24T21:11:57.744Z"
     },
     {
       "source": "gh-radix",
       "ok": true,
       "items": 0,
-      "fetchedAt": "2026-12-24T15:34:32.905Z"
+      "fetchedAt": "2026-12-24T21:11:57.744Z"
     },
     {
       "source": "gh-storybook",
       "ok": true,
       "items": 5,
-      "fetchedAt": "2026-12-24T15:34:32.906Z"
+      "fetchedAt": "2026-12-24T21:11:57.745Z"
     }
   ]
 }
