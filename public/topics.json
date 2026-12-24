@@ -1,28 +1,50 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-23T21:10:28.548Z",
-  "windowStart": "2026-11-23T21:10:28.548Z",
-  "windowEnd": "2026-12-23T21:10:28.548Z",
+  "generatedAt": "2026-12-24T05:41:13.596Z",
+  "windowStart": "2026-11-24T05:41:13.596Z",
+  "windowEnd": "2026-12-24T05:41:13.596Z",
   "topics": [
     {
-      "id": "a30b2e66a0b0",
-      "title": "Designing with uncertain systems",
-      "provocation": "Which part of an AI-assisted result needs a way to be checked?",
-      "whyNow": "1 source item from arXiv · Human-Computer Interaction; published within the 2 days before this edition.",
-      "lens": "Technology",
-      "tag": "Research",
+      "id": "5e7ff79ac7b6",
+      "title": "Leadership through uncertainty",
+      "provocation": "Which part of senior design work is important precisely because it is hard to point to?",
+      "whyNow": "1 source item from UX Collective; published within the day before this edition.",
+      "lens": "Self",
+      "tag": "AI",
       "origin": "source-backed",
       "category": "Latest",
-      "publishedAt": "2026-12-22T11:28:01.000Z",
+      "publishedAt": "2026-12-23T21:29:15.000Z",
+      "since": "today",
+      "relevanceScore": 1,
+      "categoryReason": "Published 0 days ago",
+      "sources": [
+        {
+          "name": "uxcollective",
+          "title": "The year AI made us rethink what designers actually do",
+          "url": "https://uxdesign.cc/design-wrapped-2026-the-year-ai-made-us-rethink-what-designers-actually-do-90dae56edefe?source=rss----138adf9c44c---4",
+          "publishedAt": "2026-12-23T21:29:15.000Z"
+        }
+      ]
+    },
+    {
+      "id": "4c1d6f5d2d10",
+      "title": "Designing with uncertain systems",
+      "provocation": "What should happen when an agent's next step is reasonable but unwanted?",
+      "whyNow": "1 source item from arXiv · Human-Computer Interaction; published within the day before this edition.",
+      "lens": "Technology",
+      "tag": "AI",
+      "origin": "source-backed",
+      "category": "Latest",
+      "publishedAt": "2026-12-23T14:53:09.000Z",
       "since": "yesterday",
       "relevanceScore": 1,
       "categoryReason": "Published 1 days ago",
       "sources": [
         {
           "name": "arxiv-hci",
-          "title": "How Many Agents Does a Usability Study Need?",
-          "url": "https://arxiv.org/abs/2612.36825v1",
-          "publishedAt": "2026-12-22T11:28:01.000Z"
+          "title": "Guidelines for Using LLM-Based Personas in Automated Evaluation: Lessons from 27 Human-Centered Datasets",
+          "url": "https://arxiv.org/abs/2612.39256v1",
+          "publishedAt": "2026-12-23T14:53:09.000Z"
         }
       ]
     },
@@ -30,7 +52,7 @@
       "id": "e2740810fea7",
       "title": "Research that changes work",
       "provocation": "What makes an insight powerful enough to change a team's direction?",
-      "whyNow": "1 source item from UX Collective; published within the 2 days before this edition.",
+      "whyNow": "1 source item from UX Collective; published within the 3 days before this edition.",
       "lens": "Design",
       "tag": "Research",
       "origin": "source-backed",
@@ -52,7 +74,7 @@
       "id": "88ca4690d690",
       "title": "Designing with uncertain systems",
       "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
-      "whyNow": "1 source item from UX Collective; published within the 2 days before this edition.",
+      "whyNow": "1 source item from UX Collective; published within the 3 days before this edition.",
       "lens": "Technology",
       "tag": "AI",
       "origin": "source-backed",
@@ -80,9 +102,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-21T12:07:04.000Z",
-      "since": "2 days ago",
+      "since": "3 days ago",
       "relevanceScore": 1,
-      "categoryReason": "Published 2 days ago",
+      "categoryReason": "Published 3 days ago",
       "sources": [
         {
           "name": "uxcollective",
@@ -93,24 +115,68 @@
       ]
     },
     {
-      "id": "d4257250658f",
-      "title": "Access as a product choice",
-      "provocation": "When does an accessibility compromise become a product decision rather than a technical constraint?",
-      "whyNow": "1 source item from UX Collective; published within the 6 days before this edition.",
-      "lens": "Industry",
-      "tag": "Ethics",
+      "id": "d9ef020bb703",
+      "title": "Research that changes work",
+      "provocation": "When does research create understanding, and when does it merely create evidence?",
+      "whyNow": "1 source item from arXiv · Human-Computer Interaction; published within the day before this edition.",
+      "lens": "Design",
+      "tag": "Research",
       "origin": "source-backed",
       "category": "Latest",
-      "publishedAt": "2026-12-18T20:53:06.000Z",
-      "since": "5 days ago",
-      "relevanceScore": 0.857,
-      "categoryReason": "Published 5 days ago",
+      "publishedAt": "2026-12-23T10:26:01.000Z",
+      "since": "yesterday",
+      "relevanceScore": 0.571,
+      "categoryReason": "Published 1 days ago",
       "sources": [
         {
-          "name": "uxcollective",
-          "title": "DOJ’s ADA Title II web accessibility rule explained",
-          "url": "https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4",
-          "publishedAt": "2026-12-18T20:53:06.000Z"
+          "name": "arxiv-hci",
+          "title": "MemoryMate: Exploring Conversational Guidance to Foster Photo-Based Memory Recall and Reflection",
+          "url": "https://arxiv.org/abs/2612.38782v1",
+          "publishedAt": "2026-12-23T10:26:01.000Z"
+        }
+      ]
+    },
+    {
+      "id": "be48cb8a71fe",
+      "title": "Research that changes work",
+      "provocation": "What makes an insight powerful enough to change a team's direction?",
+      "whyNow": "1 source item from arXiv · Human-Computer Interaction; published within the day before this edition.",
+      "lens": "Design",
+      "tag": "Research",
+      "origin": "source-backed",
+      "category": "Latest",
+      "publishedAt": "2026-12-23T07:07:25.000Z",
+      "since": "yesterday",
+      "relevanceScore": 0.571,
+      "categoryReason": "Published 1 days ago",
+      "sources": [
+        {
+          "name": "arxiv-hci",
+          "title": "DRIFT: Supporting Progressive Integration of Social Media Discoveries into Evolving Travel Plans",
+          "url": "https://arxiv.org/abs/2612.38459v1",
+          "publishedAt": "2026-12-23T07:07:25.000Z"
+        }
+      ]
+    },
+    {
+      "id": "c2b89fb69411",
+      "title": "Designing with uncertain systems",
+      "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
+      "whyNow": "1 source item from DEV · design; published within the 11 days before this edition.",
+      "lens": "Technology",
+      "tag": "AI",
+      "origin": "source-backed",
+      "category": "Under the Radar",
+      "publishedAt": "2026-12-13T14:00:00.000Z",
+      "since": "2 weeks ago",
+      "relevanceScore": 0.714,
+      "categoryReason": "High relevance (0.71) with limited coverage over 11 days",
+      "sources": [
+        {
+          "name": "devto-design",
+          "title": "Agent UX: designing for delegation, notes from Deva and 10Planet",
+          "url": "https://dev.to/andyur/agent-ux-designing-for-delegation-notes-from-deva-and-10planet-4f3p",
+          "publishedAt": "2026-12-13T14:00:00.000Z"
         }
       ]
     },
@@ -137,10 +203,76 @@
       ]
     },
     {
+      "id": "09241b8c65ed",
+      "title": "Evidence and conviction",
+      "provocation": "What would have to be learned before your opinion on this should change?",
+      "whyNow": "1 source item from arXiv · Human-Computer Interaction; published within the 2 days before this edition.",
+      "lens": "Design",
+      "tag": "Research",
+      "origin": "source-backed",
+      "category": "Latest",
+      "publishedAt": "2026-12-23T04:08:51.000Z",
+      "since": "yesterday",
+      "relevanceScore": 0.429,
+      "categoryReason": "Published 1 days ago",
+      "sources": [
+        {
+          "name": "arxiv-hci",
+          "title": "asEars: Designing and Evaluating the User Experience of Wearable Assistive Devices for Single-Sided Deafness",
+          "url": "https://arxiv.org/abs/2612.38281v1",
+          "publishedAt": "2026-12-23T04:08:51.000Z"
+        }
+      ]
+    },
+    {
+      "id": "9b5750227935",
+      "title": "Access as a product choice",
+      "provocation": "When does an accessibility compromise become a product decision rather than a technical constraint?",
+      "whyNow": "1 source item from arXiv · Human-Computer Interaction; published within the 2 days before this edition.",
+      "lens": "Industry",
+      "tag": "AI",
+      "origin": "source-backed",
+      "category": "Latest",
+      "publishedAt": "2026-12-22T22:30:28.000Z",
+      "since": "yesterday",
+      "relevanceScore": 0.429,
+      "categoryReason": "Published 1 days ago",
+      "sources": [
+        {
+          "name": "arxiv-hci",
+          "title": "Towards ADA Title II Compliance: Pareto-Efficient PDF Accessibility for Blind and Low-Vision Users",
+          "url": "https://arxiv.org/abs/2612.38002v1",
+          "publishedAt": "2026-12-22T22:30:28.000Z"
+        }
+      ]
+    },
+    {
+      "id": "efaa672777c9",
+      "title": "Designing with uncertain systems",
+      "provocation": "Where does the work go when AI makes the visible task faster?",
+      "whyNow": "1 source item from arXiv · Human-Computer Interaction; published within the 2 days before this edition.",
+      "lens": "Technology",
+      "tag": "AI",
+      "origin": "source-backed",
+      "category": "Latest",
+      "publishedAt": "2026-12-22T22:23:13.000Z",
+      "since": "yesterday",
+      "relevanceScore": 0.429,
+      "categoryReason": "Published 1 days ago",
+      "sources": [
+        {
+          "name": "arxiv-hci",
+          "title": "Making Co-Creativity Observable: Mapping Claims to Evidence in Evaluations of Generative AI Creativity Support Tools at CHI",
+          "url": "https://arxiv.org/abs/2612.38000v1",
+          "publishedAt": "2026-12-22T22:23:13.000Z"
+        }
+      ]
+    },
+    {
       "id": "94a3a7990442",
       "title": "Research that changes work",
       "provocation": "When does research create understanding, and when does it merely create evidence?",
-      "whyNow": "1 source item from Hacker News · UX; published within the 10 days before this edition.",
+      "whyNow": "1 source item from Hacker News · UX; published within the 11 days before this edition.",
       "lens": "Design",
       "tag": "Research",
       "origin": "source-backed",
@@ -170,7 +302,7 @@
       "publishedAt": "2026-12-09T14:48:20.000Z",
       "since": "2 weeks ago",
       "relevanceScore": 0.857,
-      "categoryReason": "High relevance (0.86) with limited coverage over 14 days",
+      "categoryReason": "High relevance (0.86) with limited coverage over 15 days",
       "sources": [
         {
           "name": "hn-designsystem",
@@ -190,9 +322,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-18T16:41:10.000Z",
-      "since": "5 days ago",
+      "since": "6 days ago",
       "relevanceScore": 0.429,
-      "categoryReason": "Published 5 days ago",
+      "categoryReason": "Published 6 days ago",
       "sources": [
         {
           "name": "hn-designsystem",
@@ -214,7 +346,7 @@
       "publishedAt": "2026-12-09T11:00:00.000Z",
       "since": "2 weeks ago",
       "relevanceScore": 0.857,
-      "categoryReason": "High relevance (0.86) with limited coverage over 14 days",
+      "categoryReason": "High relevance (0.86) with limited coverage over 15 days",
       "sources": [
         {
           "name": "smashing",
@@ -236,7 +368,7 @@
       "publishedAt": "2026-12-02T16:41:39.000Z",
       "since": "3 weeks ago",
       "relevanceScore": 0.857,
-      "categoryReason": "High relevance (0.86) with limited coverage over 21 days",
+      "categoryReason": "High relevance (0.86) with limited coverage over 22 days",
       "sources": [
         {
           "name": "devto-design",
@@ -316,7 +448,7 @@
       "id": "03377e4d5d42",
       "title": "How the work gets made",
       "provocation": "Which status in your workflow records a claim rather than a checked fact?",
-      "whyNow": "1 source item from UX Collective; published within the day before this edition.",
+      "whyNow": "1 source item from UX Collective; published within the 2 days before this edition.",
       "lens": "Ways of Working",
       "tag": "Process",
       "origin": "source-backed",
@@ -338,7 +470,7 @@
       "id": "7ee1cf5dfdeb",
       "title": "How the work gets made",
       "provocation": "Which status in your workflow records a claim rather than a checked fact?",
-      "whyNow": "1 source item from UX Collective; published within the day before this edition.",
+      "whyNow": "1 source item from UX Collective; published within the 2 days before this edition.",
       "lens": "Ways of Working",
       "tag": "Process",
       "origin": "source-backed",
@@ -360,7 +492,7 @@
       "id": "bf032ff03dff",
       "title": "Interfaces and attention",
       "provocation": "When does making an interaction easier also make its consequences harder to see?",
-      "whyNow": "1 source item from UX Collective; published within the day before this edition.",
+      "whyNow": "1 source item from UX Collective; published within the 2 days before this edition.",
       "lens": "Design",
       "tag": "Leadership",
       "origin": "source-backed",
@@ -432,37 +564,15 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-22T16:35:05.000Z",
-      "since": "yesterday",
+      "since": "2 days ago",
       "relevanceScore": 0.429,
-      "categoryReason": "Published 1 days ago",
+      "categoryReason": "Published 2 days ago",
       "sources": [
         {
           "name": "arxiv-hci",
           "title": "This Decision Could Have Gone Either Way: Communicating Decision Stability in AI-Assisted Decision-Making",
           "url": "https://arxiv.org/abs/2612.37433v1",
           "publishedAt": "2026-12-22T16:35:05.000Z"
-        }
-      ]
-    },
-    {
-      "id": "e73a1d5be523",
-      "title": "Interfaces and attention",
-      "provocation": "When does making an interaction easier also make its consequences harder to see?",
-      "whyNow": "1 source item from arXiv · Human-Computer Interaction; published within the 2 days before this edition.",
-      "lens": "Design",
-      "tag": "AI",
-      "origin": "source-backed",
-      "category": "Latest",
-      "publishedAt": "2026-12-22T13:06:01.000Z",
-      "since": "yesterday",
-      "relevanceScore": 0.429,
-      "categoryReason": "Published 1 days ago",
-      "sources": [
-        {
-          "name": "arxiv-hci",
-          "title": "The Intimacy Recognition Gap: Tracing Policy, User Control, and Accountability in Romantic AI Companion Apps",
-          "url": "https://arxiv.org/abs/2612.36989v1",
-          "publishedAt": "2026-12-22T13:06:01.000Z"
         }
       ]
     },
@@ -476,37 +586,15 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-22T13:00:00.000Z",
-      "since": "yesterday",
+      "since": "2 days ago",
       "relevanceScore": 0.429,
-      "categoryReason": "Published 1 days ago",
+      "categoryReason": "Published 2 days ago",
       "sources": [
         {
           "name": "smashing",
           "title": "Designing AI Recommendations Users Can Own",
           "url": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
           "publishedAt": "2026-12-22T13:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "ec73574d1fdb",
-      "title": "Automation and control",
-      "provocation": "Which part of the work should automation make more visible rather than remove?",
-      "whyNow": "1 source item from arXiv · Human-Computer Interaction; published within the 2 days before this edition.",
-      "lens": "Technology",
-      "tag": "Research",
-      "origin": "source-backed",
-      "category": "Latest",
-      "publishedAt": "2026-12-22T08:28:02.000Z",
-      "since": "2 days ago",
-      "relevanceScore": 0.429,
-      "categoryReason": "Published 2 days ago",
-      "sources": [
-        {
-          "name": "arxiv-hci",
-          "title": "Designing Accessible Oversight of Household Robots with Blind and Low-Vision People",
-          "url": "https://arxiv.org/abs/2612.36538v1",
-          "publishedAt": "2026-12-22T08:28:02.000Z"
         }
       ]
     },
@@ -564,9 +652,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-20T10:44:24.000Z",
-      "since": "3 days ago",
+      "since": "4 days ago",
       "relevanceScore": 0.429,
-      "categoryReason": "Published 3 days ago",
+      "categoryReason": "Published 4 days ago",
       "sources": [
         {
           "name": "uxcollective",
@@ -580,7 +668,7 @@
       "id": "646ae5ddc978",
       "title": "Design systems and judgment",
       "provocation": "When does adopting a shared component make a product harder to understand?",
-      "whyNow": "1 source item from Hacker News · design systems; published within the 13 days before this edition.",
+      "whyNow": "1 source item from Hacker News · design systems; published within the 14 days before this edition.",
       "lens": "Design",
       "tag": "Systems",
       "origin": "source-backed",
@@ -610,7 +698,7 @@
       "publishedAt": "2026-12-08T10:00:00.000Z",
       "since": "2 weeks ago",
       "relevanceScore": 0.571,
-      "categoryReason": "High relevance (0.57) with limited coverage over 15 days",
+      "categoryReason": "High relevance (0.57) with limited coverage over 16 days",
       "sources": [
         {
           "name": "smashing",
@@ -624,7 +712,7 @@
       "id": "c368e95a8945",
       "title": "Designing with uncertain systems",
       "provocation": "Which part of an AI-assisted result needs a way to be checked?",
-      "whyNow": "1 source item from DEV · ux; published within the 10 days before this edition.",
+      "whyNow": "1 source item from DEV · ux; published within the 11 days before this edition.",
       "lens": "Technology",
       "tag": "AI",
       "origin": "source-backed",
@@ -665,28 +753,6 @@
       ]
     },
     {
-      "id": "538bce62c244",
-      "title": "Design systems and judgment",
-      "provocation": "Which decision should a design system explain before it enforces a rule?",
-      "whyNow": "1 source item from DEV · design; published within the 26 days before this edition.",
-      "lens": "Design",
-      "tag": "AI",
-      "origin": "source-backed",
-      "category": "Under the Radar",
-      "publishedAt": "2026-11-28T16:43:30.000Z",
-      "since": "4 weeks ago",
-      "relevanceScore": 0.571,
-      "categoryReason": "High relevance (0.57) with limited coverage over 25 days",
-      "sources": [
-        {
-          "name": "devto-design",
-          "title": "Our coding agents outran our designer. So we made the code update Figma.",
-          "url": "https://dev.to/orkestralai/our-coding-agents-outran-our-designer-so-we-made-the-code-update-figma-9np",
-          "publishedAt": "2026-11-28T16:43:30.000Z"
-        }
-      ]
-    },
-    {
       "id": "d922de9fa804",
       "title": "Design systems and judgment",
       "provocation": "When does adopting a shared component make a product harder to understand?",
@@ -696,9 +762,9 @@
       "origin": "source-backed",
       "category": "Under the Radar",
       "publishedAt": "2026-12-06T12:12:28.000Z",
-      "since": "2 weeks ago",
+      "since": "3 weeks ago",
       "relevanceScore": 0.429,
-      "categoryReason": "High relevance (0.43) with limited coverage over 17 days",
+      "categoryReason": "High relevance (0.43) with limited coverage over 18 days",
       "sources": [
         {
           "name": "hn-ux",
@@ -742,7 +808,7 @@
       "publishedAt": "2026-12-09T14:28:10.000Z",
       "since": "2 weeks ago",
       "relevanceScore": 0.429,
-      "categoryReason": "High relevance (0.43) with limited coverage over 14 days",
+      "categoryReason": "High relevance (0.43) with limited coverage over 15 days",
       "sources": [
         {
           "name": "devto-ux",
@@ -764,7 +830,7 @@
       "publishedAt": "2026-11-27T17:00:00.000Z",
       "since": "4 weeks ago",
       "relevanceScore": 0.429,
-      "categoryReason": "High relevance (0.43) with limited coverage over 26 days",
+      "categoryReason": "High relevance (0.43) with limited coverage over 27 days",
       "sources": [
         {
           "name": "nngroup",
@@ -780,73 +846,73 @@
       "source": "smashing",
       "ok": true,
       "items": 40,
-      "fetchedAt": "2026-12-23T21:10:28.549Z"
+      "fetchedAt": "2026-12-24T05:41:13.597Z"
     },
     {
       "source": "nngroup",
       "ok": true,
       "items": 20,
-      "fetchedAt": "2026-12-23T21:10:28.593Z"
+      "fetchedAt": "2026-12-24T05:41:13.648Z"
     },
     {
       "source": "uxcollective",
       "ok": true,
       "items": 10,
-      "fetchedAt": "2026-12-23T21:10:28.594Z"
+      "fetchedAt": "2026-12-24T05:41:13.650Z"
     },
     {
       "source": "alistapart",
       "ok": true,
       "items": 20,
-      "fetchedAt": "2026-12-23T21:10:28.595Z"
+      "fetchedAt": "2026-12-24T05:41:13.651Z"
     },
     {
       "source": "uxmatters",
       "ok": true,
       "items": 10,
-      "fetchedAt": "2026-12-23T21:10:28.596Z"
+      "fetchedAt": "2026-12-24T05:41:13.652Z"
     },
     {
       "source": "devto-ux",
       "ok": true,
       "items": 30,
-      "fetchedAt": "2026-12-23T21:10:28.597Z"
+      "fetchedAt": "2026-12-24T05:41:13.653Z"
     },
     {
       "source": "devto-design",
       "ok": true,
       "items": 30,
-      "fetchedAt": "2026-12-23T21:10:28.598Z"
+      "fetchedAt": "2026-12-24T05:41:13.654Z"
     },
     {
       "source": "hn-ux",
       "ok": true,
       "items": 13,
-      "fetchedAt": "2026-12-23T21:10:28.599Z"
+      "fetchedAt": "2026-12-24T05:41:13.655Z"
     },
     {
       "source": "hn-designsystem",
       "ok": true,
       "items": 37,
-      "fetchedAt": "2026-12-23T21:10:28.600Z"
+      "fetchedAt": "2026-12-24T05:41:13.656Z"
     },
     {
       "source": "arxiv-hci",
       "ok": true,
       "items": 30,
-      "fetchedAt": "2026-12-23T21:10:28.600Z"
+      "fetchedAt": "2026-12-24T05:41:13.657Z"
     },
     {
       "source": "gh-radix",
       "ok": true,
       "items": 0,
-      "fetchedAt": "2026-12-23T21:10:28.601Z"
+      "fetchedAt": "2026-12-24T05:41:13.658Z"
     },
     {
       "source": "gh-storybook",
       "ok": true,
       "items": 5,
-      "fetchedAt": "2026-12-23T21:10:28.602Z"
+      "fetchedAt": "2026-12-24T05:41:13.659Z"
     }
   ]
 }
