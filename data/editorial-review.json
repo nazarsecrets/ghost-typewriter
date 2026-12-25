@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-24T21:11:57.698Z",
+  "generatedAt": "2026-12-25T05:30:25.072Z",
   "summary": {
-    "topics": 36,
-    "flagged": 16,
+    "topics": 35,
+    "flagged": 14,
     "byFlag": {
-      "fallback-frame": 4,
-      "thin-match": 7,
-      "ambiguous": 10
+      "fallback-frame": 3,
+      "thin-match": 6,
+      "ambiguous": 8
     },
     "weakKeywords": [
       {
@@ -20,14 +20,39 @@
         "flagged": 3
       },
       {
+        "keyword": "app",
+        "theme": "Interfaces and attention",
+        "flagged": 2
+      },
+      {
         "keyword": "organization",
         "theme": "Leadership through uncertainty",
         "flagged": 2
       },
       {
-        "keyword": "participant",
-        "theme": "Research that changes work",
-        "flagged": 2
+        "keyword": "interface",
+        "theme": "Interfaces and attention",
+        "flagged": 1
+      },
+      {
+        "keyword": "navigation",
+        "theme": "Interfaces and attention",
+        "flagged": 1
+      },
+      {
+        "keyword": "website",
+        "theme": "Interfaces and attention",
+        "flagged": 1
+      },
+      {
+        "keyword": "visual design",
+        "theme": "Interfaces and attention",
+        "flagged": 1
+      },
+      {
+        "keyword": "search",
+        "theme": "Interfaces and attention",
+        "flagged": 1
       },
       {
         "keyword": "leadership",
@@ -60,6 +85,11 @@
         "flagged": 1
       },
       {
+        "keyword": "participant",
+        "theme": "Research that changes work",
+        "flagged": 1
+      },
+      {
         "keyword": "usability",
         "theme": "Research that changes work",
         "flagged": 1
@@ -70,11 +100,6 @@
         "flagged": 1
       },
       {
-        "keyword": "discovery",
-        "theme": "Research that changes work",
-        "flagged": 1
-      },
-      {
         "keyword": "prototype",
         "theme": "Prototypes as decisions",
         "flagged": 1
@@ -82,11 +107,6 @@
       {
         "keyword": "accessibility",
         "theme": "Access as a product choice",
-        "flagged": 1
-      },
-      {
-        "keyword": "app",
-        "theme": "Interfaces and attention",
         "flagged": 1
       },
       {
@@ -102,19 +122,14 @@
     ],
     "overusedFrames": [
       {
-        "provocation": "When does adopting a shared component make a product harder to understand?",
-        "theme": "Design systems and judgment",
+        "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
+        "theme": "Designing with uncertain systems",
         "topics": 4
       },
       {
-        "provocation": "When does research create understanding, and when does it merely create evidence?",
-        "theme": "Research that changes work",
-        "topics": 3
-      },
-      {
-        "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
-        "theme": "Designing with uncertain systems",
-        "topics": 3
+        "provocation": "When does adopting a shared component make a product harder to understand?",
+        "theme": "Design systems and judgment",
+        "topics": 4
       }
     ],
     "verdicts": {
@@ -129,6 +144,53 @@
     }
   },
   "entries": [
+    {
+      "id": "052249015249",
+      "theme": "Interfaces and attention",
+      "provocation": "Which interface choice quietly determines how a person understands the whole product?",
+      "tag": "Systems",
+      "source": "uxcollective",
+      "sourceTitle": "From glossy buttons to Liquid Glass",
+      "sourceUrl": "https://uxdesign.cc/from-glossy-buttons-to-liquid-glass-2ea4569e587d?source=rss----138adf9c44c---4",
+      "match": {
+        "theme": "Interfaces and attention",
+        "score": 6,
+        "hits": [
+          {
+            "keyword": "interface",
+            "where": "description"
+          },
+          {
+            "keyword": "navigation",
+            "where": "description"
+          },
+          {
+            "keyword": "app",
+            "where": "description"
+          },
+          {
+            "keyword": "website",
+            "where": "description"
+          },
+          {
+            "keyword": "visual design",
+            "where": "description"
+          },
+          {
+            "keyword": "search",
+            "where": "description"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Automation and control",
+          "score": 2
+        },
+        "forced": false
+      },
+      "flags": [
+        "thin-match"
+      ]
+    },
     {
       "id": "97d9d6be7c83",
       "theme": "Leadership through uncertainty",
@@ -339,62 +401,6 @@
       ]
     },
     {
-      "id": "d9ef020bb703",
-      "theme": "Research that changes work",
-      "provocation": "When does research create understanding, and when does it merely create evidence?",
-      "tag": "Research",
-      "source": "arxiv-hci",
-      "sourceTitle": "MemoryMate: Exploring Conversational Guidance to Foster Photo-Based Memory Recall and Reflection",
-      "sourceUrl": "https://arxiv.org/abs/2612.38782v1",
-      "match": {
-        "theme": "Research that changes work",
-        "score": 1,
-        "hits": [
-          {
-            "keyword": "participant",
-            "where": "description"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Designing with uncertain systems",
-          "score": 1
-        },
-        "forced": false
-      },
-      "flags": [
-        "thin-match",
-        "ambiguous"
-      ]
-    },
-    {
-      "id": "be48cb8a71fe",
-      "theme": "Research that changes work",
-      "provocation": "What makes an insight powerful enough to change a team's direction?",
-      "tag": "Research",
-      "source": "arxiv-hci",
-      "sourceTitle": "DRIFT: Supporting Progressive Integration of Social Media Discoveries into Evolving Travel Plans",
-      "sourceUrl": "https://arxiv.org/abs/2612.38459v1",
-      "match": {
-        "theme": "Research that changes work",
-        "score": 1,
-        "hits": [
-          {
-            "keyword": "discovery",
-            "where": "description"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Prototypes as decisions",
-          "score": 1
-        },
-        "forced": false
-      },
-      "flags": [
-        "thin-match",
-        "ambiguous"
-      ]
-    },
-    {
       "id": "e7d05f3a9a72",
       "theme": "Prototypes as decisions",
       "provocation": "What becomes easier to misunderstand when a prototype feels complete?",
@@ -465,25 +471,6 @@
       },
       "flags": [
         "ambiguous"
-      ]
-    },
-    {
-      "id": "09241b8c65ed",
-      "theme": "Evidence and conviction",
-      "provocation": "What would have to be learned before your opinion on this should change?",
-      "tag": "Research",
-      "source": "arxiv-hci",
-      "sourceTitle": "asEars: Designing and Evaluating the User Experience of Wearable Assistive Devices for Single-Sided Deafness",
-      "sourceUrl": "https://arxiv.org/abs/2612.38281v1",
-      "match": {
-        "theme": null,
-        "score": 0,
-        "hits": [],
-        "runnerUp": null,
-        "forced": false
-      },
-      "flags": [
-        "fallback-frame"
       ]
     },
     {
@@ -583,6 +570,35 @@
       ]
     },
     {
+      "id": "1e1d46e3c79d",
+      "theme": "Interfaces and attention",
+      "provocation": "Which interface choice quietly determines how a person understands the whole product?",
+      "tag": "AI",
+      "source": "arxiv-hci",
+      "sourceTitle": "Designing Interfaces for GenAI in Education: A Systematic Survey of Interactive Systems in HCI and AIED Research",
+      "sourceUrl": "https://arxiv.org/abs/2612.40831v1",
+      "match": {
+        "theme": "Interfaces and attention",
+        "score": 3,
+        "hits": [
+          {
+            "keyword": "interface",
+            "where": "headline"
+          },
+          {
+            "keyword": "interaction",
+            "where": "description"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Research that changes work",
+          "score": 2
+        },
+        "forced": false
+      },
+      "flags": []
+    },
+    {
       "id": "88ca4690d690",
       "theme": "Designing with uncertain systems",
       "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
@@ -612,19 +628,75 @@
       "flags": []
     },
     {
-      "id": "72f00a4650fb",
-      "theme": "Automation and control",
-      "provocation": "Which part of the work should automation make more visible rather than remove?",
-      "tag": "Process",
-      "source": "uxcollective",
-      "sourceTitle": "What happens when our tools start thinking with us?",
-      "sourceUrl": "https://uxdesign.cc/what-happens-when-our-tools-start-thinking-with-us-f18eefa17e6c?source=rss----138adf9c44c---4",
+      "id": "d51fa25cc456",
+      "theme": "Design systems and judgment",
+      "provocation": "When does consistency stop helping a team think clearly?",
+      "tag": "Systems",
+      "source": "hn-designsystem",
+      "sourceTitle": "A proposal for a new KDE design system",
+      "sourceUrl": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
       "match": {
-        "theme": "Automation and control",
+        "theme": "Design systems and judgment",
         "score": 2,
         "hits": [
           {
-            "keyword": "tool",
+            "keyword": "design system",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": null,
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "0a92351146cb",
+      "theme": "Designing with uncertain systems",
+      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
+      "tag": "AI",
+      "source": "arxiv-hci",
+      "sourceTitle": "Bringing Expert Judgment into AI Grading: Meta-Rubrics for Evaluating and Hill-Climbing Spreadsheet Agents",
+      "sourceUrl": "https://arxiv.org/abs/2612.40017v1",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 5,
+        "hits": [
+          {
+            "keyword": "ai",
+            "where": "headline"
+          },
+          {
+            "keyword": "agent",
+            "where": "headline"
+          },
+          {
+            "keyword": "llm",
+            "where": "description"
+          }
+        ],
+        "runnerUp": null,
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "85c642b83cc9",
+      "theme": "Designing with uncertain systems",
+      "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
+      "tag": "AI",
+      "source": "arxiv-hci",
+      "sourceTitle": "LLM Personas as Creative Partners: How Synthetic Stakeholder Roles Shape Video-Based Ideation",
+      "sourceUrl": "https://arxiv.org/abs/2612.40674v1",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 3,
+        "hits": [
+          {
+            "keyword": "model",
+            "where": "description"
+          },
+          {
+            "keyword": "llm",
             "where": "headline"
           }
         ],
@@ -777,59 +849,23 @@
       "flags": []
     },
     {
-      "id": "9b5750227935",
-      "theme": "Access as a product choice",
-      "provocation": "When does an accessibility compromise become a product decision rather than a technical constraint?",
-      "tag": "AI",
-      "source": "arxiv-hci",
-      "sourceTitle": "Towards ADA Title II Compliance: Pareto-Efficient PDF Accessibility for Blind and Low-Vision Users",
-      "sourceUrl": "https://arxiv.org/abs/2612.38002v1",
+      "id": "72f00a4650fb",
+      "theme": "Automation and control",
+      "provocation": "Which part of the work should automation make more visible rather than remove?",
+      "tag": "Process",
+      "source": "uxcollective",
+      "sourceTitle": "What happens when our tools start thinking with us?",
+      "sourceUrl": "https://uxdesign.cc/what-happens-when-our-tools-start-thinking-with-us-f18eefa17e6c?source=rss----138adf9c44c---4",
       "match": {
-        "theme": "Access as a product choice",
-        "score": 3,
+        "theme": "Automation and control",
+        "score": 2,
         "hits": [
           {
-            "keyword": "accessibility",
-            "where": "headline"
-          },
-          {
-            "keyword": "wcag",
-            "where": "description"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Designing with uncertain systems",
-          "score": 1
-        },
-        "forced": false
-      },
-      "flags": []
-    },
-    {
-      "id": "efaa672777c9",
-      "theme": "Designing with uncertain systems",
-      "provocation": "Where does the work go when AI makes the visible task faster?",
-      "tag": "AI",
-      "source": "arxiv-hci",
-      "sourceTitle": "Making Co-Creativity Observable: Mapping Claims to Evidence in Evaluations of Generative AI Creativity Support Tools at CHI",
-      "sourceUrl": "https://arxiv.org/abs/2612.38000v1",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 4,
-        "hits": [
-          {
-            "keyword": "ai",
-            "where": "headline"
-          },
-          {
-            "keyword": "generative",
+            "keyword": "tool",
             "where": "headline"
           }
         ],
-        "runnerUp": {
-          "theme": "Automation and control",
-          "score": 2
-        },
+        "runnerUp": null,
         "forced": false
       },
       "flags": []
@@ -899,28 +935,6 @@
           "theme": "Interfaces and attention",
           "score": 1
         },
-        "forced": false
-      },
-      "flags": []
-    },
-    {
-      "id": "08211e886741",
-      "theme": "Interfaces and attention",
-      "provocation": "What is the interface asking people to notice, and what does it teach them to ignore?",
-      "tag": "Process",
-      "source": "uxcollective",
-      "sourceTitle": "How to engineer brand visual design",
-      "sourceUrl": "https://uxdesign.cc/how-to-engineer-brand-visual-design-28827d8fbff5?source=rss----138adf9c44c---4",
-      "match": {
-        "theme": "Interfaces and attention",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "visual design",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": null,
         "forced": false
       },
       "flags": []
