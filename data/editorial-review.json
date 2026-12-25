@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T05:30:25.072Z",
+  "generatedAt": "2026-12-25T15:36:22.972Z",
   "summary": {
     "topics": 35,
     "flagged": 14,
@@ -122,13 +122,13 @@
     ],
     "overusedFrames": [
       {
-        "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
-        "theme": "Designing with uncertain systems",
+        "provocation": "When does adopting a shared component make a product harder to understand?",
+        "theme": "Design systems and judgment",
         "topics": 4
       },
       {
-        "provocation": "When does adopting a shared component make a product harder to understand?",
-        "theme": "Design systems and judgment",
+        "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
+        "theme": "Designing with uncertain systems",
         "topics": 4
       }
     ],
@@ -570,35 +570,6 @@
       ]
     },
     {
-      "id": "1e1d46e3c79d",
-      "theme": "Interfaces and attention",
-      "provocation": "Which interface choice quietly determines how a person understands the whole product?",
-      "tag": "AI",
-      "source": "arxiv-hci",
-      "sourceTitle": "Designing Interfaces for GenAI in Education: A Systematic Survey of Interactive Systems in HCI and AIED Research",
-      "sourceUrl": "https://arxiv.org/abs/2612.40831v1",
-      "match": {
-        "theme": "Interfaces and attention",
-        "score": 3,
-        "hits": [
-          {
-            "keyword": "interface",
-            "where": "headline"
-          },
-          {
-            "keyword": "interaction",
-            "where": "description"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Research that changes work",
-          "score": 2
-        },
-        "forced": false
-      },
-      "flags": []
-    },
-    {
       "id": "88ca4690d690",
       "theme": "Designing with uncertain systems",
       "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
@@ -628,6 +599,35 @@
       "flags": []
     },
     {
+      "id": "1e1d46e3c79d",
+      "theme": "Interfaces and attention",
+      "provocation": "Which interface choice quietly determines how a person understands the whole product?",
+      "tag": "AI",
+      "source": "arxiv-hci",
+      "sourceTitle": "Designing Interfaces for GenAI in Education: A Systematic Survey of Interactive Systems in HCI and AIED Research",
+      "sourceUrl": "https://arxiv.org/abs/2612.40831v1",
+      "match": {
+        "theme": "Interfaces and attention",
+        "score": 3,
+        "hits": [
+          {
+            "keyword": "interface",
+            "where": "headline"
+          },
+          {
+            "keyword": "interaction",
+            "where": "description"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Research that changes work",
+          "score": 2
+        },
+        "forced": false
+      },
+      "flags": []
+    },
+    {
       "id": "d51fa25cc456",
       "theme": "Design systems and judgment",
       "provocation": "When does consistency stop helping a team think clearly?",
@@ -641,62 +641,6 @@
         "hits": [
           {
             "keyword": "design system",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": null,
-        "forced": false
-      },
-      "flags": []
-    },
-    {
-      "id": "0a92351146cb",
-      "theme": "Designing with uncertain systems",
-      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
-      "tag": "AI",
-      "source": "arxiv-hci",
-      "sourceTitle": "Bringing Expert Judgment into AI Grading: Meta-Rubrics for Evaluating and Hill-Climbing Spreadsheet Agents",
-      "sourceUrl": "https://arxiv.org/abs/2612.40017v1",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 5,
-        "hits": [
-          {
-            "keyword": "ai",
-            "where": "headline"
-          },
-          {
-            "keyword": "agent",
-            "where": "headline"
-          },
-          {
-            "keyword": "llm",
-            "where": "description"
-          }
-        ],
-        "runnerUp": null,
-        "forced": false
-      },
-      "flags": []
-    },
-    {
-      "id": "85c642b83cc9",
-      "theme": "Designing with uncertain systems",
-      "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
-      "tag": "AI",
-      "source": "arxiv-hci",
-      "sourceTitle": "LLM Personas as Creative Partners: How Synthetic Stakeholder Roles Shape Video-Based Ideation",
-      "sourceUrl": "https://arxiv.org/abs/2612.40674v1",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 3,
-        "hits": [
-          {
-            "keyword": "model",
-            "where": "description"
-          },
-          {
-            "keyword": "llm",
             "where": "headline"
           }
         ],
@@ -742,6 +686,36 @@
           {
             "keyword": "design system",
             "where": "headline"
+          }
+        ],
+        "runnerUp": null,
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "0a92351146cb",
+      "theme": "Designing with uncertain systems",
+      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
+      "tag": "AI",
+      "source": "arxiv-hci",
+      "sourceTitle": "Bringing Expert Judgment into AI Grading: Meta-Rubrics for Evaluating and Hill-Climbing Spreadsheet Agents",
+      "sourceUrl": "https://arxiv.org/abs/2612.40017v1",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 5,
+        "hits": [
+          {
+            "keyword": "ai",
+            "where": "headline"
+          },
+          {
+            "keyword": "agent",
+            "where": "headline"
+          },
+          {
+            "keyword": "llm",
+            "where": "description"
           }
         ],
         "runnerUp": null,
@@ -862,6 +836,32 @@
         "hits": [
           {
             "keyword": "tool",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": null,
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "85c642b83cc9",
+      "theme": "Designing with uncertain systems",
+      "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
+      "tag": "AI",
+      "source": "arxiv-hci",
+      "sourceTitle": "LLM Personas as Creative Partners: How Synthetic Stakeholder Roles Shape Video-Based Ideation",
+      "sourceUrl": "https://arxiv.org/abs/2612.40674v1",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 3,
+        "hits": [
+          {
+            "keyword": "model",
+            "where": "description"
+          },
+          {
+            "keyword": "llm",
             "where": "headline"
           }
         ],
