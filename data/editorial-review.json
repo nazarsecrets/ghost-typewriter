@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-25T15:36:22.972Z",
+  "generatedAt": "2026-12-25T21:13:05.535Z",
   "summary": {
-    "topics": 35,
-    "flagged": 14,
+    "topics": 34,
+    "flagged": 15,
     "byFlag": {
       "fallback-frame": 3,
       "thin-match": 6,
@@ -10,14 +10,24 @@
     },
     "weakKeywords": [
       {
-        "keyword": "career",
+        "keyword": "team",
         "theme": "Leadership through uncertainty",
         "flagged": 3
       },
       {
-        "keyword": "team",
+        "keyword": "leadership",
         "theme": "Leadership through uncertainty",
-        "flagged": 3
+        "flagged": 2
+      },
+      {
+        "keyword": "manager",
+        "theme": "Leadership through uncertainty",
+        "flagged": 2
+      },
+      {
+        "keyword": "agent",
+        "theme": "Designing with uncertain systems",
+        "flagged": 2
       },
       {
         "keyword": "app",
@@ -25,9 +35,24 @@
         "flagged": 2
       },
       {
-        "keyword": "organization",
+        "keyword": "career",
         "theme": "Leadership through uncertainty",
         "flagged": 2
+      },
+      {
+        "keyword": "ai",
+        "theme": "Designing with uncertain systems",
+        "flagged": 1
+      },
+      {
+        "keyword": "model",
+        "theme": "Designing with uncertain systems",
+        "flagged": 1
+      },
+      {
+        "keyword": "generative",
+        "theme": "Designing with uncertain systems",
+        "flagged": 1
       },
       {
         "keyword": "interface",
@@ -55,17 +80,12 @@
         "flagged": 1
       },
       {
-        "keyword": "leadership",
-        "theme": "Leadership through uncertainty",
-        "flagged": 1
-      },
-      {
-        "keyword": "manager",
-        "theme": "Leadership through uncertainty",
-        "flagged": 1
-      },
-      {
         "keyword": "senior",
+        "theme": "Leadership through uncertainty",
+        "flagged": 1
+      },
+      {
+        "keyword": "organization",
         "theme": "Leadership through uncertainty",
         "flagged": 1
       },
@@ -95,11 +115,6 @@
         "flagged": 1
       },
       {
-        "keyword": "agent",
-        "theme": "Designing with uncertain systems",
-        "flagged": 1
-      },
-      {
         "keyword": "prototype",
         "theme": "Prototypes as decisions",
         "flagged": 1
@@ -122,14 +137,14 @@
     ],
     "overusedFrames": [
       {
-        "provocation": "When does adopting a shared component make a product harder to understand?",
-        "theme": "Design systems and judgment",
-        "topics": 4
-      },
-      {
         "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
         "theme": "Designing with uncertain systems",
         "topics": 4
+      },
+      {
+        "provocation": "When does adopting a shared component make a product harder to understand?",
+        "theme": "Design systems and judgment",
+        "topics": 3
       }
     ],
     "verdicts": {
@@ -144,6 +159,80 @@
     }
   },
   "entries": [
+    {
+      "id": "b125536c2870",
+      "theme": "Leadership through uncertainty",
+      "provocation": "What kind of clarity can a design leader provide without pretending to have certainty?",
+      "tag": "AI",
+      "source": "uxcollective",
+      "sourceTitle": "A product manager’s 24 reflections on 2026",
+      "sourceUrl": "https://uxdesign.cc/a-product-managers-24-reflections-on-2026-7f9a01c1eadd?source=rss----138adf9c44c---4",
+      "match": {
+        "theme": "Leadership through uncertainty",
+        "score": 4,
+        "hits": [
+          {
+            "keyword": "leadership",
+            "where": "description"
+          },
+          {
+            "keyword": "manager",
+            "where": "headline"
+          },
+          {
+            "keyword": "team",
+            "where": "description"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Designing with uncertain systems",
+          "score": 4
+        },
+        "forced": false
+      },
+      "flags": [
+        "ambiguous"
+      ]
+    },
+    {
+      "id": "c403c89cd058",
+      "theme": "Designing with uncertain systems",
+      "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
+      "tag": "AI",
+      "source": "uxcollective",
+      "sourceTitle": "Human-led is a losing brand",
+      "sourceUrl": "https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8?source=rss----138adf9c44c---4",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 4,
+        "hits": [
+          {
+            "keyword": "ai",
+            "where": "description"
+          },
+          {
+            "keyword": "agent",
+            "where": "description"
+          },
+          {
+            "keyword": "model",
+            "where": "description"
+          },
+          {
+            "keyword": "generative",
+            "where": "description"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Research that changes work",
+          "score": 3
+        },
+        "forced": false
+      },
+      "flags": [
+        "thin-match"
+      ]
+    },
     {
       "id": "052249015249",
       "theme": "Interfaces and attention",
@@ -328,42 +417,6 @@
         ],
         "runnerUp": {
           "theme": "Prototypes as decisions",
-          "score": 3
-        },
-        "forced": false
-      },
-      "flags": [
-        "thin-match",
-        "ambiguous"
-      ]
-    },
-    {
-      "id": "a07b9e9c1dd7",
-      "theme": "Leadership through uncertainty",
-      "provocation": "What kind of clarity can a design leader provide without pretending to have certainty?",
-      "tag": "Leadership",
-      "source": "uxcollective",
-      "sourceTitle": "Human in the loop, GTA VI, Your idea sucks",
-      "sourceUrl": "https://uxdesign.cc/human-in-the-loop-gta-vi-your-idea-sucks-8583397916e3?source=rss----138adf9c44c---4",
-      "match": {
-        "theme": "Leadership through uncertainty",
-        "score": 3,
-        "hits": [
-          {
-            "keyword": "career",
-            "where": "description"
-          },
-          {
-            "keyword": "team",
-            "where": "description"
-          },
-          {
-            "keyword": "organization",
-            "where": "description"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Automation and control",
           "score": 3
         },
         "forced": false
@@ -568,35 +621,6 @@
       "flags": [
         "ambiguous"
       ]
-    },
-    {
-      "id": "88ca4690d690",
-      "theme": "Designing with uncertain systems",
-      "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
-      "tag": "AI",
-      "source": "uxcollective",
-      "sourceTitle": "Ego, not AI, will be the downfall of the designer",
-      "sourceUrl": "https://uxdesign.cc/ego-not-ai-will-be-the-downfall-of-the-designer-25a307e4ca29?source=rss----138adf9c44c---4",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 3,
-        "hits": [
-          {
-            "keyword": "ai",
-            "where": "headline"
-          },
-          {
-            "keyword": "generative",
-            "where": "description"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Access as a product choice",
-          "score": 2
-        },
-        "forced": false
-      },
-      "flags": []
     },
     {
       "id": "1e1d46e3c79d",
@@ -982,28 +1006,6 @@
         "hits": [
           {
             "keyword": "ai",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": null,
-        "forced": false
-      },
-      "flags": []
-    },
-    {
-      "id": "c77974eb74b9",
-      "theme": "Design systems and judgment",
-      "provocation": "When does adopting a shared component make a product harder to understand?",
-      "tag": "Systems",
-      "source": "hn-designsystem",
-      "sourceTitle": "Systomic: Turn your design system into lint rules",
-      "sourceUrl": "https://systomic.dev/",
-      "match": {
-        "theme": "Design systems and judgment",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "design system",
             "where": "headline"
           }
         ],
