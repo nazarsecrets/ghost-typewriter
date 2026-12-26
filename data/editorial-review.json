@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-26T14:48:01.346Z",
+  "generatedAt": "2026-12-26T19:59:35.474Z",
   "summary": {
-    "topics": 33,
+    "topics": 34,
     "flagged": 14,
     "byFlag": {
       "fallback-frame": 3,
@@ -137,13 +137,13 @@
     ],
     "overusedFrames": [
       {
-        "provocation": "When does adopting a shared component make a product harder to understand?",
-        "theme": "Design systems and judgment",
-        "topics": 3
-      },
-      {
         "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
         "theme": "Designing with uncertain systems",
+        "topics": 4
+      },
+      {
+        "provocation": "When does adopting a shared component make a product harder to understand?",
+        "theme": "Design systems and judgment",
         "topics": 3
       }
     ],
@@ -625,6 +625,28 @@
       "flags": []
     },
     {
+      "id": "c2b89fb69411",
+      "theme": "Designing with uncertain systems",
+      "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
+      "tag": "AI",
+      "source": "devto-ux",
+      "sourceTitle": "Agent UX: designing for delegation, notes from Deva and 10Planet",
+      "sourceUrl": "https://dev.to/andyur/agent-ux-designing-for-delegation-notes-from-deva-and-10planet-4f3p",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "agent",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": null,
+        "forced": false
+      },
+      "flags": []
+    },
+    {
       "id": "d51fa25cc456",
       "theme": "Design systems and judgment",
       "provocation": "When does consistency stop helping a team think clearly?",
@@ -915,35 +937,6 @@
       "flags": []
     },
     {
-      "id": "f4e627d5129d",
-      "theme": "Designing with uncertain systems",
-      "provocation": "What should happen when an agent's next step is reasonable but unwanted?",
-      "tag": "AI",
-      "source": "devto-ux",
-      "sourceTitle": "What a senior designer finds in an AI-built app that looks finished",
-      "sourceUrl": "https://dev.to/andyur/what-a-senior-designer-finds-in-an-ai-built-app-that-looks-finished-4473",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 3,
-        "hits": [
-          {
-            "keyword": "ai",
-            "where": "headline"
-          },
-          {
-            "keyword": "agent",
-            "where": "description"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Leadership through uncertainty",
-          "score": 2
-        },
-        "forced": false
-      },
-      "flags": []
-    },
-    {
       "id": "d378be3097c3",
       "theme": "Designing with uncertain systems",
       "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
@@ -1034,6 +1027,35 @@
           }
         ],
         "runnerUp": null,
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "f4e627d5129d",
+      "theme": "Designing with uncertain systems",
+      "provocation": "What should happen when an agent's next step is reasonable but unwanted?",
+      "tag": "AI",
+      "source": "devto-ux",
+      "sourceTitle": "What a senior designer finds in an AI-built app that looks finished",
+      "sourceUrl": "https://dev.to/andyur/what-a-senior-designer-finds-in-an-ai-built-app-that-looks-finished-4473",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 3,
+        "hits": [
+          {
+            "keyword": "ai",
+            "where": "headline"
+          },
+          {
+            "keyword": "agent",
+            "where": "description"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Leadership through uncertainty",
+          "score": 2
+        },
         "forced": false
       },
       "flags": []
