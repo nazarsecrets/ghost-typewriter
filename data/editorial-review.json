@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-26T05:27:30.880Z",
+  "generatedAt": "2026-12-26T14:48:01.346Z",
   "summary": {
-    "topics": 34,
-    "flagged": 15,
+    "topics": 33,
+    "flagged": 14,
     "byFlag": {
       "fallback-frame": 3,
       "thin-match": 6,
-      "ambiguous": 8
+      "ambiguous": 7
     },
     "weakKeywords": [
       {
@@ -25,11 +25,6 @@
         "flagged": 2
       },
       {
-        "keyword": "agent",
-        "theme": "Designing with uncertain systems",
-        "flagged": 2
-      },
-      {
         "keyword": "app",
         "theme": "Interfaces and attention",
         "flagged": 2
@@ -41,6 +36,11 @@
       },
       {
         "keyword": "ai",
+        "theme": "Designing with uncertain systems",
+        "flagged": 1
+      },
+      {
+        "keyword": "agent",
         "theme": "Designing with uncertain systems",
         "flagged": 1
       },
@@ -137,13 +137,13 @@
     ],
     "overusedFrames": [
       {
-        "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
-        "theme": "Designing with uncertain systems",
-        "topics": 4
-      },
-      {
         "provocation": "When does adopting a shared component make a product harder to understand?",
         "theme": "Design systems and judgment",
+        "topics": 3
+      },
+      {
+        "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
+        "theme": "Designing with uncertain systems",
         "topics": 3
       }
     ],
@@ -423,33 +423,6 @@
       },
       "flags": [
         "thin-match",
-        "ambiguous"
-      ]
-    },
-    {
-      "id": "5e03a3959b71",
-      "theme": "Designing with uncertain systems",
-      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
-      "tag": "AI",
-      "source": "devto-ux",
-      "sourceTitle": "I'm a UX designer who vibe codes MVPs. Here's what the agent keeps getting wrong in the UI",
-      "sourceUrl": "https://dev.to/sarauix/im-a-ux-designer-who-vibe-codes-mvps-heres-what-the-agent-keeps-getting-wrong-in-the-ui-2a4c",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "agent",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Interfaces and attention",
-          "score": 2
-        },
-        "forced": false
-      },
-      "flags": [
         "ambiguous"
       ]
     },
@@ -748,28 +721,6 @@
       "flags": []
     },
     {
-      "id": "c2b89fb69411",
-      "theme": "Designing with uncertain systems",
-      "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
-      "tag": "AI",
-      "source": "devto-design",
-      "sourceTitle": "Agent UX: designing for delegation, notes from Deva and 10Planet",
-      "sourceUrl": "https://dev.to/andyur/agent-ux-designing-for-delegation-notes-from-deva-and-10planet-4f3p",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "agent",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": null,
-        "forced": false
-      },
-      "flags": []
-    },
-    {
       "id": "ff923311af71",
       "theme": "Design systems and judgment",
       "provocation": "What judgment should a design system preserve rather than automate?",
@@ -958,6 +909,35 @@
         "runnerUp": {
           "theme": "Interfaces and attention",
           "score": 1
+        },
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "f4e627d5129d",
+      "theme": "Designing with uncertain systems",
+      "provocation": "What should happen when an agent's next step is reasonable but unwanted?",
+      "tag": "AI",
+      "source": "devto-ux",
+      "sourceTitle": "What a senior designer finds in an AI-built app that looks finished",
+      "sourceUrl": "https://dev.to/andyur/what-a-senior-designer-finds-in-an-ai-built-app-that-looks-finished-4473",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 3,
+        "hits": [
+          {
+            "keyword": "ai",
+            "where": "headline"
+          },
+          {
+            "keyword": "agent",
+            "where": "description"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Leadership through uncertainty",
+          "score": 2
         },
         "forced": false
       },
