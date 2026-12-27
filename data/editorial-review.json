@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-27T05:14:55.552Z",
+  "generatedAt": "2026-12-27T15:13:42.922Z",
   "summary": {
-    "topics": 34,
+    "topics": 35,
     "flagged": 14,
     "byFlag": {
       "fallback-frame": 3,
-      "thin-match": 6,
+      "thin-match": 5,
       "ambiguous": 7
     },
     "weakKeywords": [
@@ -100,23 +100,13 @@
         "flagged": 1
       },
       {
-        "keyword": "research",
-        "theme": "Research that changes work",
-        "flagged": 1
-      },
-      {
-        "keyword": "participant",
-        "theme": "Research that changes work",
-        "flagged": 1
-      },
-      {
-        "keyword": "usability",
-        "theme": "Research that changes work",
-        "flagged": 1
-      },
-      {
         "keyword": "prototype",
         "theme": "Prototypes as decisions",
+        "flagged": 1
+      },
+      {
+        "keyword": "figma",
+        "theme": "Design systems and judgment",
         "flagged": 1
       },
       {
@@ -391,42 +381,6 @@
       ]
     },
     {
-      "id": "e2740810fea7",
-      "theme": "Research that changes work",
-      "provocation": "What makes an insight powerful enough to change a team's direction?",
-      "tag": "Research",
-      "source": "uxcollective",
-      "sourceTitle": "Why fashion designers sketch in fabric, not pixels",
-      "sourceUrl": "https://uxdesign.cc/why-fashion-designers-sketch-in-fabric-not-pixels-90d8bdb6640b?source=rss----138adf9c44c---4",
-      "match": {
-        "theme": "Research that changes work",
-        "score": 3,
-        "hits": [
-          {
-            "keyword": "research",
-            "where": "description"
-          },
-          {
-            "keyword": "participant",
-            "where": "description"
-          },
-          {
-            "keyword": "usability",
-            "where": "description"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Prototypes as decisions",
-          "score": 3
-        },
-        "forced": false
-      },
-      "flags": [
-        "thin-match",
-        "ambiguous"
-      ]
-    },
-    {
       "id": "e7d05f3a9a72",
       "theme": "Prototypes as decisions",
       "provocation": "What becomes easier to misunderstand when a prototype feels complete?",
@@ -470,6 +424,33 @@
       },
       "flags": [
         "fallback-frame"
+      ]
+    },
+    {
+      "id": "538bce62c244",
+      "theme": "Design systems and judgment",
+      "provocation": "Which decision should a design system explain before it enforces a rule?",
+      "tag": "AI",
+      "source": "devto-design",
+      "sourceTitle": "Our coding agents outran our designer. So we made the code update Figma.",
+      "sourceUrl": "https://dev.to/orkestralai/our-coding-agents-outran-our-designer-so-we-made-the-code-update-figma-9np",
+      "match": {
+        "theme": "Design systems and judgment",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "figma",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Designing with uncertain systems",
+          "score": 2
+        },
+        "forced": false
+      },
+      "flags": [
+        "ambiguous"
       ]
     },
     {
@@ -594,6 +575,43 @@
       "flags": [
         "ambiguous"
       ]
+    },
+    {
+      "id": "56441b9cbf31",
+      "theme": "Research that changes work",
+      "provocation": "Which disagreement is your research plan avoiding?",
+      "tag": "Research",
+      "source": "uxcollective",
+      "sourceTitle": "The danger of delegating UX research synthesis to AI",
+      "sourceUrl": "https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e?source=rss----138adf9c44c---4",
+      "match": {
+        "theme": "Research that changes work",
+        "score": 5,
+        "hits": [
+          {
+            "keyword": "research",
+            "where": "headline"
+          },
+          {
+            "keyword": "interview",
+            "where": "description"
+          },
+          {
+            "keyword": "participant",
+            "where": "description"
+          },
+          {
+            "keyword": "usability",
+            "where": "description"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Designing with uncertain systems",
+          "score": 4
+        },
+        "forced": false
+      },
+      "flags": []
     },
     {
       "id": "1e1d46e3c79d",
