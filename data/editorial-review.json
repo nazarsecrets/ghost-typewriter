@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-27T15:13:42.922Z",
+  "generatedAt": "2026-12-27T20:29:47.592Z",
   "summary": {
     "topics": 35,
-    "flagged": 14,
+    "flagged": 15,
     "byFlag": {
       "fallback-frame": 3,
       "thin-match": 5,
-      "ambiguous": 7
+      "ambiguous": 8
     },
     "weakKeywords": [
       {
@@ -32,6 +32,11 @@
       {
         "keyword": "career",
         "theme": "Leadership through uncertainty",
+        "flagged": 2
+      },
+      {
+        "keyword": "design system",
+        "theme": "Design systems and judgment",
         "flagged": 2
       },
       {
@@ -105,11 +110,6 @@
         "flagged": 1
       },
       {
-        "keyword": "figma",
-        "theme": "Design systems and judgment",
-        "flagged": 1
-      },
-      {
         "keyword": "accessibility",
         "theme": "Access as a product choice",
         "flagged": 1
@@ -120,7 +120,7 @@
         "flagged": 1
       },
       {
-        "keyword": "design system",
+        "keyword": "figma",
         "theme": "Design systems and judgment",
         "flagged": 1
       }
@@ -381,6 +381,33 @@
       ]
     },
     {
+      "id": "1b2a5fbc5dd0",
+      "theme": "Design systems and judgment",
+      "provocation": "Which decision should a design system explain before it enforces a rule?",
+      "tag": "Systems",
+      "source": "hn-designsystem",
+      "sourceTitle": "Astryx: Open-source design system that's customizable and agent ready",
+      "sourceUrl": "https://astryx.atmeta.com/",
+      "match": {
+        "theme": "Design systems and judgment",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "design system",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Designing with uncertain systems",
+          "score": 2
+        },
+        "forced": false
+      },
+      "flags": [
+        "ambiguous"
+      ]
+    },
+    {
       "id": "e7d05f3a9a72",
       "theme": "Prototypes as decisions",
       "provocation": "What becomes easier to misunderstand when a prototype feels complete?",
@@ -424,33 +451,6 @@
       },
       "flags": [
         "fallback-frame"
-      ]
-    },
-    {
-      "id": "538bce62c244",
-      "theme": "Design systems and judgment",
-      "provocation": "Which decision should a design system explain before it enforces a rule?",
-      "tag": "AI",
-      "source": "devto-design",
-      "sourceTitle": "Our coding agents outran our designer. So we made the code update Figma.",
-      "sourceUrl": "https://dev.to/orkestralai/our-coding-agents-outran-our-designer-so-we-made-the-code-update-figma-9np",
-      "match": {
-        "theme": "Design systems and judgment",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "figma",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Designing with uncertain systems",
-          "score": 2
-        },
-        "forced": false
-      },
-      "flags": [
-        "ambiguous"
       ]
     },
     {
@@ -563,6 +563,33 @@
         "hits": [
           {
             "keyword": "design system",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Designing with uncertain systems",
+          "score": 2
+        },
+        "forced": false
+      },
+      "flags": [
+        "ambiguous"
+      ]
+    },
+    {
+      "id": "538bce62c244",
+      "theme": "Design systems and judgment",
+      "provocation": "Which decision should a design system explain before it enforces a rule?",
+      "tag": "AI",
+      "source": "devto-design",
+      "sourceTitle": "Our coding agents outran our designer. So we made the code update Figma.",
+      "sourceUrl": "https://dev.to/orkestralai/our-coding-agents-outran-our-designer-so-we-made-the-code-update-figma-9np",
+      "match": {
+        "theme": "Design systems and judgment",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "figma",
             "where": "headline"
           }
         ],
@@ -1073,31 +1100,6 @@
         "runnerUp": {
           "theme": "Leadership through uncertainty",
           "score": 2
-        },
-        "forced": false
-      },
-      "flags": []
-    },
-    {
-      "id": "72a4217d7866",
-      "theme": "Research that changes work",
-      "provocation": "When does research create understanding, and when does it merely create evidence?",
-      "tag": "Research",
-      "source": "nngroup",
-      "sourceTitle": "Usability Testing 101",
-      "sourceUrl": "https://www.nngroup.com/articles/usability-testing-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-      "match": {
-        "theme": "Research that changes work",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "usability",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Leadership through uncertainty",
-          "score": 1
         },
         "forced": false
       },

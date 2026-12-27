@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-27T15:13:42.922Z",
-  "windowStart": "2026-11-27T15:13:42.922Z",
-  "windowEnd": "2026-12-27T15:13:42.922Z",
+  "generatedAt": "2026-12-27T20:29:47.592Z",
+  "windowStart": "2026-11-27T20:29:47.592Z",
+  "windowEnd": "2026-12-27T20:29:47.592Z",
   "topics": [
     {
       "id": "56441b9cbf31",
@@ -30,7 +30,7 @@
       "id": "b125536c2870",
       "title": "Leadership through uncertainty",
       "provocation": "What kind of clarity can a design leader provide without pretending to have certainty?",
-      "whyNow": "1 source item from UX Collective; published within the 2 days before this edition.",
+      "whyNow": "1 source item from UX Collective; published within the 3 days before this edition.",
       "lens": "Self",
       "tag": "AI",
       "origin": "source-backed",
@@ -52,7 +52,7 @@
       "id": "c403c89cd058",
       "title": "Designing with uncertain systems",
       "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
-      "whyNow": "1 source item from UX Collective; published within the 2 days before this edition.",
+      "whyNow": "1 source item from UX Collective; published within the 3 days before this edition.",
       "lens": "Technology",
       "tag": "AI",
       "origin": "source-backed",
@@ -159,6 +159,28 @@
       ]
     },
     {
+      "id": "1b2a5fbc5dd0",
+      "title": "Design systems and judgment",
+      "provocation": "Which decision should a design system explain before it enforces a rule?",
+      "whyNow": "1 source item from Hacker News · design systems; published within the day before this edition.",
+      "lens": "Design",
+      "tag": "Systems",
+      "origin": "source-backed",
+      "category": "Latest",
+      "publishedAt": "2026-12-27T17:24:51.000Z",
+      "since": "today",
+      "relevanceScore": 0.429,
+      "categoryReason": "Published 0 days ago",
+      "sources": [
+        {
+          "name": "hn-designsystem",
+          "title": "Astryx: Open-source design system that's customizable and agent ready",
+          "url": "https://astryx.atmeta.com/",
+          "publishedAt": "2026-12-27T17:24:51.000Z"
+        }
+      ]
+    },
+    {
       "id": "1e1d46e3c79d",
       "title": "Interfaces and attention",
       "provocation": "Which interface choice quietly determines how a person understands the whole product?",
@@ -184,7 +206,7 @@
       "id": "d51fa25cc456",
       "title": "Design systems and judgment",
       "provocation": "When does consistency stop helping a team think clearly?",
-      "whyNow": "1 source item from Hacker News · design systems; published within the 2 days before this edition.",
+      "whyNow": "1 source item from Hacker News · design systems; published within the 3 days before this edition.",
       "lens": "Design",
       "tag": "Systems",
       "origin": "source-backed",
@@ -214,7 +236,7 @@
       "publishedAt": "2026-12-14T03:14:28.000Z",
       "since": "2 weeks ago",
       "relevanceScore": 0.714,
-      "categoryReason": "High relevance (0.71) with limited coverage over 13 days",
+      "categoryReason": "High relevance (0.71) with limited coverage over 14 days",
       "sources": [
         {
           "name": "hn-ux",
@@ -294,7 +316,7 @@
       "id": "e7d05f3a9a72",
       "title": "Prototypes as decisions",
       "provocation": "What becomes easier to misunderstand when a prototype feels complete?",
-      "whyNow": "1 source item from Hacker News · design systems; published within the 9 days before this edition.",
+      "whyNow": "1 source item from Hacker News · design systems; published within the 10 days before this edition.",
       "lens": "Design",
       "tag": "AI",
       "origin": "source-backed",
@@ -338,7 +360,7 @@
       "id": "d1d4658c68a6",
       "title": "Designing with uncertain systems",
       "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
-      "whyNow": "1 source item from DEV · design; published within the 25 days before this edition.",
+      "whyNow": "1 source item from DEV · design; published within the 26 days before this edition.",
       "lens": "Technology",
       "tag": "AI",
       "origin": "source-backed",
@@ -364,11 +386,11 @@
       "lens": "Design",
       "tag": "Process",
       "origin": "source-backed",
-      "category": "Latest",
+      "category": "Under the Radar",
       "publishedAt": "2026-12-20T06:46:26.000Z",
       "since": "1 week ago",
       "relevanceScore": 0.429,
-      "categoryReason": "Published 7 days ago",
+      "categoryReason": "High relevance (0.43) with limited coverage over 8 days",
       "sources": [
         {
           "name": "devto-ux",
@@ -382,7 +404,7 @@
       "id": "4f5083c222db",
       "title": "How the work gets made",
       "provocation": "What should a product make easier to question when something goes wrong?",
-      "whyNow": "1 source item from DEV · ux; published within the 27 days before this edition.",
+      "whyNow": "1 source item from DEV · ux; published within the 28 days before this edition.",
       "lens": "Ways of Working",
       "tag": "Process",
       "origin": "source-backed",
@@ -401,32 +423,10 @@
       ]
     },
     {
-      "id": "538bce62c244",
-      "title": "Design systems and judgment",
-      "provocation": "Which decision should a design system explain before it enforces a rule?",
-      "whyNow": "1 source item from DEV · design; published within the 29 days before this edition.",
-      "lens": "Design",
-      "tag": "AI",
-      "origin": "source-backed",
-      "category": "Under the Radar",
-      "publishedAt": "2026-11-28T16:43:30.000Z",
-      "since": "4 weeks ago",
-      "relevanceScore": 0.571,
-      "categoryReason": "High relevance (0.57) with limited coverage over 29 days",
-      "sources": [
-        {
-          "name": "devto-design",
-          "title": "Our coding agents outran our designer. So we made the code update Figma.",
-          "url": "https://dev.to/orkestralai/our-coding-agents-outran-our-designer-so-we-made-the-code-update-figma-9np",
-          "publishedAt": "2026-11-28T16:43:30.000Z"
-        }
-      ]
-    },
-    {
       "id": "72f00a4650fb",
       "title": "Automation and control",
       "provocation": "Which part of the work should automation make more visible rather than remove?",
-      "whyNow": "1 source item from UX Collective; published within the 3 days before this edition.",
+      "whyNow": "1 source item from UX Collective; published within the 4 days before this edition.",
       "lens": "Technology",
       "tag": "Process",
       "origin": "source-backed",
@@ -476,9 +476,9 @@
       "origin": "source-backed",
       "category": "Under the Radar",
       "publishedAt": "2026-12-17T08:00:00.000Z",
-      "since": "1 week ago",
+      "since": "2 weeks ago",
       "relevanceScore": 0.571,
-      "categoryReason": "High relevance (0.57) with limited coverage over 10 days",
+      "categoryReason": "High relevance (0.57) with limited coverage over 11 days",
       "sources": [
         {
           "name": "smashing",
@@ -558,7 +558,7 @@
       "id": "4aff5f2ed1b5",
       "title": "Design systems and judgment",
       "provocation": "Who gets to decide when the system should be broken?",
-      "whyNow": "1 source item from Nielsen Norman Group; published within the 23 days before this edition.",
+      "whyNow": "1 source item from Nielsen Norman Group; published within the 24 days before this edition.",
       "lens": "Design",
       "tag": "Systems",
       "origin": "source-backed",
@@ -580,7 +580,7 @@
       "id": "18f391ca99ad",
       "title": "Research that changes work",
       "provocation": "Which part of research work most often disappears between learning and deciding?",
-      "whyNow": "1 source item from Nielsen Norman Group; published within the 23 days before this edition.",
+      "whyNow": "1 source item from Nielsen Norman Group; published within the 24 days before this edition.",
       "lens": "Design",
       "tag": "Research",
       "origin": "source-backed",
@@ -687,6 +687,28 @@
       ]
     },
     {
+      "id": "538bce62c244",
+      "title": "Design systems and judgment",
+      "provocation": "Which decision should a design system explain before it enforces a rule?",
+      "whyNow": "1 source item from DEV · design; published within the 30 days before this edition.",
+      "lens": "Design",
+      "tag": "AI",
+      "origin": "source-backed",
+      "category": "Under the Radar",
+      "publishedAt": "2026-11-28T16:43:30.000Z",
+      "since": "4 weeks ago",
+      "relevanceScore": 0.571,
+      "categoryReason": "High relevance (0.57) with limited coverage over 29 days",
+      "sources": [
+        {
+          "name": "devto-design",
+          "title": "Our coding agents outran our designer. So we made the code update Figma.",
+          "url": "https://dev.to/orkestralai/our-coding-agents-outran-our-designer-so-we-made-the-code-update-figma-9np",
+          "publishedAt": "2026-11-28T16:43:30.000Z"
+        }
+      ]
+    },
+    {
       "id": "d922de9fa804",
       "title": "Design systems and judgment",
       "provocation": "When does adopting a shared component make a product harder to understand?",
@@ -712,7 +734,7 @@
       "id": "f6adbe2f4182",
       "title": "Designing with uncertain systems",
       "provocation": "Where does the work go when AI makes the visible task faster?",
-      "whyNow": "1 source item from Nielsen Norman Group; published within the 16 days before this edition.",
+      "whyNow": "1 source item from Nielsen Norman Group; published within the 17 days before this edition.",
       "lens": "Technology",
       "tag": "AI",
       "origin": "source-backed",
@@ -751,28 +773,6 @@
           "publishedAt": "2026-12-09T14:28:10.000Z"
         }
       ]
-    },
-    {
-      "id": "72a4217d7866",
-      "title": "Research that changes work",
-      "provocation": "When does research create understanding, and when does it merely create evidence?",
-      "whyNow": "1 source item from Nielsen Norman Group; published within the 30 days before this edition.",
-      "lens": "Design",
-      "tag": "Research",
-      "origin": "source-backed",
-      "category": "Under the Radar",
-      "publishedAt": "2026-11-27T17:00:00.000Z",
-      "since": "4 weeks ago",
-      "relevanceScore": 0.429,
-      "categoryReason": "High relevance (0.43) with limited coverage over 30 days",
-      "sources": [
-        {
-          "name": "nngroup",
-          "title": "Usability Testing 101",
-          "url": "https://www.nngroup.com/articles/usability-testing-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "publishedAt": "2026-11-27T17:00:00.000Z"
-        }
-      ]
     }
   ],
   "sourceHealth": [
@@ -780,73 +780,73 @@
       "source": "smashing",
       "ok": true,
       "items": 40,
-      "fetchedAt": "2026-12-27T15:13:42.922Z"
+      "fetchedAt": "2026-12-27T20:29:47.593Z"
     },
     {
       "source": "nngroup",
       "ok": true,
       "items": 20,
-      "fetchedAt": "2026-12-27T15:13:42.959Z"
+      "fetchedAt": "2026-12-27T20:29:47.636Z"
     },
     {
       "source": "uxcollective",
       "ok": true,
       "items": 10,
-      "fetchedAt": "2026-12-27T15:13:42.960Z"
+      "fetchedAt": "2026-12-27T20:29:47.637Z"
     },
     {
       "source": "alistapart",
       "ok": true,
       "items": 20,
-      "fetchedAt": "2026-12-27T15:13:42.961Z"
+      "fetchedAt": "2026-12-27T20:29:47.638Z"
     },
     {
       "source": "uxmatters",
       "ok": true,
       "items": 10,
-      "fetchedAt": "2026-12-27T15:13:42.961Z"
+      "fetchedAt": "2026-12-27T20:29:47.639Z"
     },
     {
       "source": "devto-ux",
       "ok": true,
       "items": 30,
-      "fetchedAt": "2026-12-27T15:13:42.962Z"
+      "fetchedAt": "2026-12-27T20:29:47.640Z"
     },
     {
       "source": "devto-design",
       "ok": true,
       "items": 30,
-      "fetchedAt": "2026-12-27T15:13:42.963Z"
+      "fetchedAt": "2026-12-27T20:29:47.641Z"
     },
     {
       "source": "hn-ux",
       "ok": true,
       "items": 14,
-      "fetchedAt": "2026-12-27T15:13:42.963Z"
+      "fetchedAt": "2026-12-27T20:29:47.641Z"
     },
     {
       "source": "hn-designsystem",
       "ok": true,
       "items": 36,
-      "fetchedAt": "2026-12-27T15:13:42.964Z"
+      "fetchedAt": "2026-12-27T20:29:47.642Z"
     },
     {
       "source": "arxiv-hci",
       "ok": true,
       "items": 30,
-      "fetchedAt": "2026-12-27T15:13:42.965Z"
+      "fetchedAt": "2026-12-27T20:29:47.644Z"
     },
     {
       "source": "gh-radix",
       "ok": true,
       "items": 0,
-      "fetchedAt": "2026-12-27T15:13:42.966Z"
+      "fetchedAt": "2026-12-27T20:29:47.645Z"
     },
     {
       "source": "gh-storybook",
       "ok": true,
       "items": 5,
-      "fetchedAt": "2026-12-27T15:13:42.966Z"
+      "fetchedAt": "2026-12-27T20:29:47.645Z"
     }
   ]
 }
