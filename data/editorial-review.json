@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-28T05:45:08.745Z",
+  "generatedAt": "2026-12-28T18:50:10.722Z",
   "summary": {
-    "topics": 34,
+    "topics": 33,
     "flagged": 14,
     "byFlag": {
-      "fallback-frame": 3,
-      "thin-match": 5,
+      "fallback-frame": 4,
+      "thin-match": 4,
       "ambiguous": 7
     },
     "weakKeywords": [
@@ -22,11 +22,6 @@
       {
         "keyword": "manager",
         "theme": "Leadership through uncertainty",
-        "flagged": 2
-      },
-      {
-        "keyword": "app",
-        "theme": "Interfaces and attention",
         "flagged": 2
       },
       {
@@ -66,6 +61,11 @@
       },
       {
         "keyword": "navigation",
+        "theme": "Interfaces and attention",
+        "flagged": 1
+      },
+      {
+        "keyword": "app",
         "theme": "Interfaces and attention",
         "flagged": 1
       },
@@ -112,11 +112,6 @@
       {
         "keyword": "accessibility",
         "theme": "Access as a product choice",
-        "flagged": 1
-      },
-      {
-        "keyword": "onboarding",
-        "theme": "Interfaces and attention",
         "flagged": 1
       }
     ],
@@ -376,6 +371,25 @@
       ]
     },
     {
+      "id": "1f0d3b02fd7f",
+      "theme": "How the work gets made",
+      "provocation": "What should a product make easier to question when something goes wrong?",
+      "tag": "Process",
+      "source": "uxcollective",
+      "sourceTitle": "My favorite design in the Japanese New Year",
+      "sourceUrl": "https://uxdesign.cc/my-favorite-design-in-the-japanese-new-year-07920fe20150?source=rss----138adf9c44c---4",
+      "match": {
+        "theme": null,
+        "score": 0,
+        "hits": [],
+        "runnerUp": null,
+        "forced": false
+      },
+      "flags": [
+        "fallback-frame"
+      ]
+    },
+    {
       "id": "1b2a5fbc5dd0",
       "theme": "Design systems and judgment",
       "provocation": "Which decision should a design system explain before it enforces a rule?",
@@ -511,37 +525,6 @@
       },
       "flags": [
         "fallback-frame"
-      ]
-    },
-    {
-      "id": "bf032ff03dff",
-      "theme": "Interfaces and attention",
-      "provocation": "When does making an interaction easier also make its consequences harder to see?",
-      "tag": "Leadership",
-      "source": "uxcollective",
-      "sourceTitle": "Goodbye Arc",
-      "sourceUrl": "https://uxdesign.cc/goodbye-arc-069510a6d25a?source=rss----138adf9c44c---4",
-      "match": {
-        "theme": "Interfaces and attention",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "app",
-            "where": "description"
-          },
-          {
-            "keyword": "onboarding",
-            "where": "description"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Leadership through uncertainty",
-          "score": 1
-        },
-        "forced": false
-      },
-      "flags": [
-        "thin-match"
       ]
     },
     {
@@ -1040,35 +1023,6 @@
           }
         ],
         "runnerUp": null,
-        "forced": false
-      },
-      "flags": []
-    },
-    {
-      "id": "f4e627d5129d",
-      "theme": "Designing with uncertain systems",
-      "provocation": "What should happen when an agent's next step is reasonable but unwanted?",
-      "tag": "AI",
-      "source": "devto-ux",
-      "sourceTitle": "What a senior designer finds in an AI-built app that looks finished",
-      "sourceUrl": "https://dev.to/andyur/what-a-senior-designer-finds-in-an-ai-built-app-that-looks-finished-4473",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 3,
-        "hits": [
-          {
-            "keyword": "ai",
-            "where": "headline"
-          },
-          {
-            "keyword": "agent",
-            "where": "description"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Leadership through uncertainty",
-          "score": 2
-        },
         "forced": false
       },
       "flags": []
