@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-30T05:49:42.577Z",
+  "generatedAt": "2026-12-30T15:56:00.297Z",
   "summary": {
-    "topics": 29,
+    "topics": 34,
     "flagged": 13,
     "byFlag": {
       "fallback-frame": 2,
@@ -103,6 +103,11 @@
     "overusedFrames": [
       {
         "provocation": "Which part of an AI-assisted result needs a way to be checked?",
+        "theme": "Designing with uncertain systems",
+        "topics": 3
+      },
+      {
+        "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
         "theme": "Designing with uncertain systems",
         "topics": 3
       },
@@ -320,30 +325,6 @@
       ]
     },
     {
-      "id": "cbdd46d2d107",
-      "theme": "Leadership through uncertainty",
-      "provocation": "When should a leader protect the team's judgment instead of accelerating its output?",
-      "tag": "Leadership",
-      "source": "uxcollective",
-      "sourceTitle": "One of your most valuable design skills is explaining what you rejected",
-      "sourceUrl": "https://uxdesign.cc/one-of-your-most-valuable-design-skills-is-explaining-what-you-rejected-40fc0798c884?source=rss----138adf9c44c---4",
-      "match": {
-        "theme": "Leadership through uncertainty",
-        "score": 1,
-        "hits": [
-          {
-            "keyword": "team",
-            "where": "description"
-          }
-        ],
-        "runnerUp": null,
-        "forced": false
-      },
-      "flags": [
-        "thin-match"
-      ]
-    },
-    {
       "id": "1b2a5fbc5dd0",
       "theme": "Design systems and judgment",
       "provocation": "Which decision should a design system explain before it enforces a rule?",
@@ -368,6 +349,30 @@
       },
       "flags": [
         "ambiguous"
+      ]
+    },
+    {
+      "id": "cbdd46d2d107",
+      "theme": "Leadership through uncertainty",
+      "provocation": "When should a leader protect the team's judgment instead of accelerating its output?",
+      "tag": "Leadership",
+      "source": "uxcollective",
+      "sourceTitle": "One of your most valuable design skills is explaining what you rejected",
+      "sourceUrl": "https://uxdesign.cc/one-of-your-most-valuable-design-skills-is-explaining-what-you-rejected-40fc0798c884?source=rss----138adf9c44c---4",
+      "match": {
+        "theme": "Leadership through uncertainty",
+        "score": 1,
+        "hits": [
+          {
+            "keyword": "team",
+            "where": "description"
+          }
+        ],
+        "runnerUp": null,
+        "forced": false
+      },
+      "flags": [
+        "thin-match"
       ]
     },
     {
@@ -590,6 +595,105 @@
           "theme": "Designing with uncertain systems",
           "score": 4
         },
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "b2f17a5d7f01",
+      "theme": "Designing with uncertain systems",
+      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
+      "tag": "Research",
+      "source": "arxiv-hci",
+      "sourceTitle": "SteMy: Designing Agentic AI to Support Biology Lab Workflows",
+      "sourceUrl": "https://arxiv.org/abs/2612.45214v1",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 4,
+        "hits": [
+          {
+            "keyword": "ai",
+            "where": "headline"
+          },
+          {
+            "keyword": "agent",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": {
+          "theme": "The work around the artifact",
+          "score": 3
+        },
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "161481b71e97",
+      "theme": "Designing with uncertain systems",
+      "provocation": "What should happen when an agent's next step is reasonable but unwanted?",
+      "tag": "Research",
+      "source": "arxiv-hci",
+      "sourceTitle": "Task-Oriented Cross-Layer Adaptive Residual Enhancement for EEG Foundation Models",
+      "sourceUrl": "https://arxiv.org/abs/2612.46309v1",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "model",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": null,
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "6b134200929b",
+      "theme": "Interfaces and attention",
+      "provocation": "What is the interface asking people to notice, and what does it teach them to ignore?",
+      "tag": "Research",
+      "source": "arxiv-hci",
+      "sourceTitle": "EmbleMR: Gaze-Gesture Multimodal Interaction with Real-World Objects in Mixed Reality",
+      "sourceUrl": "https://arxiv.org/abs/2612.45946v1",
+      "match": {
+        "theme": "Interfaces and attention",
+        "score": 3,
+        "hits": [
+          {
+            "keyword": "interaction",
+            "where": "headline"
+          },
+          {
+            "keyword": "ui",
+            "where": "description"
+          }
+        ],
+        "runnerUp": null,
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "c2b89fb69411",
+      "theme": "Designing with uncertain systems",
+      "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
+      "tag": "AI",
+      "source": "devto-ux",
+      "sourceTitle": "Agent UX: designing for delegation, notes from Deva and 10Planet",
+      "sourceUrl": "https://dev.to/andyur/agent-ux-designing-for-delegation-notes-from-deva-and-10planet-4f3p",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "agent",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": null,
         "forced": false
       },
       "flags": []
@@ -823,6 +927,35 @@
         "runnerUp": {
           "theme": "Interfaces and attention",
           "score": 1
+        },
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "f4e627d5129d",
+      "theme": "Designing with uncertain systems",
+      "provocation": "What should happen when an agent's next step is reasonable but unwanted?",
+      "tag": "AI",
+      "source": "devto-ux",
+      "sourceTitle": "What a senior designer finds in an AI-built app that looks finished",
+      "sourceUrl": "https://dev.to/andyur/what-a-senior-designer-finds-in-an-ai-built-app-that-looks-finished-4473",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 3,
+        "hits": [
+          {
+            "keyword": "ai",
+            "where": "headline"
+          },
+          {
+            "keyword": "agent",
+            "where": "description"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Leadership through uncertainty",
+          "score": 2
         },
         "forced": false
       },
