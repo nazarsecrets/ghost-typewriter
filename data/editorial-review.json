@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-30T21:57:16.505Z",
+  "generatedAt": "2026-12-31T05:51:19.683Z",
   "summary": {
     "topics": 32,
-    "flagged": 12,
+    "flagged": 13,
     "byFlag": {
       "fallback-frame": 1,
       "thin-match": 5,
-      "ambiguous": 6
+      "ambiguous": 7
     },
     "weakKeywords": [
+      {
+        "keyword": "ai",
+        "theme": "Designing with uncertain systems",
+        "flagged": 3
+      },
       {
         "keyword": "team",
         "theme": "Leadership through uncertainty",
         "flagged": 3
-      },
-      {
-        "keyword": "ai",
-        "theme": "Designing with uncertain systems",
-        "flagged": 2
       },
       {
         "keyword": "agent",
@@ -104,16 +104,11 @@
       {
         "provocation": "Which part of an AI-assisted result needs a way to be checked?",
         "theme": "Designing with uncertain systems",
-        "topics": 3
+        "topics": 4
       },
       {
         "provocation": "When does adopting a shared component make a product harder to understand?",
         "theme": "Design systems and judgment",
-        "topics": 3
-      },
-      {
-        "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
-        "theme": "Designing with uncertain systems",
         "topics": 3
       }
     ],
@@ -325,6 +320,33 @@
       ]
     },
     {
+      "id": "39284e66af2d",
+      "theme": "Designing with uncertain systems",
+      "provocation": "Which part of an AI-assisted result needs a way to be checked?",
+      "tag": "Research",
+      "source": "arxiv-hci",
+      "sourceTitle": "Context Cards: Understanding How Artists Use Materialized Context to Steer AI Feedback and Reassess Their Creative Intentions",
+      "sourceUrl": "https://arxiv.org/abs/2612.49073v1",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "ai",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Research that changes work",
+          "score": 2
+        },
+        "forced": false
+      },
+      "flags": [
+        "ambiguous"
+      ]
+    },
+    {
       "id": "1b2a5fbc5dd0",
       "theme": "Design systems and judgment",
       "provocation": "Which decision should a design system explain before it enforces a rule?",
@@ -503,6 +525,57 @@
       ]
     },
     {
+      "id": "5941de5b247a",
+      "theme": "Designing with uncertain systems",
+      "provocation": "Where does the work go when AI makes the visible task faster?",
+      "tag": "AI",
+      "source": "arxiv-hci",
+      "sourceTitle": "Who Gets to Decide? Generative AI and Occupational Jurisdiction in UX Practice",
+      "sourceUrl": "https://arxiv.org/abs/2612.48682v1",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 4,
+        "hits": [
+          {
+            "keyword": "ai",
+            "where": "headline"
+          },
+          {
+            "keyword": "generative",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Leadership through uncertainty",
+          "score": 2
+        },
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "d2cc2e1d3b78",
+      "theme": "Designing with uncertain systems",
+      "provocation": "What should happen when an agent's next step is reasonable but unwanted?",
+      "tag": "AI",
+      "source": "devto-ux",
+      "sourceTitle": "10 heuristics for AX: reviewing a product whose user is an agent",
+      "sourceUrl": "https://dev.to/diegoprieri/10-heuristics-for-ax-reviewing-a-product-whose-user-is-an-agent-4ldj",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "agent",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": null,
+        "forced": false
+      },
+      "flags": []
+    },
+    {
       "id": "742566a0b312",
       "theme": "Designing with uncertain systems",
       "provocation": "Which part of an AI-assisted result needs a way to be checked?",
@@ -603,23 +676,34 @@
       "flags": []
     },
     {
-      "id": "1ad0303b29a2",
-      "theme": "Design systems and judgment",
-      "provocation": "When does adopting a shared component make a product harder to understand?",
-      "tag": "Systems",
-      "source": "hn-designsystem",
-      "sourceTitle": "Astryx Design System",
-      "sourceUrl": "https://astryx.atmeta.com/",
+      "id": "de12c8fa3448",
+      "theme": "Access as a product choice",
+      "provocation": "What changes when accessibility is treated as a design premise rather than a final check?",
+      "tag": "Research",
+      "source": "arxiv-hci",
+      "sourceTitle": "Exploring Road Crossing Challenges and Accessible eHMI Concepts for Deaf and Hard-of-Hearing Pedestrians: A Multidisciplinary Focus Group Study",
+      "sourceUrl": "https://arxiv.org/abs/2612.48580v1",
       "match": {
-        "theme": "Design systems and judgment",
-        "score": 2,
+        "theme": "Access as a product choice",
+        "score": 4,
         "hits": [
           {
-            "keyword": "design system",
+            "keyword": "accessibility",
+            "where": "description"
+          },
+          {
+            "keyword": "accessible",
             "where": "headline"
+          },
+          {
+            "keyword": "inclusive",
+            "where": "description"
           }
         ],
-        "runnerUp": null,
+        "runnerUp": {
+          "theme": "Research that changes work",
+          "score": 3
+        },
         "forced": false
       },
       "flags": []
@@ -647,48 +731,19 @@
       "flags": []
     },
     {
-      "id": "b2f17a5d7f01",
-      "theme": "Designing with uncertain systems",
-      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
-      "tag": "Research",
-      "source": "arxiv-hci",
-      "sourceTitle": "SteMy: Designing Agentic AI to Support Biology Lab Workflows",
-      "sourceUrl": "https://arxiv.org/abs/2612.45214v1",
+      "id": "1ad0303b29a2",
+      "theme": "Design systems and judgment",
+      "provocation": "When does adopting a shared component make a product harder to understand?",
+      "tag": "Systems",
+      "source": "hn-designsystem",
+      "sourceTitle": "Astryx Design System",
+      "sourceUrl": "https://astryx.atmeta.com/",
       "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 4,
-        "hits": [
-          {
-            "keyword": "ai",
-            "where": "headline"
-          },
-          {
-            "keyword": "agent",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": {
-          "theme": "The work around the artifact",
-          "score": 3
-        },
-        "forced": false
-      },
-      "flags": []
-    },
-    {
-      "id": "c2b89fb69411",
-      "theme": "Designing with uncertain systems",
-      "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
-      "tag": "AI",
-      "source": "devto-ux",
-      "sourceTitle": "Agent UX: designing for delegation, notes from Deva and 10Planet",
-      "sourceUrl": "https://dev.to/andyur/agent-ux-designing-for-delegation-notes-from-deva-and-10planet-4f3p",
-      "match": {
-        "theme": "Designing with uncertain systems",
+        "theme": "Design systems and judgment",
         "score": 2,
         "hits": [
           {
-            "keyword": "agent",
+            "keyword": "design system",
             "where": "headline"
           }
         ],
@@ -745,54 +800,6 @@
           {
             "keyword": "ui",
             "where": "headline"
-          }
-        ],
-        "runnerUp": null,
-        "forced": false
-      },
-      "flags": []
-    },
-    {
-      "id": "161481b71e97",
-      "theme": "Designing with uncertain systems",
-      "provocation": "What should happen when an agent's next step is reasonable but unwanted?",
-      "tag": "Research",
-      "source": "arxiv-hci",
-      "sourceTitle": "Task-Oriented Cross-Layer Adaptive Residual Enhancement for EEG Foundation Models",
-      "sourceUrl": "https://arxiv.org/abs/2612.46309v1",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "model",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": null,
-        "forced": false
-      },
-      "flags": []
-    },
-    {
-      "id": "6b134200929b",
-      "theme": "Interfaces and attention",
-      "provocation": "What is the interface asking people to notice, and what does it teach them to ignore?",
-      "tag": "Research",
-      "source": "arxiv-hci",
-      "sourceTitle": "EmbleMR: Gaze-Gesture Multimodal Interaction with Real-World Objects in Mixed Reality",
-      "sourceUrl": "https://arxiv.org/abs/2612.45946v1",
-      "match": {
-        "theme": "Interfaces and attention",
-        "score": 3,
-        "hits": [
-          {
-            "keyword": "interaction",
-            "where": "headline"
-          },
-          {
-            "keyword": "ui",
-            "where": "description"
           }
         ],
         "runnerUp": null,
