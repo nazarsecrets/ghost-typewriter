@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2027-01-01T16:30:22.167Z",
+  "generatedAt": "2027-01-02T05:41:02.868Z",
   "summary": {
-    "topics": 36,
-    "flagged": 14,
+    "topics": 38,
+    "flagged": 16,
     "byFlag": {
-      "fallback-frame": 2,
-      "thin-match": 5,
+      "fallback-frame": 3,
+      "thin-match": 7,
       "ambiguous": 8
     },
     "weakKeywords": [
       {
-        "keyword": "agent",
-        "theme": "Designing with uncertain systems",
-        "flagged": 3
-      },
-      {
         "keyword": "ai",
         "theme": "Designing with uncertain systems",
+        "flagged": 4
+      },
+      {
+        "keyword": "generative",
+        "theme": "Designing with uncertain systems",
         "flagged": 3
       },
       {
-        "keyword": "model",
+        "keyword": "agent",
         "theme": "Designing with uncertain systems",
         "flagged": 2
       },
       {
-        "keyword": "generative",
+        "keyword": "model",
         "theme": "Designing with uncertain systems",
         "flagged": 2
       },
@@ -38,6 +38,11 @@
         "keyword": "accessibility",
         "theme": "Access as a product choice",
         "flagged": 2
+      },
+      {
+        "keyword": "usability",
+        "theme": "Research that changes work",
+        "flagged": 1
       },
       {
         "keyword": "interaction",
@@ -92,13 +97,13 @@
         "topics": 6
       },
       {
-        "provocation": "When does adopting a shared component make a product harder to understand?",
-        "theme": "Design systems and judgment",
+        "provocation": "Where does the work go when AI makes the visible task faster?",
+        "theme": "Designing with uncertain systems",
         "topics": 3
       },
       {
-        "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
-        "theme": "Designing with uncertain systems",
+        "provocation": "When does adopting a shared component make a product harder to understand?",
+        "theme": "Design systems and judgment",
         "topics": 3
       }
     ],
@@ -113,6 +118,62 @@
     }
   },
   "entries": [
+    {
+      "id": "f24a22996640",
+      "theme": "Designing with uncertain systems",
+      "provocation": "Where does the work go when AI makes the visible task faster?",
+      "tag": "Leadership",
+      "source": "uxcollective",
+      "sourceTitle": "Authenticity is nice until it becomes inconvenient",
+      "sourceUrl": "https://uxdesign.cc/authenticity-is-nice-until-it-becomes-inconvenient-e970b829b8d3?source=rss----138adf9c44c---4",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "ai",
+            "where": "description"
+          },
+          {
+            "keyword": "generative",
+            "where": "description"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Interfaces and attention",
+          "score": 2
+        },
+        "forced": false
+      },
+      "flags": [
+        "thin-match",
+        "ambiguous"
+      ]
+    },
+    {
+      "id": "d397a0ad50ee",
+      "theme": "Research that changes work",
+      "provocation": "When does a polished research artifact hide an unresolved question?",
+      "tag": "Research",
+      "source": "nngroup",
+      "sourceTitle": "UX Quiz: 2026 Year in Review",
+      "sourceUrl": "https://www.nngroup.com/articles/ux-quiz/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "match": {
+        "theme": "Research that changes work",
+        "score": 1,
+        "hits": [
+          {
+            "keyword": "usability",
+            "where": "description"
+          }
+        ],
+        "runnerUp": null,
+        "forced": false
+      },
+      "flags": [
+        "thin-match"
+      ]
+    },
     {
       "id": "1e5d147e61be",
       "theme": "Interfaces and attention",
@@ -154,33 +215,6 @@
       },
       "flags": [
         "thin-match"
-      ]
-    },
-    {
-      "id": "5e03a3959b71",
-      "theme": "Designing with uncertain systems",
-      "provocation": "Where should human judgment remain visible in an AI-assisted workflow?",
-      "tag": "AI",
-      "source": "devto-ux",
-      "sourceTitle": "I'm a UX designer who vibe codes MVPs. Here's what the agent keeps getting wrong in the UI",
-      "sourceUrl": "https://dev.to/sarauix/im-a-ux-designer-who-vibe-codes-mvps-heres-what-the-agent-keeps-getting-wrong-in-the-ui-2a4c",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 2,
-        "hits": [
-          {
-            "keyword": "agent",
-            "where": "headline"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Interfaces and attention",
-          "score": 2
-        },
-        "forced": false
-      },
-      "flags": [
-        "ambiguous"
       ]
     },
     {
@@ -491,6 +525,25 @@
       ]
     },
     {
+      "id": "b968ae09c0e3",
+      "theme": "Product choices and power",
+      "provocation": "Who gains agency from this product choice, and who quietly gives some up?",
+      "tag": "Ethics",
+      "source": "devto-ux",
+      "sourceTitle": "Why Win-Rate Recommendation Systems Break in Competitive Games (And How to Fix the UX)",
+      "sourceUrl": "https://dev.to/rudolfblodstrupmoen/why-win-rate-recommendation-systems-break-in-competitive-games-and-how-to-fix-the-ux-372j",
+      "match": {
+        "theme": null,
+        "score": 0,
+        "hits": [],
+        "runnerUp": null,
+        "forced": false
+      },
+      "flags": [
+        "fallback-frame"
+      ]
+    },
+    {
       "id": "646ae5ddc978",
       "theme": "Design systems and judgment",
       "provocation": "When does adopting a shared component make a product harder to understand?",
@@ -516,6 +569,28 @@
       "flags": [
         "ambiguous"
       ]
+    },
+    {
+      "id": "da6c419c1348",
+      "theme": "Design systems and judgment",
+      "provocation": "Which decision should a design system explain before it enforces a rule?",
+      "tag": "Systems",
+      "source": "devto-design",
+      "sourceTitle": "How to Build a Color Shade Scale (50 to 950) Like Design Systems Do",
+      "sourceUrl": "https://dev.to/pulkitgovrani/how-to-build-a-color-shade-scale-50-to-950-like-design-systems-do-4o2g",
+      "match": {
+        "theme": "Design systems and judgment",
+        "score": 2,
+        "hits": [
+          {
+            "keyword": "design system",
+            "where": "headline"
+          }
+        ],
+        "runnerUp": null,
+        "forced": false
+      },
+      "flags": []
     },
     {
       "id": "dbbf26da3e0f",
@@ -627,43 +702,6 @@
         "runnerUp": {
           "theme": "The work around the artifact",
           "score": 5
-        },
-        "forced": false
-      },
-      "flags": []
-    },
-    {
-      "id": "56441b9cbf31",
-      "theme": "Research that changes work",
-      "provocation": "Which disagreement is your research plan avoiding?",
-      "tag": "Research",
-      "source": "uxcollective",
-      "sourceTitle": "The danger of delegating UX research synthesis to AI",
-      "sourceUrl": "https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e?source=rss----138adf9c44c---4",
-      "match": {
-        "theme": "Research that changes work",
-        "score": 5,
-        "hits": [
-          {
-            "keyword": "research",
-            "where": "headline"
-          },
-          {
-            "keyword": "interview",
-            "where": "description"
-          },
-          {
-            "keyword": "participant",
-            "where": "description"
-          },
-          {
-            "keyword": "usability",
-            "where": "description"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Designing with uncertain systems",
-          "score": 4
         },
         "forced": false
       },
@@ -863,35 +901,6 @@
       "flags": []
     },
     {
-      "id": "d1d4658c68a6",
-      "theme": "Designing with uncertain systems",
-      "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
-      "tag": "AI",
-      "source": "devto-design",
-      "sourceTitle": "AI Automated My Work. So Why Did I Burn Out? 2026 Through the Eyes of a UX Engineer",
-      "sourceUrl": "https://dev.to/kavitasystems/ai-automated-my-work-so-why-did-i-burn-out-2026-through-the-eyes-of-a-ux-engineer-3ea3",
-      "match": {
-        "theme": "Designing with uncertain systems",
-        "score": 3,
-        "hits": [
-          {
-            "keyword": "ai",
-            "where": "headline"
-          },
-          {
-            "keyword": "agent",
-            "where": "description"
-          }
-        ],
-        "runnerUp": {
-          "theme": "Automation and control",
-          "score": 2
-        },
-        "forced": false
-      },
-      "flags": []
-    },
-    {
       "id": "0b8221df39f8",
       "theme": "Interfaces and attention",
       "provocation": "When does making an interaction easier also make its consequences harder to see?",
@@ -1003,6 +1012,35 @@
         "runnerUp": {
           "theme": "Interfaces and attention",
           "score": 1
+        },
+        "forced": false
+      },
+      "flags": []
+    },
+    {
+      "id": "f4e627d5129d",
+      "theme": "Designing with uncertain systems",
+      "provocation": "What should happen when an agent's next step is reasonable but unwanted?",
+      "tag": "AI",
+      "source": "devto-ux",
+      "sourceTitle": "What a senior designer finds in an AI-built app that looks finished",
+      "sourceUrl": "https://dev.to/andyur/what-a-senior-designer-finds-in-an-ai-built-app-that-looks-finished-4473",
+      "match": {
+        "theme": "Designing with uncertain systems",
+        "score": 3,
+        "hits": [
+          {
+            "keyword": "ai",
+            "where": "headline"
+          },
+          {
+            "keyword": "agent",
+            "where": "description"
+          }
+        ],
+        "runnerUp": {
+          "theme": "Leadership through uncertainty",
+          "score": 2
         },
         "forced": false
       },
