@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "generatedAt": "2027-01-02T05:41:02.868Z",
-  "windowStart": "2026-12-03T05:41:02.868Z",
-  "windowEnd": "2027-01-02T05:41:02.868Z",
+  "generatedAt": "2027-01-02T15:14:07.503Z",
+  "windowStart": "2026-12-03T15:14:07.503Z",
+  "windowEnd": "2027-01-02T15:14:07.503Z",
   "topics": [
     {
       "id": "f24a22996640",
@@ -14,59 +14,15 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2027-01-01T23:27:59.000Z",
-      "since": "today",
+      "since": "yesterday",
       "relevanceScore": 1,
-      "categoryReason": "Published 0 days ago",
+      "categoryReason": "Published 1 days ago",
       "sources": [
         {
           "name": "uxcollective",
           "title": "Authenticity is nice until it becomes inconvenient",
           "url": "https://uxdesign.cc/authenticity-is-nice-until-it-becomes-inconvenient-e970b829b8d3?source=rss----138adf9c44c---4",
           "publishedAt": "2027-01-01T23:27:59.000Z"
-        }
-      ]
-    },
-    {
-      "id": "d397a0ad50ee",
-      "title": "Research that changes work",
-      "provocation": "When does a polished research artifact hide an unresolved question?",
-      "whyNow": "1 source item from Nielsen Norman Group; published within the day before this edition.",
-      "lens": "Design",
-      "tag": "Research",
-      "origin": "source-backed",
-      "category": "Latest",
-      "publishedAt": "2027-01-01T18:00:00.000Z",
-      "since": "today",
-      "relevanceScore": 0.857,
-      "categoryReason": "Published 0 days ago",
-      "sources": [
-        {
-          "name": "nngroup",
-          "title": "UX Quiz: 2026 Year in Review",
-          "url": "https://www.nngroup.com/articles/ux-quiz/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "publishedAt": "2027-01-01T18:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "da6c419c1348",
-      "title": "Design systems and judgment",
-      "provocation": "Which decision should a design system explain before it enforces a rule?",
-      "whyNow": "1 source item from DEV · design; published within the 2 days before this edition.",
-      "lens": "Design",
-      "tag": "Systems",
-      "origin": "source-backed",
-      "category": "Latest",
-      "publishedAt": "2027-01-01T03:30:00.000Z",
-      "since": "yesterday",
-      "relevanceScore": 0.857,
-      "categoryReason": "Published 1 days ago",
-      "sources": [
-        {
-          "name": "devto-design",
-          "title": "How to Build a Color Shade Scale (50 to 950) Like Design Systems Do",
-          "url": "https://dev.to/pulkitgovrani/how-to-build-a-color-shade-scale-50-to-950-like-design-systems-do-4o2g",
-          "publishedAt": "2027-01-01T03:30:00.000Z"
         }
       ]
     },
@@ -80,9 +36,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-31T22:56:45.000Z",
-      "since": "yesterday",
+      "since": "2 days ago",
       "relevanceScore": 1,
-      "categoryReason": "Published 1 days ago",
+      "categoryReason": "Published 2 days ago",
       "sources": [
         {
           "name": "uxcollective",
@@ -96,7 +52,7 @@
       "id": "dbbf26da3e0f",
       "title": "Interfaces and attention",
       "provocation": "What is the interface asking people to notice, and what does it teach them to ignore?",
-      "whyNow": "1 source item from UX Collective; published within the 2 days before this edition.",
+      "whyNow": "1 source item from UX Collective; published within the 3 days before this edition.",
       "lens": "Design",
       "tag": "AI",
       "origin": "source-backed",
@@ -140,7 +96,7 @@
       "id": "2783a26e5fed",
       "title": "Designing with uncertain systems",
       "provocation": "Which part of an AI-assisted result needs a way to be checked?",
-      "whyNow": "1 source item from UX Collective; published within the 4 days before this edition.",
+      "whyNow": "1 source item from UX Collective; published within the 5 days before this edition.",
       "lens": "Technology",
       "tag": "AI",
       "origin": "source-backed",
@@ -162,7 +118,7 @@
       "id": "742566a0b312",
       "title": "Designing with uncertain systems",
       "provocation": "Which part of an AI-assisted result needs a way to be checked?",
-      "whyNow": "1 source item from UX Collective; published within the 4 days before this edition.",
+      "whyNow": "1 source item from UX Collective; published within the 5 days before this edition.",
       "lens": "Technology",
       "tag": "AI",
       "origin": "source-backed",
@@ -190,15 +146,59 @@
       "origin": "source-backed",
       "category": "Trending",
       "publishedAt": "2026-12-30T20:58:12.000Z",
-      "since": "2 days ago",
+      "since": "3 days ago",
       "relevanceScore": 0.429,
-      "categoryReason": "DEV: 10 reactions and comments; published 2 days ago",
+      "categoryReason": "DEV: 10 reactions and comments; published 3 days ago",
       "sources": [
         {
           "name": "devto-ux",
           "title": "10 heuristics for AX: reviewing a product whose user is an agent",
           "url": "https://dev.to/diegoprieri/10-heuristics-for-ax-reviewing-a-product-whose-user-is-an-agent-4ldj",
           "publishedAt": "2026-12-30T20:58:12.000Z"
+        }
+      ]
+    },
+    {
+      "id": "d397a0ad50ee",
+      "title": "Research that changes work",
+      "provocation": "When does a polished research artifact hide an unresolved question?",
+      "whyNow": "1 source item from Nielsen Norman Group; published within the day before this edition.",
+      "lens": "Design",
+      "tag": "Research",
+      "origin": "source-backed",
+      "category": "Latest",
+      "publishedAt": "2027-01-01T18:00:00.000Z",
+      "since": "yesterday",
+      "relevanceScore": 0.857,
+      "categoryReason": "Published 1 days ago",
+      "sources": [
+        {
+          "name": "nngroup",
+          "title": "UX Quiz: 2026 Year in Review",
+          "url": "https://www.nngroup.com/articles/ux-quiz/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "publishedAt": "2027-01-01T18:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "da6c419c1348",
+      "title": "Design systems and judgment",
+      "provocation": "Which decision should a design system explain before it enforces a rule?",
+      "whyNow": "1 source item from DEV · design; published within the 2 days before this edition.",
+      "lens": "Design",
+      "tag": "Systems",
+      "origin": "source-backed",
+      "category": "Latest",
+      "publishedAt": "2027-01-01T03:30:00.000Z",
+      "since": "yesterday",
+      "relevanceScore": 0.857,
+      "categoryReason": "Published 1 days ago",
+      "sources": [
+        {
+          "name": "devto-design",
+          "title": "How to Build a Color Shade Scale (50 to 950) Like Design Systems Do",
+          "url": "https://dev.to/pulkitgovrani/how-to-build-a-color-shade-scale-50-to-950-like-design-systems-do-4o2g",
+          "publishedAt": "2027-01-01T03:30:00.000Z"
         }
       ]
     },
@@ -250,7 +250,7 @@
       "id": "0320a49633be",
       "title": "Designing with uncertain systems",
       "provocation": "Which part of an AI-assisted result needs a way to be checked?",
-      "whyNow": "1 source item from UX Collective; published within the 2 days before this edition.",
+      "whyNow": "1 source item from UX Collective; published within the 3 days before this edition.",
       "lens": "Technology",
       "tag": "Leadership",
       "origin": "source-backed",
@@ -272,7 +272,7 @@
       "id": "54ba302ba766",
       "title": "Interfaces and attention",
       "provocation": "When does making an interaction easier also make its consequences harder to see?",
-      "whyNow": "1 source item from UX Collective; published within the 2 days before this edition.",
+      "whyNow": "1 source item from UX Collective; published within the 3 days before this edition.",
       "lens": "Design",
       "tag": "Process",
       "origin": "source-backed",
@@ -379,32 +379,10 @@
       ]
     },
     {
-      "id": "c2b89fb69411",
-      "title": "Designing with uncertain systems",
-      "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
-      "whyNow": "1 source item from DEV · ux; published within the 20 days before this edition.",
-      "lens": "Technology",
-      "tag": "AI",
-      "origin": "source-backed",
-      "category": "Under the Radar",
-      "publishedAt": "2026-12-13T14:00:00.000Z",
-      "since": "3 weeks ago",
-      "relevanceScore": 0.714,
-      "categoryReason": "High relevance (0.71) with limited coverage over 20 days",
-      "sources": [
-        {
-          "name": "devto-ux",
-          "title": "Agent UX: designing for delegation, notes from Deva and 10Planet",
-          "url": "https://dev.to/andyur/agent-ux-designing-for-delegation-notes-from-deva-and-10planet-4f3p",
-          "publishedAt": "2026-12-13T14:00:00.000Z"
-        }
-      ]
-    },
-    {
       "id": "110380512025",
       "title": "How the work gets made",
       "provocation": "Which status in your workflow records a claim rather than a checked fact?",
-      "whyNow": "1 source item from UX Collective; published within the 2 days before this edition.",
+      "whyNow": "1 source item from UX Collective; published within the 3 days before this edition.",
       "lens": "Ways of Working",
       "tag": "Process",
       "origin": "source-backed",
@@ -426,7 +404,7 @@
       "id": "e2d6d92eb6bd",
       "title": "Designing with uncertain systems",
       "provocation": "Which part of an AI-assisted result needs a way to be checked?",
-      "whyNow": "1 source item from arXiv · Human-Computer Interaction; published within the 2 days before this edition.",
+      "whyNow": "1 source item from arXiv · Human-Computer Interaction; published within the 3 days before this edition.",
       "lens": "Technology",
       "tag": "AI",
       "origin": "source-backed",
@@ -476,9 +454,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-30T18:39:43.000Z",
-      "since": "2 days ago",
+      "since": "3 days ago",
       "relevanceScore": 0.429,
-      "categoryReason": "Published 2 days ago",
+      "categoryReason": "Published 3 days ago",
       "sources": [
         {
           "name": "arxiv-hci",
@@ -498,9 +476,9 @@
       "origin": "source-backed",
       "category": "Latest",
       "publishedAt": "2026-12-29T20:13:54.000Z",
-      "since": "3 days ago",
+      "since": "4 days ago",
       "relevanceScore": 0.429,
-      "categoryReason": "Published 3 days ago",
+      "categoryReason": "Published 4 days ago",
       "sources": [
         {
           "name": "uxcollective",
@@ -514,7 +492,7 @@
       "id": "0b8221df39f8",
       "title": "Interfaces and attention",
       "provocation": "When does making an interaction easier also make its consequences harder to see?",
-      "whyNow": "1 source item from DEV · ux; published within the 13 days before this edition.",
+      "whyNow": "1 source item from DEV · ux; published within the 14 days before this edition.",
       "lens": "Design",
       "tag": "Process",
       "origin": "source-backed",
@@ -536,7 +514,7 @@
       "id": "5cd9a01a9dfe",
       "title": "Access as a product choice",
       "provocation": "What changes when accessibility is treated as a design premise rather than a final check?",
-      "whyNow": "1 source item from Smashing Magazine; published within the 4 days before this edition.",
+      "whyNow": "1 source item from Smashing Magazine; published within the 5 days before this edition.",
       "lens": "Industry",
       "tag": "Ethics",
       "origin": "source-backed",
@@ -558,7 +536,7 @@
       "id": "1f0d3b02fd7f",
       "title": "How the work gets made",
       "provocation": "What should a product make easier to question when something goes wrong?",
-      "whyNow": "1 source item from UX Collective; published within the 5 days before this edition.",
+      "whyNow": "1 source item from UX Collective; published within the 6 days before this edition.",
       "lens": "Ways of Working",
       "tag": "Process",
       "origin": "source-backed",
@@ -580,7 +558,7 @@
       "id": "ff923311af71",
       "title": "Design systems and judgment",
       "provocation": "What judgment should a design system preserve rather than automate?",
-      "whyNow": "1 source item from Smashing Magazine; published within the 24 days before this edition.",
+      "whyNow": "1 source item from Smashing Magazine; published within the 25 days before this edition.",
       "lens": "Design",
       "tag": "Systems",
       "origin": "source-backed",
@@ -602,7 +580,7 @@
       "id": "aee2c1ab5743",
       "title": "Access as a product choice",
       "provocation": "When does an accessibility compromise become a product decision rather than a technical constraint?",
-      "whyNow": "1 source item from Smashing Magazine; published within the 16 days before this edition.",
+      "whyNow": "1 source item from Smashing Magazine; published within the 17 days before this edition.",
       "lens": "Industry",
       "tag": "AI",
       "origin": "source-backed",
@@ -632,7 +610,7 @@
       "publishedAt": "2026-12-04T18:00:00.000Z",
       "since": "4 weeks ago",
       "relevanceScore": 0.857,
-      "categoryReason": "High relevance (0.86) with limited coverage over 28 days",
+      "categoryReason": "High relevance (0.86) with limited coverage over 29 days",
       "sources": [
         {
           "name": "nngroup",
@@ -654,7 +632,7 @@
       "publishedAt": "2026-12-04T18:00:00.000Z",
       "since": "4 weeks ago",
       "relevanceScore": 0.857,
-      "categoryReason": "High relevance (0.86) with limited coverage over 28 days",
+      "categoryReason": "High relevance (0.86) with limited coverage over 29 days",
       "sources": [
         {
           "name": "nngroup",
@@ -668,7 +646,7 @@
       "id": "78d1e84e467a",
       "title": "Designing with uncertain systems",
       "provocation": "What should a designer make legible when the system cannot promise the same answer twice?",
-      "whyNow": "1 source item from Smashing Magazine; published within the 11 days before this edition.",
+      "whyNow": "1 source item from Smashing Magazine; published within the 12 days before this edition.",
       "lens": "Technology",
       "tag": "AI",
       "origin": "source-backed",
@@ -687,50 +665,6 @@
       ]
     },
     {
-      "id": "f4e627d5129d",
-      "title": "Designing with uncertain systems",
-      "provocation": "What should happen when an agent's next step is reasonable but unwanted?",
-      "whyNow": "1 source item from DEV · ux; published within the 24 days before this edition.",
-      "lens": "Technology",
-      "tag": "AI",
-      "origin": "source-backed",
-      "category": "Under the Radar",
-      "publishedAt": "2026-12-09T14:28:10.000Z",
-      "since": "3 weeks ago",
-      "relevanceScore": 0.429,
-      "categoryReason": "High relevance (0.43) with limited coverage over 24 days",
-      "sources": [
-        {
-          "name": "devto-ux",
-          "title": "What a senior designer finds in an AI-built app that looks finished",
-          "url": "https://dev.to/andyur/what-a-senior-designer-finds-in-an-ai-built-app-that-looks-finished-4473",
-          "publishedAt": "2026-12-09T14:28:10.000Z"
-        }
-      ]
-    },
-    {
-      "id": "b968ae09c0e3",
-      "title": "Product choices and power",
-      "provocation": "Who gains agency from this product choice, and who quietly gives some up?",
-      "whyNow": "1 source item from DEV · ux; published within the 24 days before this edition.",
-      "lens": "Industry",
-      "tag": "Ethics",
-      "origin": "source-backed",
-      "category": "Under the Radar",
-      "publishedAt": "2026-12-09T13:47:54.000Z",
-      "since": "3 weeks ago",
-      "relevanceScore": 0.429,
-      "categoryReason": "High relevance (0.43) with limited coverage over 24 days",
-      "sources": [
-        {
-          "name": "devto-ux",
-          "title": "Why Win-Rate Recommendation Systems Break in Competitive Games (And How to Fix the UX)",
-          "url": "https://dev.to/rudolfblodstrupmoen/why-win-rate-recommendation-systems-break-in-competitive-games-and-how-to-fix-the-ux-372j",
-          "publishedAt": "2026-12-09T13:47:54.000Z"
-        }
-      ]
-    },
-    {
       "id": "646ae5ddc978",
       "title": "Design systems and judgment",
       "provocation": "When does adopting a shared component make a product harder to understand?",
@@ -742,7 +676,7 @@
       "publishedAt": "2026-12-10T23:47:36.000Z",
       "since": "3 weeks ago",
       "relevanceScore": 0.429,
-      "categoryReason": "High relevance (0.43) with limited coverage over 22 days",
+      "categoryReason": "High relevance (0.43) with limited coverage over 23 days",
       "sources": [
         {
           "name": "hn-designsystem",
@@ -756,7 +690,7 @@
       "id": "d922de9fa804",
       "title": "Design systems and judgment",
       "provocation": "When does adopting a shared component make a product harder to understand?",
-      "whyNow": "1 source item from Hacker News · UX; published within the 27 days before this edition.",
+      "whyNow": "1 source item from Hacker News · UX; published within the 28 days before this edition.",
       "lens": "Design",
       "tag": "Systems",
       "origin": "source-backed",
@@ -778,7 +712,7 @@
       "id": "d378be3097c3",
       "title": "Designing with uncertain systems",
       "provocation": "How does product responsibility change when an interface can act on a person's behalf?",
-      "whyNow": "1 source item from Smashing Magazine; published within the 25 days before this edition.",
+      "whyNow": "1 source item from Smashing Magazine; published within the 26 days before this edition.",
       "lens": "Technology",
       "tag": "AI",
       "origin": "source-backed",
@@ -808,7 +742,7 @@
       "publishedAt": "2026-12-13T21:36:45.000Z",
       "since": "3 weeks ago",
       "relevanceScore": 0.429,
-      "categoryReason": "High relevance (0.43) with limited coverage over 19 days",
+      "categoryReason": "High relevance (0.43) with limited coverage over 20 days",
       "sources": [
         {
           "name": "devto-ux",
@@ -830,13 +764,35 @@
       "publishedAt": "2026-12-11T18:00:00.000Z",
       "since": "3 weeks ago",
       "relevanceScore": 0.429,
-      "categoryReason": "High relevance (0.43) with limited coverage over 21 days",
+      "categoryReason": "High relevance (0.43) with limited coverage over 22 days",
       "sources": [
         {
           "name": "nngroup",
           "title": "AI for UX: Getting Started with 6 Core Proficiencies",
           "url": "https://www.nngroup.com/articles/ai-ux-getting-started/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
           "publishedAt": "2026-12-11T18:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "b968ae09c0e3",
+      "title": "Product choices and power",
+      "provocation": "Who gains agency from this product choice, and who quietly gives some up?",
+      "whyNow": "1 source item from DEV · ux; published within the 25 days before this edition.",
+      "lens": "Industry",
+      "tag": "Ethics",
+      "origin": "source-backed",
+      "category": "Under the Radar",
+      "publishedAt": "2026-12-09T13:47:54.000Z",
+      "since": "3 weeks ago",
+      "relevanceScore": 0.429,
+      "categoryReason": "High relevance (0.43) with limited coverage over 24 days",
+      "sources": [
+        {
+          "name": "devto-ux",
+          "title": "Why Win-Rate Recommendation Systems Break in Competitive Games (And How to Fix the UX)",
+          "url": "https://dev.to/rudolfblodstrupmoen/why-win-rate-recommendation-systems-break-in-competitive-games-and-how-to-fix-the-ux-372j",
+          "publishedAt": "2026-12-09T13:47:54.000Z"
         }
       ]
     }
@@ -846,73 +802,73 @@
       "source": "smashing",
       "ok": true,
       "items": 40,
-      "fetchedAt": "2027-01-02T05:41:02.869Z"
+      "fetchedAt": "2027-01-02T15:14:07.503Z"
     },
     {
       "source": "nngroup",
       "ok": true,
       "items": 20,
-      "fetchedAt": "2027-01-02T05:41:02.924Z"
+      "fetchedAt": "2027-01-02T15:14:07.544Z"
     },
     {
       "source": "uxcollective",
       "ok": true,
       "items": 10,
-      "fetchedAt": "2027-01-02T05:41:02.925Z"
+      "fetchedAt": "2027-01-02T15:14:07.545Z"
     },
     {
       "source": "alistapart",
       "ok": true,
       "items": 20,
-      "fetchedAt": "2027-01-02T05:41:02.927Z"
+      "fetchedAt": "2027-01-02T15:14:07.546Z"
     },
     {
       "source": "uxmatters",
       "ok": true,
       "items": 10,
-      "fetchedAt": "2027-01-02T05:41:02.928Z"
+      "fetchedAt": "2027-01-02T15:14:07.547Z"
     },
     {
       "source": "devto-ux",
       "ok": true,
       "items": 30,
-      "fetchedAt": "2027-01-02T05:41:02.928Z"
+      "fetchedAt": "2027-01-02T15:14:07.547Z"
     },
     {
       "source": "devto-design",
       "ok": true,
       "items": 30,
-      "fetchedAt": "2027-01-02T05:41:02.929Z"
+      "fetchedAt": "2027-01-02T15:14:07.548Z"
     },
     {
       "source": "hn-ux",
       "ok": true,
       "items": 15,
-      "fetchedAt": "2027-01-02T05:41:02.930Z"
+      "fetchedAt": "2027-01-02T15:14:07.549Z"
     },
     {
       "source": "hn-designsystem",
       "ok": true,
       "items": 36,
-      "fetchedAt": "2027-01-02T05:41:02.931Z"
+      "fetchedAt": "2027-01-02T15:14:07.549Z"
     },
     {
       "source": "arxiv-hci",
       "ok": true,
       "items": 30,
-      "fetchedAt": "2027-01-02T05:41:02.932Z"
+      "fetchedAt": "2027-01-02T15:14:07.550Z"
     },
     {
       "source": "gh-radix",
       "ok": true,
       "items": 0,
-      "fetchedAt": "2027-01-02T05:41:02.933Z"
+      "fetchedAt": "2027-01-02T15:14:07.551Z"
     },
     {
       "source": "gh-storybook",
       "ok": true,
       "items": 5,
-      "fetchedAt": "2027-01-02T05:41:02.934Z"
+      "fetchedAt": "2027-01-02T15:14:07.552Z"
     }
   ]
 }
